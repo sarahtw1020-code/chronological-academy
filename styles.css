@@ -248,3 +248,5 @@ ol.quiz { padding-left: 0; list-style: none; counter-reset: q; }
 .print-root .pauthor { font-size: 8.6pt; line-height: 1.4; }
 .print-root .pauthor h3 { break-after: avoid; margin: 8pt 0 3pt; }
 .print-root .pauthor li, .print-root .pauthor p { margin: 2pt 0; }
+
+.side .ver { font-size: 11px; color: var(--muted, #888); margin: 18px 0 6px; letter-spacing: .02em; }

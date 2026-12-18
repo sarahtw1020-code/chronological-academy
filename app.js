@@ -49,6 +49,7 @@ const chips = tracks => (tracks || []).length ? `<span class="chips">${tracks.ma
 const check = (key) => `<input type="checkbox" data-key="${esc(key)}" ${done[key] ? "checked" : ""} aria-label="Mark complete">`;
 
 // ── Shell ──────────────────────────────────────────────────
+const APP_VERSION = (() => { const m = document.querySelector('meta[name="app-version"]'); if (!m) return ""; const d = new Date(m.content); return isNaN(d) ? "" : d.toLocaleString(undefined, { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }); })();
 function shell(route, content) {
   const nav = COURSES.map(c => `<a href="#/era/${c.id}" class="${route.era === c.id ? "on" : ""}"><span class="n">${c.n}</span><span>${esc(c.title)}</span><span class="mini"><i style="width:${coursePct(c)}%"></i></span></a>`).join("");
   const link = (h, t, on) => `<a href="${h}" class="${on ? "on" : ""}">${t}</a>`;
@@ -67,6 +68,7 @@ function shell(route, content) {
       </nav>
       <h4>Eras</h4>
       <nav>${nav}</nav>
+      ${APP_VERSION ? `<div class="ver">Updated ${esc(APP_VERSION)}</div>` : ""}
     </aside>
     <main class="main">
       <div class="topbar">
