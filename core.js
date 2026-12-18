@@ -23,6 +23,17 @@ function addReadings(courseId, byTitle) { READINGS[courseId] = Object.assign(REA
 const QUESTIONS = {};
 function addQuestions(courseId, list) { QUESTIONS[courseId] = (QUESTIONS[courseId] || []).concat(list); }
 
+// ── Timeline of Everything (/timeline) & literature companions (/literature) ──
+// addPeople([{ id, name, born, died, approx, region, era, role, tags, bio, facts, project, read, office? }])
+// addEvents([{ y, label, era, region, kind }])      years: integers, BC negative
+// addCompanions({ "Book title": { author, year, era, kind, setting, summary, context, themes, author_bio, facts, discussion, project, pairs_with } })
+const PEOPLE = [];
+function addPeople(list) { PEOPLE.push(...list); }
+const EVENTS = [];
+function addEvents(list) { EVENTS.push(...list); }
+const COMPANIONS = {};
+function addCompanions(byTitle) { Object.assign(COMPANIONS, byTitle); }
+
 // ── Interdisciplinary seminar classes ("tracks") ──────────────
 // Every lesson and book is tagged with tracks, so each track
 // becomes its own class you can follow straight through history.
@@ -50,7 +61,9 @@ const TRACKS = [
   { id: "tc", name: "Technology & Change", icon: "⚙️",
     desc: "Fire, writing, printing, steam, electricity, computing, AI: how tools remake their users." },
   { id: "ec", name: "Money & Society", icon: "💰",
-    desc: "Trade, debt, labor, class and markets: the economic forces under every era." }
+    desc: "Trade, debt, labor, class and markets: the economic forces under every era." },
+  { id: "gm", name: "Gods & Goddesses", icon: "🔱",
+    desc: "The gods humans have worshipped and the myths they told: Mesopotamian, Egyptian, Hindu, Greek and Roman, Celtic, Norse, Shinto, Yoruba, Maya and Aztec, and what these stories reveal about the people who told them." }
 ];
 
 // ── Helpers (keep course files short & readable) ──────────────

@@ -1158,3 +1158,174 @@ For the Freedom vs Fate and Meaning & Mortality seminars, Boethius offers a mode
 }
 
 });
+
+// ── Gods & Goddesses additions: Roman religion, Celtic gods and druids, Mithras ──
+addReadings("late-antiquity", {
+  "Roman Religion": {
+    minutes: 5,
+    body: `Roman religion was less about what you believed and more about what you did. There was no holy book, no creed to recite and no single church. What mattered was performing the right ritual, in the right words, at the right time. Romans believed that if the rites were done correctly the gods would keep their side of the bargain and protect the city. They called this relationship the **pax deorum**, the "peace of the gods."
+
+## A crowded heaven
+
+At the top sat the Capitoline Triad: **Jupiter**, the sky god and protector of the state, his wife **Juno**, and **Minerva**, goddess of wisdom and craft. Their great temple stood on the Capitoline Hill. Around them was a large family of gods, many of whom Romans came to identify with Greek ones: Mars with Ares, Venus with Aphrodite, Neptune with Poseidon. That is why Ovid could retell Greek myths with Latin names.
+
+Religion also lived at home. Every household honored its **lares** (guardian spirits of the family and its land) and **penates** (gods of the storeroom) at a small shrine, often with offerings of food or wine. The father of the family acted as its priest.
+
+## Priests who were also politicians
+
+Rome's priests were not a separate class of holy men. They were mostly aristocrats who held priesthoods alongside political careers. Colleges of **pontiffs** oversaw the calendar and sacred law; **augurs** read the will of the gods in the flight of birds before public business; **haruspices** inspected the livers of sacrificed animals. The six **Vestal Virgins** kept the sacred fire of Vesta burning in the Forum. If it went out, Romans feared disaster for the state.
+
+The head of the system was the **pontifex maximus**, the chief priest. Julius Caesar held the post, and in 12 BC Augustus took it too. For nearly four centuries afterward, every emperor was also Rome's highest priest, joining religious and political power in one person, until the Christian emperor Gratian gave up the title around 379–383. (Popes later took over the title.)
+
+## Making emperors into gods
+
+The **imperial cult** grew out of this. After Julius Caesar was murdered, the Senate declared him a god, Divus Julius, in 42 BC; his adopted son Octavian could then call himself "son of a god." When Augustus died in AD 14, the Senate voted him divine as well. Afterward a dead emperor who had ruled well could be made a **divus**, given a temple and priests. Bad emperors were not.
+
+In Italy, living emperors were usually honored more cautiously, through their *genius* (guardian spirit). In the Greek-speaking East, where kings had been worshipped since Alexander the Great, cities eagerly built temples to Roma and Augustus. For provincial elites, the cult was a way to show loyalty and win favor. Some emperors joked about it: the historian Suetonius reports that the dying Vespasian quipped, "I think I am becoming a god."
+
+## Tolerant, up to a point
+
+Rome absorbed foreign gods readily. Cybele came from Asia Minor, Isis from Egypt, Mithras in a Roman form from the eastern frontier. Romans also practiced *interpretatio Romana*, seeing other peoples' gods as local versions of their own.
+
+But this flexibility had limits. Because religion was public and civic, refusing to honor the gods could look like disloyalty or even a danger to the community. That is the root of conflict with Christians, who refused to sacrifice to the gods or the emperor. Under Decius in 250, everyone in the empire was ordered to sacrifice and obtain a certificate proving it. After Constantine, the tables turned: in 391–392 Theodosius banned pagan sacrifice, and the ancient public cults slowly faded.
+
+## Why it matters
+
+Roman religion shows a society in which faith, politics and patriotism were inseparable. Its words survive in ours: *religion*, *pontiff*, *auspicious* (from the augurs' bird signs) and *temple* are all Roman inheritances.`,
+    keyPoints: [
+      "Roman religion centered on correct ritual to keep the pax deorum, the peace of the gods.",
+      "Jupiter, Juno and Minerva headed the state cult; lares and penates protected each household.",
+      "Priests were aristocrat-politicians; from 12 BC until the late 4th century emperors were also pontifex maximus.",
+      "Dead emperors could be declared gods (divi); the imperial cult was strongest in the Greek East.",
+      "Rome welcomed foreign gods but saw refusal to sacrifice, as by Christians, as disloyalty."
+    ],
+    questions: [
+      "How does a religion based on ritual rather than belief change what counts as being religious?",
+      "Why might the imperial cult have been more enthusiastic in the eastern provinces than in Rome itself?",
+      "Was Roman persecution of Christians mainly about religion or about politics? Can the two be separated?"
+    ]
+  },
+
+  "Druid": {
+    minutes: 5,
+    body: `Few figures from the ancient world have been reinvented as often as the druids. Today the word may call up white robes at Stonehenge, but the real druids of Iron Age Gaul and Britain left behind no writings of their own. Almost everything we know comes from outsiders, chiefly the Greeks and Romans who fought and conquered them. Reading about druids is therefore a lesson in how to read hostile sources.
+
+## What the Romans said
+
+The fullest account is by **Julius Caesar**, in Book 6 of his *Gallic War*, describing what he learned in the 50s BC. He says the druids were one of the two honored classes of Gaul, along with the warrior nobility. They led sacrifices, judged disputes, and could ban offenders from religious rites, a punishment the Gauls dreaded. Students trained for as long as twenty years, memorizing great quantities of verse, because the druids thought it wrong to write their teachings down. Caesar says they taught that the soul does not die but passes into another body, and that this made Gaulish warriors fearless.
+
+Caesar also claims the Gauls offered human sacrifices, sometimes burning victims in huge figures of wicker. This image became famous. Yet we should remember that Caesar was writing a campaign report designed to justify a brutal conquest to readers back in Rome. A savage enemy made a more acceptable target.
+
+**Pliny the Elder**, writing in the 70s AD, gives the well-known scene of druids in white robes climbing a sacred oak on the sixth day of the moon to cut mistletoe with a golden sickle, then sacrificing two white bulls. The word *druid* itself is often linked to an old Celtic word for oak combined with a root meaning "knowing," though scholars still debate it.
+
+## Rome against the druids
+
+Rome was usually tolerant of foreign religions, but not of the druids. The emperor Claudius moved to stamp out druidism in Gaul, and in **AD 60 or 61** the governor Suetonius Paulinus attacked the island of Mona (Anglesey) in Wales, a druid stronghold. The historian **Tacitus** describes druids raising their hands to the sky and shouting curses while black-clad women ran among the warriors with torches. The Romans crossed, cut down the sacred groves and killed the defenders. Why the hostility? Romans said it was because of human sacrifice, but druids were also an organized elite who could unite resistance across tribes.
+
+## What archaeology adds
+
+Physical evidence is patchy. Sanctuaries, offerings thrown into rivers and lakes, and bog bodies such as **Lindow Man** (found in England in 1984, apparently killed in a violent ritual way) suggest that some ritual killing happened, though no object says "druid" on it. Archaeology cannot tell us what druids taught.
+
+## Afterlives
+
+In Ireland, where Rome never ruled, druids (*druí*) appear in medieval tales written down by Christian monks, usually as advisers and seers who lose contests to Saint Patrick. From the 1700s onward, British antiquarians invented a romantic image of druids as wise nature priests who built Stonehenge (which is in fact far older). Modern Druidry, a revived spiritual movement, draws on that later tradition.
+
+## Weighing the evidence
+
+The historian's task is to separate what our sources could have known from what served their purposes. The druids were real and powerful, they taught orally, and Rome destroyed them. Beyond that, much remains uncertain.`,
+    keyPoints: [
+      "The druids left no writings; our sources are mainly Roman and Greek outsiders.",
+      "Caesar describes druids as judges, priests and teachers who believed in the soul's rebirth.",
+      "Pliny describes the mistletoe-and-oak ritual; Caesar and others allege human sacrifice.",
+      "Rome suppressed druidism and attacked their stronghold on Anglesey in AD 60 or 61.",
+      "Later ages, from medieval Irish monks to 18th-century romantics, reinvented the druids."
+    ],
+    questions: [
+      "What motives might Caesar have had for describing druids and human sacrifice the way he did?",
+      "Why might Rome, usually tolerant of foreign religions, have singled out the druids?",
+      "What can archaeology tell us that texts cannot, and what can it never tell us?"
+    ]
+  },
+
+  "Tuatha Dé Danann": {
+    minutes: 6,
+    body: `The Celtic-speaking peoples of Gaul, Britain and Ireland worshipped hundreds of gods, but we know them only partially. They did not write down their myths. For Gaul and Britain we have Roman writers, Latin inscriptions on altars, and images on objects. For Ireland we have rich stories, but they were recorded by **Christian monks** between roughly the 8th and 12th centuries, long after the island converted. Those scribes usually turned the old gods into an ancient race of people, the **Tuatha Dé Danann**, "the peoples of the goddess Danu." Every account of Celtic gods carries this caution.
+
+## The Tuatha Dé Danann
+
+In medieval Irish pseudo-history, especially the *Lebor Gabála Érenn* (Book of Invasions, 11th century), Ireland is settled by a series of peoples. The Tuatha Dé Danann arrive in mist, skilled in magic and craft, and defeat the monstrous Fomorians at the **Second Battle of Mag Tuired**. Later, when human ancestors of the Irish arrive, the Tuatha Dé retreat into the hills and ancient mounds, the *síd*, becoming the fairy folk of later folklore. Monks could preserve the stories this way without calling them gods.
+
+## Lugh of the long arm
+
+**Lugh** is the master of every skill. In one tale he arrives at the royal hall of Tara and is refused entry until he shows he can do everything: smith, harpist, warrior, poet, physician. At Mag Tuired he kills his own grandfather, the Fomorian giant **Balor**, whose single eye destroyed whatever it looked upon. Lugh gave his name to **Lughnasadh**, the harvest festival of 1 August. On the continent, a god called **Lugus** is honored in inscriptions and place names such as Lugdunum (modern Lyon). Caesar wrote that the Gauls' chief god was one he called "Mercury," inventor of all arts; many scholars think he meant Lugus.
+
+## The Morrígan
+
+The **Morrígan**, "great queen" or "phantom queen," is a goddess of war, prophecy and fate. She often appears as a crow over the battlefield and is sometimes one of a trio of war goddesses with Badb and Macha. In the *Táin Bó Cúailnge*, she offers herself to the hero Cú Chulainn; when he rejects her, she attacks him in animal forms, and in some later tradition she perches on his shoulder as a crow when he dies. She embodies the terror and fate of battle rather than its glory.
+
+## Brigid
+
+**Brigid** is a goddess of poetry, healing and smithcraft. A medieval glossary of about 900 calls her a poet and daughter of the Dagda, with two sisters of the same name, one for healing and one for smithing. Her festival **Imbolc** on 1 February marked the first stirrings of spring. The Christian **Saint Brigid of Kildare** shares that feast day and some of her associations, including fire kept burning at Kildare. How much the saint absorbed from the goddess is genuinely debated.
+
+## Cernunnos
+
+The antlered god is known mostly from images. The name **Cernunnos** appears only once, on the **Pillar of the Boatmen**, a monument dedicated in Paris during the reign of Tiberius (AD 14–37), above a figure with antlers. A similar antlered figure sits cross-legged on the silver **Gundestrup cauldron** found in a Danish bog in 1891, holding a torc (neck ring) and a ram-horned serpent among animals. He is usually read as a lord of animals and abundance, but since no story about him survives, his meaning is partly guesswork.
+
+## Reading the evidence
+
+Two warnings run through this subject. First, Roman writers translated Celtic gods into Roman terms (*interpretatio Romana*), hiding what the Gauls themselves thought. Second, the Irish tales were filtered through Christian minds, who added biblical framing and moral judgments. Even so, the stories that survived are some of the most vivid in European mythology, and their gods still shape Irish festivals and modern fantasy.`,
+    keyPoints: [
+      "Celtic myths were not written down by the Celts; sources are Roman writers, inscriptions, objects and later Irish Christian scribes.",
+      "Irish monks recast the old gods as the Tuatha Dé Danann, an ancient people who retreated into the mounds.",
+      "Lugh, master of all skills, kills Balor; his festival is Lughnasadh, and the Gaulish Lugus is his counterpart.",
+      "The Morrígan is a crow-linked goddess of war and fate; Brigid, of poetry, healing and smithcraft, shares her feast with Saint Brigid.",
+      "Cernunnos is known mainly from images, such as the Pillar of the Boatmen and the Gundestrup cauldron."
+    ],
+    questions: [
+      "Why might Christian scribes have chosen to turn the gods into an ancient people rather than drop the stories?",
+      "What is lost when we know a god only through images, as with Cernunnos?",
+      "How would you test the claim that Saint Brigid absorbed traits from the goddess Brigid?"
+    ]
+  },
+
+  "Mithraism": {
+    minutes: 5,
+    body: `In the 2nd and 3rd centuries AD, while Christianity was still a minority faith, another religion was spreading across the Roman Empire along the same roads. Its god was **Mithras**, and its followers met in small, dark, cave-like rooms beneath the streets of Rome, in army camps on the Rhine and Danube, and even in London. Because it kept its teachings secret, we know Mithraism mostly from the hundreds of temples and images it left behind.
+
+## The bull-slayer
+
+At the heart of every **mithraeum** (Mithras temple) was the same image, the **tauroctony**: a young man in a Phrygian cap and flowing cloak kneeling on a bull and plunging a dagger into its neck. A dog and a snake leap toward the blood, a scorpion attacks the bull's genitals, and ears of wheat sometimes sprout from its tail. Overhead are the Sun and Moon, and on either side stand two torch-bearers, one holding his torch up and the other down. Scholars agree the scene carried cosmic meaning, perhaps about life, fertility and the heavens, but because no Mithraic scripture survives, its exact meaning is still debated. One influential theory reads it as a star map.
+
+## A cave for a temple
+
+Mithraea were long, narrow rooms, often underground or windowless, imitating the cave where Mithras slew the bull. Benches lined both walls, where members reclined for shared meals, reenacting a feast between Mithras and the Sun god. Most held only a few dozen people, so as the cult grew it multiplied into many small groups rather than building large temples. The London Mithraeum, discovered in 1954 during building work, can be visited today.
+
+## Seven grades
+
+Members advanced through **seven grades** of initiation, each linked to a planet: Raven, Bride (or Nymphus), Soldier, Lion, Persian, Sun-runner and Father. Initiation involved tests and ordeals, and wall paintings show members wearing masks. The cult admitted **men only**, and it was especially popular among soldiers, imperial officials, merchants and freedmen, people who valued loyalty, hierarchy and brotherhood far from home.
+
+## Persian or Roman?
+
+Mithra was an ancient Indo-Iranian god of contracts and light, honored in Zoroastrian Persia. Early 20th-century scholars, led by Franz Cumont, assumed Roman Mithraism was the Persian religion transplanted west. Most scholars now think it was largely a **new Roman creation** of the late 1st century AD that borrowed a Persian name and exotic Persian flavor, rather than a direct continuation.
+
+## Isis and the other mysteries
+
+Mithraism was one of several **mystery cults**, religions with secret rites promising a personal relationship with a god and hope beyond death. The Egyptian goddess **Isis**, mourning and restoring her murdered husband Osiris, drew devoted followers, women and men alike, across the empire. Apuleius's novel *The Golden Ass* ends with its hero initiated into her mysteries. Cybele, the Great Mother from Asia Minor, had her own cult.
+
+## Rival to Christianity?
+
+The 19th-century French scholar Ernest Renan famously suggested that if Christianity had been stopped, the world would have become Mithraic. Historians today doubt it. Mithraism excluded women, met in tiny groups and had no central organization or sacred book. Christians themselves noticed resemblances, such as a sacred meal, and some early writers called them demonic imitations. After Christianity gained imperial favor, mithraea were abandoned or deliberately destroyed by the late 4th century.`,
+    keyPoints: [
+      "Mithraism spread through the Roman Empire in the 2nd–3rd centuries AD, especially among soldiers and officials.",
+      "Its central image, the tauroctony, shows Mithras slaying a bull; its meaning is debated because no scriptures survive.",
+      "Members met in small cave-like mithraea for shared meals and rose through seven grades of initiation.",
+      "It admitted only men; most scholars now see it as a largely Roman creation with a Persian name.",
+      "It was one of several mystery cults, alongside those of Isis and Cybele, and faded after Christianity triumphed."
+    ],
+    questions: [
+      "Why might a secret, hierarchical brotherhood appeal especially to soldiers far from home?",
+      "What are the risks of interpreting a religion only from its images and buildings?",
+      "Why do you think Christianity, rather than Mithraism, became the empire's dominant faith?"
+    ]
+  }
+});

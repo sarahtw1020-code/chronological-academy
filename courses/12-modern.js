@@ -122,13 +122,16 @@ COURSES.push({
         L("Imperialism", "History / Ethics", ["pj","ge","ec"], "The Scramble for Africa (Berlin Conference 1884–85), King Leopold's Congo, the British Raj, the Opium Wars."),
         L("Resistance to empire", "History", ["pj","wp"], "The Battle of Adwa (1896), the 1857 Indian Rebellion, the Boxer Rebellion."),
         L("Science and invention", "Science / Technology", ["tc","kn"], "Germ theory (Pasteur, Koch), electricity (Edison, Tesla), the telephone, Marie Curie's radioactivity."),
-        L("The divided self in literature", "Literature / Psychology", ["ge","mc"], "Jekyll and Hyde, Dorian Gray, Heart of Darkness: Victorian anxieties about the evil within.")
+        L("The divided self in literature", "Literature / Psychology", ["ge","mc"], "Jekyll and Hyde, Dorian Gray, Heart of Darkness: Victorian anxieties about the evil within."),
+        L("Germ theory: the discovery of microbes as killers", "Medicine / History of Science", ["kn","mm","tc"], "From miasma ('bad air') to germs: Semmelweis's handwashing (1847), John Snow's Broad Street cholera map (1854), Pasteur's experiments and vaccines, Lister's antiseptic surgery (1867) and Koch's postulates (1880s)."),
+        L("The sanitary city", "Public Health / Engineering", ["tc","ec","kn"], "London's 'Great Stink' (1858) and Bazalgette's sewers, clean water, and why life expectancy began to climb even before antibiotics.")
       ],
       watch: [
         R("The Civil War (series)", "Crash Course US History"),
         R("Imperialism", "Crash Course World History"),
         R("The Battle of Adwa", "Extra History / Kings and Generals"),
-        R("Marie Curie", "TED-Ed")
+        R("Marie Curie", "TED-Ed"),
+        R("How the 'ghost map' helped end a killer disease", "TED (Steven Johnson)")
       ],
       listen: [
         R("The Civil War", "The Rest Is History"),
@@ -138,12 +141,14 @@ COURSES.push({
       read: [
         R("Emancipation Proclamation (text)", "National Archives", "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html"),
         R("Chinua Achebe, 'An Image of Africa' (1975)", "JSTOR (Research in African Literatures)", "https://www.jstor.org/stable/3819882"),
-        R("Scramble for Africa", "World History Encyclopedia", "https://www.worldhistory.org/Scramble_for_Africa/")
+        R("Scramble for Africa", "World History Encyclopedia", "https://www.worldhistory.org/Scramble_for_Africa/"),
+        R("Germ theory", "Encyclopaedia Britannica", "https://www.britannica.com/science/germ-theory")
       ],
       homework: [
         "Read Heart of Darkness and Achebe's critique, then write which argument convinces you more.",
         "Make a map of Africa in 1914 showing colonial borders; compare to today.",
-        "Read book of choice"
+        "Read book of choice",
+        "Recreate John Snow's reasoning: mark the 'cases' and water pumps on a simple map of your neighborhood and explain how you would find the source of an outbreak."
       ]
     },
     {
@@ -154,13 +159,16 @@ COURSES.push({
         L("Einstein and quantum physics", "Physics", ["kn","ff","nb"], "Relativity (1905, 1915) and quantum uncertainty overturn Newton's clockwork."),
         L("Freud, Jung and the unconscious", "Psychology", ["mc","ge"], "Id, ego and superego; Jung's Shadow: the evil we refuse to see in ourselves."),
         L("Modernist art and music", "Art / Music", ["ab","mc"], "Picasso's cubism, Stravinsky's Rite of Spring (1913), jazz, and the Harlem Renaissance."),
-        L("The Russian Revolution", "History / Politics", ["pj","ec","wp"], "1917: Lenin, the Bolsheviks and the first communist state.")
+        L("The Russian Revolution", "History / Politics", ["pj","ec","wp"], "1917: Lenin, the Bolsheviks and the first communist state."),
+        L("Profile: Vladimir Lenin (1870–1924)", "History / Biography", ["pj","ge","wp"], "A brother executed by the tsar, Siberian exile and years abroad; the 'sealed train' and the October Revolution (1917); one-party rule, the Cheka, the Civil War and the Red Terror; famine and the New Economic Policy; his death in 1924 and the cult built around his embalmed body. How historians weigh his responsibility for what came after."),
+        L("The 1918 influenza pandemic", "Medicine / History", ["mm","kn","wp"], "The deadliest pandemic of the modern era: perhaps 500 million infected and 50 million or more dead. How the war spread it, why it was misnamed 'Spanish flu', why it killed young adults, and what it taught (and failed to teach) the world before COVID-19.")
       ],
       watch: [
         R("World War I (Parts 1 & 2)", "Oversimplified"),
         R("The Great War (week-by-week series)", "The Great War (YouTube channel)"),
         R("Einstein's Relativity", "Crash Course Physics / Kurzgesagt"),
-        R("Freud", "The School of Life")
+        R("Freud", "The School of Life"),
+        R("Influenza 1918", "PBS American Experience")
       ],
       listen: [
         R("Blueprint for Armageddon (WWI)", "Dan Carlin's Hardcore History"),
@@ -170,12 +178,15 @@ COURSES.push({
       read: [
         R("Wilfred Owen, 'Dulce et Decorum Est'", "Poetry Foundation", "https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est"),
         R("World War I", "Imperial War Museums", "https://www.iwm.org.uk/history/first-world-war"),
-        R("Sigmund Freud", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/freud/")
+        R("Sigmund Freud", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/freud/"),
+        R("Vladimir Lenin", "HISTORY.com", "https://www.history.com/articles/vladimir-lenin"),
+        R("1918 Pandemic (H1N1 virus)", "Centers for Disease Control and Prevention (CDC archive)", "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html")
       ],
       homework: [
         "Memorize 'Dulce et Decorum Est' and write about the 'old lie'.",
         "Listen to The Rite of Spring and describe why audiences rioted in 1913.",
-        "Read book of choice"
+        "Read book of choice",
+        "Make a two-column chart comparing the 1918 flu and COVID-19: cause, spread, death toll, public health measures, and public reaction."
       ]
     },
     {
@@ -186,13 +197,16 @@ COURSES.push({
         L("Totalitarianism", "Politics", ["pj","ge"], "Stalin, Mussolini, Hitler: propaganda, terror and how democracies fail."),
         L("World War II", "History", ["wp","pj"], "From the invasion of Poland (1939) to Pearl Harbor, Stalingrad, D-Day, and Hiroshima and Nagasaki (1945)."),
         L("The Holocaust", "History / Ethics", ["ge","pj","mm"], "Six million Jews and millions of others murdered. Perpetrators, bystanders, resisters and rescuers."),
-        L("Japanese American incarceration", "History", ["pj","ge"], "Executive Order 9066 (1942) and the forced removal of Seattle-area families, including through the Puyallup 'Camp Harmony'.")
+        L("Japanese American incarceration", "History", ["pj","ge"], "Executive Order 9066 (1942) and the forced removal of Seattle-area families, including through the Puyallup 'Camp Harmony'."),
+        L("Profile: Joseph Stalin (1878–1953)", "History / Biography", ["pj","ge","wp"], "From Georgian seminarian to General Secretary; outmaneuvering Trotsky; forced collectivization and the famine of 1932–33, including the Holodomor in Ukraine; the Great Terror and the Gulag; the Nazi-Soviet Pact, the war against Hitler and the Cold War; his death in 1953 and Khrushchev's 'Secret Speech'."),
+        L("Profile: Adolf Hitler (1889–1945)", "History / Biography", ["pj","ge","wp"], "A failed art student and WWI soldier who turned resentment and antisemitism into a mass movement. How he came to power legally in January 1933 and then destroyed German democracy within months; Nazi racial ideology; the Holocaust; the war he started; and his suicide in April 1945. Why historians stress the many people who made his power possible.")
       ],
       watch: [
         R("World War II (Parts 1 & 2)", "Oversimplified"),
         R("The Great Depression", "Crash Course US History"),
         R("The Holocaust", "United States Holocaust Memorial Museum"),
-        R("Japanese American Incarceration", "Densho / PBS")
+        R("Japanese American Incarceration", "Densho / PBS"),
+        R("How Did Hitler Rise to Power?", "TED-Ed")
       ],
       listen: [
         R("Ghosts of the Ostfront", "Dan Carlin's Hardcore History"),
@@ -202,12 +216,16 @@ COURSES.push({
       read: [
         R("Holocaust Encyclopedia", "United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/"),
         R("Densho Encyclopedia (Japanese American incarceration)", "Densho", "https://encyclopedia.densho.org/"),
-        R("FDR's Four Freedoms speech (1941)", "Primary source", "https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress")
+        R("FDR's Four Freedoms speech (1941)", "Primary source", "https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress"),
+        R("Joseph Stalin", "HISTORY.com", "https://www.history.com/articles/joseph-stalin"),
+        R("Adolf Hitler: Key Dates", "United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/content/en/article/adolf-hitler-key-dates"),
+        R("Hitler Comes to Power", "United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/content/en/article/hitler-comes-to-power")
       ],
       homework: [
         "Read Anne Frank's diary entry of July 15, 1944, and respond in your own diary.",
         "Explore Densho's archive and write about one Seattle family's story.",
-        "Read book of choice"
+        "Read book of choice",
+        "Make a timeline from January 30, 1933, to August 2, 1934, showing each step by which Hitler dismantled German democracy, and mark where it could have been stopped."
       ]
     },
     {
@@ -250,13 +268,15 @@ COURSES.push({
         L("Decolonization", "History", ["pj","wp"], "Gandhi and Indian independence (1947), Ghana (1957), the Algerian war, and Achebe's Things Fall Apart."),
         L("The civil rights movement", "History", ["pj","ge","lv"], "Brown v. Board (1954), Rosa Parks, King's 'Letter from Birmingham Jail', Malcolm X, and the Civil Rights Act (1964)."),
         L("Space race and science", "Science / Technology", ["kn","tc","nb"], "Sputnik (1957), Apollo 11 (1969), DNA's structure (1953)."),
-        L("Silent Spring and the women's movement", "Ecology / History", ["nb","pj"], "Rachel Carson (1962), Earth Day (1970), Betty Friedan and second-wave feminism.")
+        L("Silent Spring and the women's movement", "Ecology / History", ["nb","pj"], "Rachel Carson (1962), Earth Day (1970), Betty Friedan and second-wave feminism."),
+        L("Polio and the vaccine", "Medicine / History", ["kn","tc","mm"], "Summer epidemics and iron lungs; FDR and the March of Dimes; the 1954 field trial and Jonas Salk's injected vaccine (1955); Albert Sabin's oral vaccine; and the global eradication campaign since 1988 that has cut cases by more than 99%, with wild polio now surviving only in Pakistan and Afghanistan.")
       ],
       watch: [
         R("The Cold War", "Crash Course World History / Oversimplified"),
         R("Civil Rights and the 1950s / 1960s", "Crash Course US History"),
         R("Decolonization and Nationalism Triumphant", "Crash Course World History"),
-        R("Apollo 11", "NASA / Smithsonian Channel")
+        R("Apollo 11", "NASA / Smithsonian Channel"),
+        R("The Polio Crusade", "PBS American Experience")
       ],
       listen: [
         R("The Cuban Missile Crisis", "The Rest Is History"),
@@ -266,7 +286,8 @@ COURSES.push({
       read: [
         R("Martin Luther King Jr., 'Letter from Birmingham Jail' (1963)", "The Martin Luther King, Jr. Research and Education Institute (Stanford)", "https://kinginstitute.stanford.edu/letter-birmingham-jail"),
         R("Apollo 11 Mission Overview", "NASA", "https://www.nasa.gov/history/apollo-11-mission-overview/"),
-        R("The Cold War", "HISTORY.com", "https://www.history.com/articles/cold-war-history")
+        R("The Cold War", "HISTORY.com", "https://www.history.com/articles/cold-war-history"),
+        R("Poliomyelitis (fact sheet)", "World Health Organization", "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis")
       ],
       homework: [
         "Read 'Letter from Birmingham Jail' and annotate three arguments for nonviolent direct action.",
@@ -322,7 +343,86 @@ COURSES.push({
     B("Beloved", "Toni Morrison", "1987", ["ge","lv","mm"], "A mother haunted by an unspeakable choice made under slavery.", "classic"),
     B("The Handmaid's Tale", "Margaret Atwood", "1985", ["pj","ff"], "A theocratic dystopia built on control of women's bodies.", "novel"),
     B("Kindred", "Octavia E. Butler", "1979", ["ge","pj","ff"], "A modern Black woman is pulled back in time to a slave plantation.", "novel"),
-    B("Snow Falling on Cedars", "David Guterson", "1994", ["pj","lv","ge"], "A murder trial on a Puget Sound island after Japanese American incarceration.", "novel")
+    B("Snow Falling on Cedars", "David Guterson", "1994", ["pj","lv","ge"], "A murder trial on a Puget Sound island after Japanese American incarceration.", "novel"),
+    B("Lenin: The Man, the Dictator, and the Master of Terror", "Victor Sebestyen", "2017", ["pj","ge","wp"], "A readable biography of the man and the revolution, including his private life and his embrace of terror.", "core"),
+    B("Stalin: Paradoxes of Power, 1878–1928", "Stephen Kotkin", "2014", ["pj","ge"], "First volume of the most detailed modern Stalin biography; demanding but rewarding.", "deep"),
+    B("Red Famine: Stalin's War on Ukraine", "Anne Applebaum", "2017", ["ge","pj","ec"], "How collectivization and Stalin's policies turned the famine of 1932–33 into a catastrophe for Ukraine.", "core"),
+    B("Darkness at Noon", "Arthur Koestler", "1940", ["ge","pj","mc"], "An Old Bolshevik in a prison cell confesses to crimes he did not commit: the logic of the show trials.", "classic"),
+    B("Hitler: A Biography", "Ian Kershaw", "2008", ["pj","ge","wp"], "The one-volume edition of the standard biography; explains how ordinary Germans 'worked towards the Führer'.", "core"),
+    B("The Coming of the Third Reich", "Richard J. Evans", "2003", ["pj","ge"], "How a democracy collapsed into dictatorship, step by step, 1918–1933.", "deep"),
+    B("The Ghost Map", "Steven Johnson", "2006", ["kn","mm","tc"], "John Snow, a curious curate, and the 1854 cholera outbreak that helped prove diseases spread through water.", "core"),
+    B("The Great Influenza", "John M. Barry", "2004", ["kn","mm","wp"], "The 1918 pandemic, the war that spread it and the scientists who fought it.", "core"),
+    B("Pale Horse, Pale Rider", "Katherine Anne Porter", "1939", ["mm","lv","wp"], "Short novel about a young newspaperwoman and a soldier in love during the 1918 flu.", "novel"),
+    B("Polio: An American Story", "David M. Oshinsky", "2005", ["kn","tc","mm"], "Pulitzer Prize winner on the fear of polio, the March of Dimes and the Salk-Sabin rivalry.", "core"),
+    // ── Added classics (literature expansion) ──
+    B("Belinda", "Maria Edgeworth", "1801", ["lv","mc","ec"], "Edgeworth's novel of London society, praised by name in Austen's defense of the novel.", "novel"),
+    B("Coelebs in Search of a Wife", "Hannah More", "1808", ["ge","lv","mm"], "The evangelical bestseller Austen claimed to dislike; useful for understanding Mansfield Park (read in selections).", "deep"),
+    B("Sense and Sensibility", "Jane Austen", "1811", ["lv","ec","mc"], "Austen's first published novel: two sisters, reason versus feeling, and the cruelty of inheritance law.", "classic"),
+    B("Self-Control", "Mary Brunton", "1811", ["ge","lv","mc"], "The Scottish bestseller Austen gently mocked as having nothing 'of Nature or Probability' in it.", "deep"),
+    B("Mansfield Park", "Jane Austen", "1814", ["ge","ec","pj"], "Austen's most serious novel, about principle, class and a family fortune built on an Antigua plantation.", "classic"),
+    B("Emma", "Jane Austen", "1815", ["mc","lv","ec"], "The comic masterpiece of self-deception in a small village, with Austen's most daring narrative technique.", "classic"),
+    B("Northanger Abbey", "Jane Austen", "1817", ["mc","lv","ab"], "Austen's Gothic parody and defense of the novel, published after her death.", "classic"),
+    B("Persuasion", "Jane Austen", "1817", ["lv","mm","ff"], "Austen's last completed novel: second chances, the Royal Navy and one of fiction's great love letters.", "classic"),
+    B("The Last of the Mohicans", "James Fenimore Cooper", "1826", ["wp","lv","pj"], "America's first frontier epic, set in the French and Indian War, and a case study in the myth of the 'vanishing Indian.'", "classic"),
+    B("A Christmas Carol", "Charles Dickens", "1843", ["ge","ec","mm"], "Dickens's ghost-story attack on greed and poverty in the 'Hungry Forties' shaped the modern Christmas.", "classic"),
+    B("The Three Musketeers", "Alexandre Dumas", "1844", ["lv","pj"], "Swashbuckling friendship and court intrigue around Richelieu and Louis XIII, mixing real history and invention.", "classic"),
+    B("The Count of Monte Cristo", "Alexandre Dumas", "1844–46", ["pj","ge"], "The great revenge novel asks whether a wronged man may play Providence.", "classic"),
+    B("The Raven and Other Poems", "Edgar Allan Poe", "1845", ["mm","ab"], "Poe's hypnotic poems of grief and the Gothic, from America's inventor of the detective story.", "classic"),
+    B("The Scarlet Letter", "Nathaniel Hawthorne", "1850", ["ge","pj","lv"], "Sin, shame and hypocrisy in Puritan Boston, written by a descendant of a Salem witch-trial judge.", "classic"),
+    B("Uncle Tom's Cabin", "Harriet Beecher Stowe", "1852", ["pj","ge","ff"], "The best-selling novel of the 19th century turned Northern opinion against slavery after the Fugitive Slave Act.", "classic"),
+    B("Walden", "Henry David Thoreau", "1854", ["nb","mc","ec"], "Thoreau's experiment in simple living by a pond, a founding text of environmentalism and self-reliance.", "classic"),
+    B("Leaves of Grass", "Walt Whitman", "1855", ["ab","pj","mm"], "Whitman's free-verse celebration of democracy, the body and the American people.", "classic"),
+    B("Madame Bovary", "Gustave Flaubert", "1857", ["lv","mc","ec"], "The realist masterpiece about romantic illusion and debt that put its author on trial.", "classic"),
+    B("A Tale of Two Cities", "Charles Dickens", "1859", ["pj","wp","lv"], "Dickens's novel of sacrifice amid the French Revolution and the Terror.", "classic"),
+    B("Great Expectations", "Charles Dickens", "1861", ["ec","mc","lv"], "Pip's journey from blacksmith's boy to 'gentleman' is Dickens's sharpest study of class and guilt.", "classic"),
+    B("Incidents in the Life of a Slave Girl", "Harriet Jacobs", "1861", ["pj","ff","lv"], "A woman's testimony of slavery's sexual abuse and of hiding seven years in a crawlspace to stay near her children.", "classic"),
+    B("Les Misérables", "Victor Hugo", "1862", ["pj","ge","lv"], "Hugo's epic of mercy versus law, poverty and the 1832 Paris barricades.", "classic"),
+    B("Alice's Adventures in Wonderland", "Lewis Carroll", "1865", ["mc","ab"], "The Oxford mathematician's nonsense masterpiece that freed children's books from moral lessons.", "classic"),
+    B("Little Women", "Louisa May Alcott", "1868–69", ["lv","mc"], "Four sisters grow up during and after the Civil War in Alcott's semi-autobiographical classic.", "classic"),
+    B("War and Peace", "Leo Tolstoy", "1869", ["wp","ff","mm"], "Tolstoy's panorama of Russian society and Napoleon's 1812 invasion, and his argument about what drives history.", "classic"),
+    B("Twenty Thousand Leagues Under the Seas", "Jules Verne", "1870", ["tc","nb","ff"], "Captain Nemo's submarine voyage, a founding work of science fiction.", "classic"),
+    B("The Adventures of Tom Sawyer", "Mark Twain", "1876", ["lv","mc"], "Twain's comic, nostalgic picture of boyhood on the Mississippi before the Civil War.", "classic"),
+    B("Black Beauty", "Anna Sewell", "1877", ["ge","nb"], "A horse's 'autobiography' that launched the animal-welfare novel.", "classic"),
+    B("A Doll's House", "Henrik Ibsen", "1879", ["pj","lv","mc"], "Ibsen's play about a wife who walks out, the 'door slam heard round the world.'", "classic"),
+    B("Heidi", "Johanna Spyri", "1880–81", ["nb","lv"], "A Swiss orphan's love of the Alps, reflecting the 19th-century belief in mountain air as medicine.", "classic"),
+    B("Treasure Island", "Robert Louis Stevenson", "1883", ["ge","ec"], "The pirate adventure that created our image of pirates and the morally tangled Long John Silver.", "classic"),
+    B("Adventures of Huckleberry Finn", "Mark Twain", "1884", ["ff","pj","ge"], "Huck and Jim on the raft: conscience against a slaveholding society, and the root of modern American prose.", "classic"),
+    B("Poems by Emily Dickinson", "Emily Dickinson", "1890", ["mm","nb","mc"], "The first posthumous selection of the recluse of Amherst, one of America's two great 19th-century poets.", "classic"),
+    B("Tess of the d'Urbervilles", "Thomas Hardy", "1891", ["ff","lv","pj"], "Hardy's 'pure woman' destroyed by fate and Victorian sexual hypocrisy.", "classic"),
+    B("The Adventures of Sherlock Holmes", "Arthur Conan Doyle", "1892", ["kn","pj"], "Twelve stories that made deduction and forensic observation heroic.", "classic"),
+    B("The Importance of Being Earnest", "Oscar Wilde", "1895", ["lv","ec","ab"], "Wilde's perfect comedy of double lives, premiered weeks before his downfall.", "classic"),
+    B("The Red Badge of Courage", "Stephen Crane", "1895", ["wp","mc"], "A psychological portrait of fear and courage in a Civil War battle, by an author who never saw one.", "classic"),
+    B("The Awakening", "Kate Chopin", "1899", ["lv","mc","ff"], "A Louisiana wife and mother awakens to her own desires in a novel too daring for 1899.", "classic"),
+    B("Anne of Green Gables", "L. M. Montgomery", "1908", ["lv","ab","mc"], "An imaginative orphan wins over a Prince Edward Island village in one of the best-loved children's novels in the world.", "novel"),
+    B("The Secret Garden", "Frances Hodgson Burnett", "1911", ["nb","mc","lv"], "Two neglected children heal themselves by bringing a hidden garden back to life.", "novel"),
+    B("Little House on the Prairie", "Laura Ingalls Wilder", "1935", ["ec","nb","pj"], "A beloved pioneer story, read critically for its portrayal of the Osage people whose land the Ingalls family occupied.", "novel"),
+    B("Gone with the Wind", "Margaret Mitchell", "1936", ["wp","ec","pj"], "A Pulitzer-winning bestseller read critically: a gripping survival story that also romanticizes slavery and spreads the Lost Cause myth.", "novel"),
+    B("Of Mice and Men", "John Steinbeck", "1937", ["lv","ec","mm"], "A short, devastating Depression-era story of two migrant workers' friendship and their dream of a farm of their own.", "classic"),
+    B("The Hobbit", "J. R. R. Tolkien", "1937", ["ge","ab","wp"], "The children's adventure that opened Middle-earth, drawn from Tolkien's scholarship in Norse and Old English legend.", "novel"),
+    B("Rebecca", "Daphne du Maurier", "1938", ["lv","mc","ge"], "A Gothic masterpiece of jealousy and secrets at the Cornish estate of Manderley.", "novel"),
+    B("Death of a Salesman", "Arthur Miller", "1949", ["ec","mm","mc"], "The great American tragedy of an ordinary man destroyed by the American Dream.", "classic"),
+    B("The Catcher in the Rye", "J. D. Salinger", "1951", ["mc","mm","lv"], "The defining novel of teenage alienation and grief in postwar America.", "classic"),
+    B("East of Eden", "John Steinbeck", "1952", ["ge","ff","lv"], "Steinbeck's retelling of Cain and Abel in California's Salinas Valley, built around the idea that we can choose to overcome evil ('timshel').", "classic"),
+    B("The Old Man and the Sea", "Ernest Hemingway", "1952", ["mm","nb","ab"], "Hemingway's spare fable of an old Cuban fisherman's epic struggle with a marlin, and dignity in defeat.", "classic"),
+    B("Charlotte's Web", "E. B. White", "1952", ["lv","mm","nb"], "The classic children's story of a pig, a spider, friendship and accepting death.", "novel"),
+    B("Fahrenheit 451", "Ray Bradbury", "1953", ["tc","pj","kn"], "A dystopia where firemen burn books, warning about censorship and a screen-numbed society that stops reading.", "classic"),
+    B("A Raisin in the Sun", "Lorraine Hansberry", "1959", ["pj","ec","lv"], "The first Broadway play by a Black woman, about a Chicago family's dreams and housing discrimination.", "classic"),
+    B("Catch-22", "Joseph Heller", "1961", ["wp","pj","ec"], "A satire of military bureaucracy in World War II that gave English the phrase 'catch-22'.", "classic"),
+    B("Where the Red Fern Grows", "Wilson Rawls", "1961", ["lv","mm","nb"], "A boy in the Oklahoma Ozarks works two years for two coonhound puppies in a beloved story of loyalty and loss.", "novel"),
+    B("A Wrinkle in Time", "Madeleine L'Engle", "1962", ["ge","kn","lv"], "A Cold War-era science fantasy where love defeats a conformist evil, blending physics and faith.", "novel"),
+    B("The Bell Jar", "Sylvia Plath", "1963", ["mc","pj","mm"], "Plath's autobiographical novel of depression and the narrow choices offered to women in the 1950s.", "classic"),
+    B("The Outsiders", "S. E. Hinton", "1967", ["ec","lv","ge"], "Written by a teenager, the novel that helped create young adult fiction, about class warfare between Greasers and Socs.", "novel"),
+    B("Slaughterhouse-Five", "Kurt Vonnegut", "1969", ["wp","ff","mm"], "Vonnegut's darkly comic anti-war novel about surviving the firebombing of Dresden as a prisoner of war.", "classic"),
+    B("I Know Why the Caged Bird Sings", "Maya Angelou", "1969", ["pj","mc","lv"], "Angelou's landmark memoir of growing up Black in the segregated South and reclaiming her voice after trauma.", "classic"),
+    B("Tuck Everlasting", "Natalie Babbitt", "1975", ["mm","ff","nb"], "A girl meets a family who can never die and must decide whether immortality is a gift or a curse.", "novel"),
+    B("Bridge to Terabithia", "Katherine Paterson", "1977", ["lv","mm","ab"], "Two friends build an imaginary kingdom in the woods, in a children's classic about imagination and grief.", "novel"),
+    B("The Color Purple", "Alice Walker", "1982", ["lv","pj","gm"], "A Pulitzer-winning novel in letters about a Black woman in the rural South finding her voice, love and a new idea of God.", "classic"),
+    B("The House on Mango Street", "Sandra Cisneros", "1984", ["lv","mc","ec"], "Vignettes of a Mexican American girl growing up in Chicago and deciding to become a writer.", "novel"),
+    B("Number the Stars", "Lois Lowry", "1989", ["wp","ge","lv"], "A children's novel about the real 1943 rescue of Denmark's Jews by ordinary Danes.", "novel"),
+    B("The Joy Luck Club", "Amy Tan", "1989", ["lv","mc","ec"], "Sixteen interlocking stories of Chinese immigrant mothers and their American-born daughters.", "novel"),
+    B("The Giver", "Lois Lowry", "1993", ["ff","mc","pj"], "A young-reader dystopia about a community that erased pain by erasing memory, color and choice.", "novel"),
+    B("Harry Potter and the Philosopher's Stone", "J. K. Rowling", "1997", ["ge","lv","ff"], "The first book of the best-selling series in history, drawing on medieval alchemy, boarding-school stories and fairy tales.", "novel"),
+    B("Holes", "Louis Sachar", "1998", ["pj","ff","lv"], "A puzzle-box novel where a boy's wrongful sentence at a desert camp unlocks a century-old family curse and a story of racial injustice in the Old West.", "novel")
   ],
   materials: {
     documentaries: [
@@ -360,38 +460,63 @@ COURSES.push({
       C("Banality of evil", "Arendt's idea that great evil can be committed by ordinary, thoughtless people"),
       C("Existentialism", "Philosophy that humans create meaning through free choices"),
       C("Containment", "US Cold War policy of preventing the spread of communism"),
-      C("Nonviolent resistance", "Gandhi and King's strategy of opposing injustice without violence")
+      C("Nonviolent resistance", "Gandhi and King's strategy of opposing injustice without violence"),
+      C("Germ theory", "The idea, proven in the later 1800s, that specific microorganisms cause specific infectious diseases"),
+      C("Miasma theory", "Older belief that disease came from 'bad air' given off by rotting matter"),
+      C("Vanguard party", "Lenin's idea that a disciplined party of professional revolutionaries must lead the workers"),
+      C("Collectivization", "Stalin's forced merger of peasant farms into state-controlled collectives (1929–33)"),
+      C("Great Terror", "Stalin's purges of 1936–38: show trials, mass arrests and roughly 700,000 or more executions"),
+      C("Working towards the Führer", "Kershaw's idea that Nazi officials radicalized policy by anticipating what Hitler wanted"),
+      C("Pandemic", "An epidemic that spreads across countries and continents"),
+      C("Disease eradication", "Permanently reducing a disease to zero cases worldwide, as achieved for smallpox in 1980")
     ],
     timeline: [
       T("Industrial Age", "1760–1840: Industrial Revolution"),
       T("1804", "Haiti becomes independent"),
       T("1818", "Mary Shelley's Frankenstein"),
       T("1833", "Slavery abolished in the British Empire"),
+      T("1847", "Semmelweis introduces handwashing in a Vienna maternity clinic"),
       T("1848", "Revolutions in Europe; Communist Manifesto; Seneca Falls"),
+      T("1854", "John Snow traces a London cholera outbreak to the Broad Street pump"),
       T("1859", "Darwin's On the Origin of Species"),
       T("1861–1865", "American Civil War"),
       T("1863", "Emancipation Proclamation"),
+      T("1867", "Lister publishes on antiseptic surgery"),
+      T("1882", "Koch identifies the tuberculosis bacterium"),
       T("1884–1885", "Berlin Conference divides Africa"),
+      T("1885", "Pasteur's rabies vaccine saves Joseph Meister"),
       T("1903", "Wright brothers' first powered flight"),
       T("1905 / 1915", "Einstein's special and general relativity"),
       T("Major World Events", "1914–1945"),
       T("1914–1918", "World War I"),
       T("1917", "Russian Revolution"),
+      T("1917 (Oct.)", "Lenin's Bolsheviks seize power in Petrograd"),
+      T("1918–1920", "Influenza pandemic kills perhaps 50 million people"),
       T("1920", "US women win the vote (19th Amendment)"),
+      T("1921", "Lenin's New Economic Policy replaces War Communism"),
+      T("1924", "Lenin dies; Stalin begins his rise"),
       T("1929", "Stock market crash; Great Depression begins"),
+      T("1932–1933", "Soviet famine, including the Holodomor in Ukraine"),
+      T("1933 (Jan. 30)", "Hitler appointed chancellor of Germany"),
+      T("1933 (Mar. 23)", "Enabling Act lets Hitler rule by decree"),
+      T("1936–1938", "Stalin's Great Terror"),
       T("1939–1945", "World War II"),
       T("1941–1945", "The Holocaust's death camps"),
       T("1942", "Executive Order 9066: Japanese American incarceration"),
       T("1945", "Atomic bombs; United Nations founded"),
+      T("1945 (Apr. 30)", "Hitler dies by suicide in Berlin"),
       T("1947", "Indian independence and partition"),
       T("1948", "Universal Declaration of Human Rights"),
       T("1953", "Structure of DNA described"),
+      T("1953", "Stalin dies"),
+      T("1955", "Salk polio vaccine declared safe and effective"),
       T("1962", "Cuban Missile Crisis; Silent Spring"),
       T("1964", "US Civil Rights Act"),
       T("1969", "Apollo 11 Moon Landing"),
+      T("1988", "Global Polio Eradication Initiative launched"),
       T("1989", "Fall of the Berlin Wall; World Wide Web proposed"),
       T("1991", "End of the Cold War"),
-      T("1994", "End of apartheid in South Africa; Rwandan genocide")
+      T("1994", "End of apartheid in South Africa; Rwandan genocide"),
     ],
     people: [
       P("Mary Shelley", "Author of Frankenstein; founder of science fiction"),
@@ -403,7 +528,17 @@ COURSES.push({
       P("Mahatma Gandhi", "Led India's nonviolent independence movement"),
       P("Hannah Arendt", "Political philosopher of totalitarianism and the banality of evil"),
       P("Martin Luther King Jr.", "Leader of the US civil rights movement"),
-      P("Nelson Mandela", "Anti-apartheid leader; first Black president of South Africa")
+      P("Nelson Mandela", "Anti-apartheid leader; first Black president of South Africa"),
+      P("Ignaz Semmelweis", "Showed handwashing prevented deaths from childbed fever (1847); ignored in his lifetime"),
+      P("John Snow", "Physician whose 1854 Broad Street map showed cholera spread through water"),
+      P("Louis Pasteur", "Disproved spontaneous generation; pasteurization; anthrax and rabies vaccines"),
+      P("Robert Koch", "Identified the germs causing anthrax, tuberculosis and cholera; Koch's postulates"),
+      P("Joseph Lister", "Pioneered antiseptic surgery with carbolic acid (1867)"),
+      P("Vladimir Lenin", "Bolshevik leader of the October Revolution (1917); founder of the Soviet one-party state"),
+      P("Joseph Stalin", "Soviet dictator (late 1920s–1953): collectivization, famine, the Great Terror and the Gulag; led the USSR in WWII"),
+      P("Adolf Hitler", "Nazi dictator of Germany (1933–1945); started WWII in Europe and drove the Holocaust"),
+      P("Jonas Salk", "Developed the first effective polio vaccine (injected, inactivated; 1955)"),
+      P("Albert Sabin", "Developed the oral polio vaccine used in global eradication")
     ],
     vocab: [
       C("Industrial Revolution", "Transition to machine production, beginning in Britain c. 1760"),
@@ -455,7 +590,21 @@ COURSES.push({
       C("The absurd", "Camus's term for the clash between our search for meaning and a silent universe"),
       C("Second-wave feminism", "1960s–80s movement for women's equality"),
       C("Environmentalism", "Movement to protect the natural world"),
-      C("Glasnost", "Gorbachev's policy of openness in the USSR")
+      C("Glasnost", "Gorbachev's policy of openness in the USSR"),
+      C("Antisepsis", "Killing germs to prevent infection, as in Lister's surgery"),
+      C("Pasteurization", "Heating liquids to kill microbes"),
+      C("Bolsheviks", "Lenin's faction of Russian Marxists, later the Communist Party"),
+      C("Cheka", "Lenin's secret police, founded in December 1917"),
+      C("Red Terror", "Bolshevik campaign of mass arrests and executions from 1918"),
+      C("NEP", "New Economic Policy (1921): Lenin's partial return to private trade"),
+      C("Kulak", "Soviet term for a 'rich' peasant; used to target millions for deportation"),
+      C("Holodomor", "Ukrainian for 'killing by hunger': the man-made famine in Soviet Ukraine, 1932–33"),
+      C("Gulag", "Soviet system of forced-labor camps"),
+      C("Show trial", "Staged public trial with a predetermined verdict"),
+      C("Enabling Act", "March 1933 law letting Hitler's cabinet make laws without the Reichstag"),
+      C("Führer", "'Leader': Hitler's title as dictator"),
+      C("Iron lung", "Machine that breathed for polio patients whose chest muscles were paralyzed"),
+      C("Vaccine-derived poliovirus", "Rare strain that can emerge from the weakened oral vaccine where vaccination rates are low")
     ]
   },
   finalExam: {

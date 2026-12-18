@@ -1200,3 +1200,315 @@ His story belongs to the Power & Justice and Good vs Evil seminars: a society th
 }
 
 });
+
+// ── Gods & Goddesses seminar additions ──────────────────────
+addReadings("classical", {
+
+"Olympian Gods": {
+  minutes: 6,
+  body: `The **Olympians** were the twelve chief gods of ancient Greece, imagined as living in palaces on the cloud-wrapped summit of **Mount Olympus**, the highest mountain in Greece. They were a family, with all a family's loyalties and feuds, ruled by Zeus. The Romans later identified their own gods with them, which is why the planets, months and countless words in English carry their names.
+
+## Who counts as an Olympian
+
+Lists varied, but the standard twelve are five of the six children of Kronos and Rhea (Zeus, Hera, Poseidon, Demeter and Hestia) plus Zeus's children and Aphrodite. Because Hades lived in the underworld, he is usually left out. In some lists, **Dionysus**, the newcomer, replaces Hestia. Athens set up an **Altar of the Twelve Gods** in its Agora in 522/521 BC, and the east frieze of the Parthenon shows the twelve seated, waiting for Athena's festival procession.
+
+## The twelve (with Roman names)
+
+- **Zeus (Jupiter):** king of the gods, god of the sky, weather, thunder, kingship, oaths and hospitality. Symbols: thunderbolt, eagle, oak. His greatest sanctuary was at **Olympia**, where Phidias's gold-and-ivory statue of him was one of the Seven Wonders.
+- **Hera (Juno):** queen of the gods, goddess of marriage and women; symbol the peacock. Myths often show her punishing Zeus's lovers and their children.
+- **Poseidon (Neptune):** god of the sea, earthquakes and horses; carries the trident.
+- **Demeter (Ceres):** goddess of grain and the harvest, mother of Persephone; her grief explains winter.
+- **Athena (Minerva):** goddess of wisdom, crafts, weaving and strategic war, born fully armed from Zeus's head. Owl and olive tree; patron of Athens.
+- **Apollo (Apollo):** god of prophecy, music, healing, light and order. His oracle at **Delphi** was the most famous in the Greek world. Lyre and laurel.
+- **Artemis (Diana):** Apollo's twin, virgin goddess of the hunt, wild animals and childbirth. Bow and deer. Her temple at Ephesus was another Wonder.
+- **Ares (Mars):** god of war's violence and bloodlust; disliked by the Greeks but honored by the Romans as father of Romulus.
+- **Aphrodite (Venus):** goddess of love, beauty and desire, born from the sea foam in Hesiod's account (Homer makes her a daughter of Zeus). Dove, myrtle, the scallop shell.
+- **Hephaestus (Vulcan):** the lame blacksmith god of fire and metalwork, who forged Achilles's armor.
+- **Hermes (Mercury):** messenger of the gods with winged sandals and herald's staff (caduceus); god of travelers, trade, thieves and luck, and guide of souls to the underworld.
+- **Hestia (Vesta)** or **Dionysus (Bacchus):** Hestia was the quiet goddess of the hearth, honored with the first offering at every meal. Dionysus was god of wine, ecstasy, masks and theater.
+
+Outside the twelve were **Hades (Pluto)**, lord of the dead; **Persephone (Proserpina)**, his queen; **Eros (Cupid)**; and countless lesser gods, nymphs and spirits.
+
+## How Greeks worshipped
+
+Greek religion was about practice more than belief. There was no single holy book or church. People honored the gods with **sacrifice** (often an animal whose thigh bones, wrapped in fat, were burned for the gods while the meat was shared at a feast), prayers, offerings, festivals, athletic games and drama. Each city chose patrons: Athena for Athens, Hera for Argos and Samos, Apollo at Delphi and Delos. Gods also had many local "epithets," so that Zeus Xenios (of strangers) protected guests, while Athena Nike granted victory.
+
+## Gods who are not good
+
+The Olympians were powerful, beautiful and immortal, but not morally perfect. They were jealous, vain, lustful and quick to punish slights. In the Iliad, they take sides in the Trojan War like spectators at a game. This troubled thinkers: Xenophanes mocked humans for imagining gods in their own image, and Plato wanted such stories censored. Yet the Olympians also expressed real forces in life: desire, war, craft, wisdom, the sea's danger. Understanding them helps explain the tragedies, the philosophy and the art of Greece.
+
+## Why it matters
+
+From Mars and Venus in the night sky to "Nike" shoes, "Mercury" thermometers and "Apollo" rockets, the Olympians remain part of our everyday language. Recognizing each god's symbols makes the art of the Renaissance and much of Western literature readable.`,
+  keyPoints: [
+    "The twelve Olympians were imagined living on Mount Olympus under Zeus.",
+    "Standard twelve: Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hephaestus, Hermes, and Hestia or Dionysus.",
+    "Romans identified them with their own gods: Jupiter, Juno, Neptune, Ceres, Minerva, Diana, Mars, Venus, Vulcan, Mercury, Vesta, Bacchus.",
+    "Greek religion centered on sacrifice, festivals and local cults rather than a holy book.",
+    "The gods were powerful but morally flawed, which philosophers criticized."
+  ],
+  questions: [
+    "Why might Hades not count as an Olympian?",
+    "Pick one god. What human experience or natural force does he or she personify?",
+    "What changes when a religion is based on practice (sacrifice, festivals) rather than on a holy book?"
+  ]
+},
+
+"Theogony": {
+  minutes: 6,
+  body: `The **Theogony** ("birth of the gods") is a poem of about a thousand lines composed around 700 BC by **Hesiod**, a farmer-poet from Ascra in Boeotia, central Greece. Together with Homer's epics, it became the Greeks' basic account of where the gods came from and how Zeus came to rule the universe. Herodotus later said that Homer and Hesiod were the ones who gave the Greeks their gods' names, honors and forms.
+
+## The poet and the Muses
+
+Hesiod opens by telling how the **Muses**, daughters of Zeus and Memory (Mnemosyne), met him while he was shepherding on Mount Helicon. They gave him a laurel staff and breathed a divine voice into him, but they also warned him that they know how to tell "many lies that resemble truth" as well as the truth itself. It is a striking start: a poet who admits that inspired stories can mislead.
+
+## From Chaos
+
+In the beginning came **Chaos**, a yawning gap or void (not "mess," as in modern English). Then came **Gaia** (Earth), **Tartarus** (the deep pit beneath the earth) and **Eros** (desire), the force that makes everything else come together. From Chaos came Night and Darkness; Night bore Day and many dark powers, such as Death, Sleep, Strife and the Fates.
+
+Gaia produced **Ouranos** (Sky) to cover her, along with the mountains and the sea. With Ouranos she gave birth to the twelve **Titans**, the one-eyed **Cyclopes** and the monstrous **Hundred-Handers**.
+
+## The succession of kings
+
+The core of the poem is a violent story of sons overthrowing fathers:
+
+1. **Ouranos** hated his children and pushed them back inside Gaia's body. In pain, Gaia made a great sickle, and her youngest Titan son, **Kronos**, ambushed his father and castrated him. From the blood sprang the Furies and Giants; from the severed genitals, falling into the sea, foam arose and from it **Aphrodite** was born.
+2. **Kronos** became king and married his sister **Rhea**. Warned that a child would overthrow him, he swallowed each baby as it was born: Hestia, Demeter, Hera, Hades and Poseidon. Rhea gave him a stone wrapped in swaddling clothes instead of her last son, **Zeus**, who was hidden in a cave on Crete.
+3. **Zeus** grew up, forced Kronos to vomit up his siblings, freed the Cyclopes (who gave him the thunderbolt) and the Hundred-Handers, and after a ten-year war, the **Titanomachy**, imprisoned the Titans in Tartarus.
+
+Zeus then had to beat one more challenger: **Typhon**, a monster with a hundred serpent heads born from Gaia and Tartarus. After a cosmic battle, Zeus blasted him with thunderbolts. To prevent being overthrown himself, Zeus swallowed his first wife **Metis** (Wisdom) when she was pregnant; later Athena was born from his head. Zeus broke the cycle by combining force with intelligence and by sharing out honors fairly among the gods.
+
+## Prometheus and the first woman
+
+Hesiod also tells how the Titan **Prometheus** tricked Zeus at a sacrifice at Mecone, giving the gods bones wrapped in shiny fat and humans the meat. That is why, Hesiod says, humans burn bones for the gods. Zeus hid fire in revenge; Prometheus stole it back in a fennel stalk. Zeus punished Prometheus by chaining him to a rock where an eagle ate his liver, and punished men by creating the first woman, a "beautiful evil." (In his other poem, *Works and Days*, she is named **Pandora** and opens a jar releasing troubles into the world.) Modern readers often note the poem's deep suspicion of women.
+
+## Borrowed from the East?
+
+Scholars have found striking parallels in older Near Eastern myths. The Hittite *Song of Kumarbi* (or *Kingship in Heaven*), known from tablets of the second millennium BC, tells of a sky god named Anu who is overthrown by Kumarbi, who bites off his genitals, and then a storm god who eventually wins kingship. The Babylonian *Enuma Elish* also describes generations of gods and a young storm-champion becoming king after defeating a primeval monster. Greek myth was part of a wider conversation across the eastern Mediterranean.
+
+## Why it matters
+
+The Theogony is a story about power: how order emerges from chaos, how rulers fear their heirs, and how a stable kingship might finally be founded. It gave later Greek poets, playwrights and philosophers a shared map of the divine world, which they could retell, question or reject.`,
+  keyPoints: [
+    "Hesiod composed the Theogony around 700 BC after claiming inspiration from the Muses on Mount Helicon.",
+    "First came Chaos (a void), then Gaia, Tartarus and Eros.",
+    "Power passed violently from Ouranos to Kronos to Zeus, who defeated the Titans and Typhon.",
+    "Hesiod tells of Prometheus's tricks and the creation of the first woman (Pandora in Works and Days).",
+    "The succession myth has close parallels in the Hittite Song of Kumarbi and Babylonian Enuma Elish."
+  ],
+  questions: [
+    "Why do you think the Muses warn that they can tell lies that resemble truth?",
+    "How does Zeus finally break the cycle of sons overthrowing fathers?",
+    "What does the comparison with the Song of Kumarbi suggest about how myths travel?"
+  ]
+},
+
+"The Eleusinian Mysteries: The Rites of Demeter": {
+  minutes: 6,
+  body: `For perhaps a thousand years or more, thousands of people each autumn walked from Athens to the small town of **Eleusis**, about 20 kilometers (some 13 miles) to the west, to be initiated into the **Eleusinian Mysteries**, the most famous secret religious rites of the ancient world. Initiates swore never to reveal what they saw, and remarkably, they kept the secret. Yet many ancient writers testified that the experience changed how they faced death.
+
+## The myth: Demeter and Persephone
+
+The rites were based on the story told in the **Homeric Hymn to Demeter** (7th–6th century BC). Hades, lord of the underworld, abducted **Persephone**, the daughter of Demeter, goddess of grain, with Zeus's permission. Demeter searched the earth in grief. Disguised as an old woman, she came to Eleusis, where she became nurse to the king's baby son and tried to make him immortal by placing him in the fire at night, until his horrified mother interrupted.
+
+Revealing herself, Demeter ordered the people to build her a temple. Then, in her anger, she made the seeds stop growing, and humanity faced famine. With no sacrifices reaching them, the gods begged her to relent. Zeus sent Hermes to bring Persephone back. But because Persephone had eaten pomegranate seeds in the underworld, she had to return to Hades for part of every year (a third of the year in the Hymn). When mother and daughter were reunited, the crops grew again. Before leaving, Demeter taught her rites to the leaders of Eleusis: holy mysteries that bring happiness to those who see them.
+
+## The rites
+
+There were Lesser Mysteries held near Athens in spring, and the **Greater Mysteries** held each year in the month of Boedromion (September/October). What we know of the public parts suggests a sequence like this:
+
+- Candidates gathered in Athens and purified themselves by bathing in the sea, each with a young pig to sacrifice.
+- A great procession followed the **Sacred Way** to Eleusis, with people carrying torches and the sacred objects, shouting the name of the god Iacchus and trading jokes along the way.
+- Initiates broke their fast with the **kykeon**, a drink of barley, water and mint, as Demeter had done in the myth.
+- At night they entered the **Telesterion**, a great hall that could hold thousands. There the **hierophant** ("one who shows sacred things"), always from the Eumolpid family, revealed sacred objects, apparently amid darkness and sudden brilliant light. Exactly what was shown, said and done remains unknown.
+
+The Mysteries were unusually open. Men and women, free people and slaves could all be initiated, as long as they spoke Greek and were not guilty of murder. Many Roman leaders, including emperors such as Hadrian and Marcus Aurelius, were initiated.
+
+## What did it mean?
+
+Ancient writers mostly speak of the effect. The Hymn says that those who have seen the rites are blessed, while the uninitiated have no such share in the gloom below. The Roman orator Cicero wrote that from the Mysteries people learned "not only to live happily, but also to die with a better hope." Modern scholars suggest initiates felt they had shared Demeter's grief and joy and gained a special bond with the goddesses that would follow them into the afterlife. A 1978 book by R. Gordon Wasson, Albert Hofmann and Carl Ruck proposed that the kykeon contained a hallucinogen from ergot fungus; it remains a speculative theory without firm evidence.
+
+## Secrecy and scandal
+
+Revealing the Mysteries was a serious crime. In 415 BC, as Athens prepared its great expedition to Sicily, the general **Alcibiades** and others were accused of mocking the Mysteries in private parties. He fled to Sparta rather than face trial, a turning point in the Peloponnesian War.
+
+## Other mystery cults
+
+Eleusis was the model for a broader type of religion: the **mystery cult**, entered by personal initiation and offering a closer relationship with a god. Others included the ecstatic rites of **Dionysus** and the related Orphic movement (whose gold tablets, buried with the dead, give instructions for the journey to the afterlife), the gods of **Samothrace**, the Phrygian mother goddess **Cybele**, the Egyptian **Isis**, whose cult spread across the Hellenistic and Roman world, and later **Mithras**. These cults offered what civic religion often did not: personal choice, community and hope for the individual after death.
+
+## The end
+
+The Mysteries continued under Roman rule until the late fourth century AD, when Christian emperors such as Theodosius I banned pagan rites. The sanctuary was badly damaged during the Gothic invasion of Greece in AD 395–396. Its ruins can still be visited at modern Elefsina.`,
+  keyPoints: [
+    "The Eleusinian Mysteries honored Demeter and Persephone at Eleusis near Athens.",
+    "Their myth, in the Homeric Hymn to Demeter, explains the seasons and Persephone's yearly return.",
+    "Initiates walked the Sacred Way, drank the kykeon and saw secret rites in the Telesterion.",
+    "Men, women and slaves could join; initiates hoped for a better fate after death.",
+    "Eleusis was the model of the mystery cult, alongside Dionysus, Cybele, Isis and later Mithras."
+  ],
+  questions: [
+    "Why might a secret, personal initiation appeal to people who already took part in public city festivals?",
+    "How does the Demeter and Persephone myth connect the cycle of the seasons with hopes about death?",
+    "Why was the alleged mockery of the Mysteries in 415 BC treated as a political crisis?"
+  ]
+},
+
+"Vishnu": {
+  minutes: 6,
+  body: `**Vishnu** is one of the two supreme gods of Hinduism, worshipped by hundreds of millions of people, especially in the tradition called **Vaishnavism**. He is the preserver and protector of the universe, the god who comes down to earth in different forms whenever goodness is in danger. His rise from a minor god of the Vedas to the supreme being shows how Hinduism developed during and after the classical era.
+
+## From three strides to supreme god
+
+In the **Rig Veda** (c. 1500–1000 BC), Vishnu is a minor deity, an ally of Indra, praised mainly for taking **three great strides** that measured out the earth, the air and the heavens. Over the next centuries, as public Vedic sacrifices gave way to new forms of devotion, Vishnu absorbed other gods and heroes, including Vasudeva-Krishna and Narayana. In the great epics, the **Mahabharata** and **Ramayana**, which took shape roughly between 400 BC and AD 400, and in the **Puranas** compiled in the following centuries, he becomes the supreme god himself.
+
+Archaeology confirms that devotion to these figures was well established in the classical era: around 113 BC, a Greek ambassador named **Heliodorus**, sent by an Indo-Greek king, set up a pillar at Vidisha in central India calling himself a devotee of Vasudeva, the god of gods.
+
+## Appearance and symbols
+
+Vishnu is usually shown with blue or dark skin and four arms holding:
+
+- a **conch shell** (shankha), whose sound represents creation;
+- a **discus** (chakra), a spinning weapon of order and the mind;
+- a **mace** (gada), power;
+- a **lotus**, purity and spiritual flowering.
+
+He rides the eagle-man **Garuda**, and his wife is **Lakshmi**, goddess of wealth, beauty and good fortune. In one famous image, he sleeps on the coils of the many-headed serpent **Shesha** floating on the cosmic ocean between cycles of creation; a lotus grows from his navel, and on it sits **Brahma**, who creates the next world.
+
+## The trimurti
+
+Later Hindu texts sometimes describe a triad, the **trimurti**: **Brahma** creates the universe, **Vishnu** preserves it, and **Shiva** destroys it so it can be renewed. This tidy scheme is a useful starting point, but in practice Brahma receives little worship (he has very few temples), and Vaishnavas regard Vishnu as the source of all three functions, just as Shaivas see Shiva that way.
+
+## The avatars
+
+Vishnu's most distinctive feature is his **avatars** (avataras, "descents"). In the Bhagavad Gita, Krishna explains: whenever righteousness (dharma) declines and unrighteousness rises, I come forth age after age to protect the good and destroy evildoers. The best-known list has ten avatars (**dashavatara**):
+
+1. **Matsya**, the fish, who saves the first man, Manu, from a great flood.
+2. **Kurma**, the tortoise, who supports a mountain while gods and demons churn the ocean.
+3. **Varaha**, the boar, who lifts the earth from the cosmic ocean.
+4. **Narasimha**, the man-lion, who kills a demon king who could be killed by neither man nor beast.
+5. **Vamana**, the dwarf, who wins back the worlds from a demon king in three strides (echoing the Vedic Vishnu).
+6. **Parashurama**, "Rama with the axe," a warrior-priest.
+7. **Rama**, the ideal prince and hero of the Ramayana, who rescues his wife Sita from the demon Ravana.
+8. **Krishna**, the cowherd god, lover of Radha, and divine teacher of the Bhagavad Gita.
+9. The **Buddha** in many lists (in others, Krishna's brother **Balarama**), a sign of how Hinduism absorbed rival teachers.
+10. **Kalki**, the avatar still to come, who will ride a white horse to end the present dark age.
+
+Some have noted that the order roughly runs from sea creatures to animals to humans, but it was not meant as a theory of evolution.
+
+## Devotion
+
+Rama and Krishna in particular became the focus of passionate **bhakti** (loving devotion) through poetry, music, dance and festivals such as Diwali, which in many regions celebrates Rama's return home. Vishnu's temples, from Angkor Wat in Cambodia (originally dedicated to him) to Tirupati in South India, rank among the world's greatest religious sites.
+
+## Why it matters
+
+Vishnu's story shows a religion that grew by absorbing local gods and heroes into one great god with many forms. The avatar idea, a god entering the world to restore justice, invites comparison with other traditions, while remaining distinctively Hindu.`,
+  keyPoints: [
+    "Vishnu, a minor Vedic god of three strides, became a supreme god in the epics and Puranas.",
+    "He holds the conch, discus, mace and lotus, rides Garuda and is married to Lakshmi.",
+    "The trimurti scheme: Brahma creates, Vishnu preserves, Shiva destroys and renews.",
+    "Vishnu descends as avatars to restore dharma; the ten include Matsya, Narasimha, Rama, Krishna and Kalki.",
+    "The Heliodorus pillar (c. 113 BC) shows Krishna-Vasudeva devotion already in the classical era."
+  ],
+  questions: [
+    "Why might a god who 'comes down' in many forms be appealing to worshippers?",
+    "What does including the Buddha among Vishnu's avatars suggest about Hinduism's relationship with Buddhism?",
+    "Why does Brahma, the creator, receive so little worship compared with Vishnu and Shiva?"
+  ]
+},
+
+"Shiva": {
+  minutes: 6,
+  body: `**Shiva** ("the auspicious one") is, with Vishnu, one of the two greatest gods of Hinduism, and for the many Hindus in the tradition of **Shaivism** he is the supreme reality itself. He is a god of paradoxes: destroyer and renewer, wild ascetic and devoted husband, terrifying and gentle, dancer of creation and destruction. His family, including the Goddess in her many forms and the elephant-headed Ganesha, became central to Hindu worship.
+
+## Roots in Rudra
+
+Shiva's main ancestor is **Rudra**, a fierce Vedic storm god of wild places who brought disease and healing and had to be appeased. "Shiva," meaning auspicious or kind, was at first a gentle epithet for this frightening god. By the time of the **Shvetashvatara Upanishad**, composed in the last centuries BC, Rudra-Shiva is praised as the supreme lord. Some scholars have linked an Indus Valley seal of a horned figure seated in a yoga-like posture (the so-called Pashupati seal) with Shiva, but that connection is speculative. Shiva's full mythology develops in the epics and Puranas, mostly in the centuries after this course's era.
+
+## Images of Shiva
+
+- **The ascetic yogi:** seated in meditation on **Mount Kailash** in the Himalayas, his body smeared with ash, a crescent moon and the river Ganges in his matted hair, a serpent around his neck and a **third eye** on his forehead, whose fiery glance once burned the god of love to ash.
+- **Nataraja, Lord of the Dance:** dancing within a ring of fire, one foot on a dwarf of ignorance, his dance both creating and destroying the universe. The famous bronze Nataraja images were made in South India under the Chola dynasty, about a thousand years later than this era.
+- **The lingam:** in most temples Shiva is worshipped in the form of a smooth upright stone pillar, the lingam, symbol of his formless, infinite energy, often set in a base representing the Goddess.
+- His mount is **Nandi**, the bull, whose statue faces the shrine in Shiva temples. He carries a **trident** (trishula) and a small drum.
+
+In one popular myth, when gods and demons churned the cosmic ocean, a deadly poison emerged. Shiva drank it to save the world, and his wife held his throat so it would not spread; his throat turned blue, earning him the name Nilakantha, "blue-throated."
+
+## The Goddess: Devi in many forms
+
+Shiva's wife is **Parvati**, daughter of the Himalaya mountain, who won him by her own extraordinary austerities. Many Hindus see Parvati, and all goddesses, as forms of one great **Devi** ("the Goddess"), also called **Shakti**, divine power. For the tradition known as **Shaktism**, she is the supreme being, greater than any male god. Her forms include:
+
+- **Durga**, the warrior goddess riding a lion or tiger, with many arms holding the weapons of the gods. In the **Devi Mahatmya** (c. 5th–6th century AD), the gods, unable to defeat the buffalo demon **Mahishasura**, combine their energies to create her, and she slays him. Her victory is celebrated in the autumn festival of Durga Puja and Navaratri.
+- **Kali**, black or blue, wearing a necklace of skulls, a fierce form who destroys evil and ego; to her devotees she is also a loving mother.
+- **Lakshmi**, goddess of wealth and fortune (Vishnu's wife), and **Sarasvati**, goddess of learning, music and the arts (Brahma's wife), are also honored as forms of the Goddess.
+
+Goddess worship in India has very deep roots, though the great literary texts of Devi worship come mostly after the classical era.
+
+## Ganesha and Skanda
+
+Shiva and Parvati's sons are **Ganesha** and **Skanda** (Kartikeya, or Murugan in South India), the god of war. **Ganesha**, with an elephant head and a pot belly, riding a mouse, is perhaps the most beloved god in India today. As the **remover of obstacles** and patron of beginnings, learning and writing, he is honored first at the start of any ritual, journey or new venture. In the best-known story, Parvati made him from clay to guard her door; Shiva, not knowing who he was, cut off his head, and then replaced it with the head of the first creature found, an elephant. Ganesha's worship as a major god is well attested from about the fifth century AD onward.
+
+## Why it matters
+
+Shiva's paradoxes reflect a Hindu view of the universe as an endless cycle of creation, preservation and destruction, in which destruction is not simply evil but makes renewal possible. Together, Shiva, the Goddess and Ganesha show how Hindu traditions imagined the divine as a family, with something for every human need.`,
+  keyPoints: [
+    "Shiva grew from the Vedic storm god Rudra; the Shvetashvatara Upanishad already calls him supreme lord.",
+    "He is shown as ascetic yogi on Mount Kailash, as Nataraja the dancer, and worshipped as the lingam.",
+    "His wife Parvati is a form of Devi, the Goddess, who also appears as Durga and Kali.",
+    "In the Devi Mahatmya (c. 5th–6th c. AD), Durga slays the buffalo demon Mahishasura.",
+    "Their son Ganesha, the elephant-headed remover of obstacles, is honored at every beginning."
+  ],
+  questions: [
+    "How can a god of destruction also be called 'the auspicious one'?",
+    "Why might many Hindus see all goddesses as forms of one Devi?",
+    "Which parts of this mythology belong to the classical era, and which developed later? Why does that matter?"
+  ]
+},
+
+"Roman Religion": {
+  minutes: 6,
+  body: `Roman religion was a practical, public partnership between the people of Rome and their gods. The goal was the **pax deorum**, the "peace of the gods": if Romans performed the right rituals correctly, the gods would protect the city and grant success. Over centuries, Rome absorbed gods from the Etruscans, the Greeks and the whole Mediterranean, while keeping a stubbornly Roman way of worshipping them.
+
+## Native Roman gods
+
+Early Roman religion was full of **numina**, divine powers present in places, activities and moments, rather than vivid personalities with myths. Every household honored the **Lares** (guardians of the home and family) and the **Penates** (spirits of the storeroom), and each man had a **genius**, his guardian spirit. **Janus**, the two-faced god of doorways and beginnings, gave his name to January and has no Greek equivalent. **Vesta**, goddess of the hearth, had a round temple in the Forum where the **Vestal Virgins**, six priestesses, kept the sacred fire burning; if it went out, disaster for Rome was feared.
+
+At the center of the state cult stood the **Capitoline Triad** of **Jupiter, Juno and Minerva**, whose great temple on the Capitoline Hill was traditionally dedicated in 509 BC, the first year of the Republic. Victorious generals ended their triumphal processions there.
+
+## Priests and politics
+
+Rome had no separate priestly class. Priests were usually aristocratic politicians. The **pontifex maximus** headed the college of priests (Julius Caesar was elected to the office in 63 BC, and later emperors held it). **Augurs** read the will of the gods from the flight of birds before any major public action, and **haruspices**, trained in Etruscan methods, examined the entrails of sacrificed animals. Officials could delay assemblies by announcing unfavorable omens, so religion was also a tool of political maneuvering.
+
+## Borrowing the Greek gods
+
+Through contact with the Etruscans and the Greek cities of southern Italy, Romans came to identify their gods with the Greek Olympians and to adopt Greek myths and artistic styles. Jupiter became Zeus, Juno Hera, Minerva Athena, Mars Ares, Venus Aphrodite, Neptune Poseidon, Diana Artemis, Mercury Hermes, Vulcan Hephaestus, Ceres Demeter, Vesta Hestia, and Bacchus (or Liber) Dionysus. Apollo kept his Greek name; Rome built him a temple in 431 BC as a healer during a plague. In 217 BC, during the war with Hannibal, Rome held a ceremonial banquet for twelve gods arranged in six male-female pairs, a Roman version of the Greek twelve.
+
+The Roman gods were not simply copies, however. Mars, a fairly unloved figure in Greece, was a revered father of the Roman people and a god of agriculture as well as war. Many Roman gods kept their own festivals and character. The later historian Tacitus called the habit of recognizing one's own gods in foreign ones **interpretatio romana**.
+
+## Importing new gods
+
+When crises struck, the Senate often consulted the **Sibylline Books**, prophetic texts kept by a board of priests. On their advice, Rome brought in the healing god **Asclepius** (Aesculapius) from Epidaurus in the early third century BC, settling him on an island in the Tiber, and in 204 BC, near the end of the war with Hannibal, imported the black sacred stone of the Phrygian mother goddess **Cybele** (Magna Mater) from Asia Minor.
+
+Rome was tolerant of new gods, but not without limits. In 186 BC, alarmed by secret nighttime rites of Bacchus that mixed men and women and classes, the Senate cracked down on the **Bacchanalia**, executing many participants and allowing the cult only under strict supervision. The issue was less belief than control: private, secret associations seemed a threat to public order.
+
+## From Caesar to Augustus
+
+At the end of the Republic, religion and power fused more tightly. After his assassination, **Julius Caesar** was officially declared a god (Divus Iulius) in 42 BC, helped by a comet that appeared during games in his honor. His adopted son Octavian could thus call himself "son of a god." As Augustus, he restored dozens of temples (he later boasted of restoring 82 in a single year) and revived old priesthoods, presenting the new order of empire as a return to traditional piety. The worship of emperors that followed belongs to the next era.
+
+## Why it matters
+
+Roman religion shows how a society can be deeply religious without creeds or scripture, and how a growing empire handled diversity by absorbing foreign gods. That flexibility would meet its limit in a new religion that refused to honor any god but one.`,
+  keyPoints: [
+    "Romans sought the pax deorum, the 'peace of the gods,' through correct public ritual.",
+    "Native gods included Janus, Vesta, the household Lares and Penates; the Capitoline Triad was Jupiter, Juno and Minerva.",
+    "Priests were politicians; augurs and haruspices read the gods' will.",
+    "Romans identified their gods with the Greek Olympians (interpretatio romana) but kept their own character.",
+    "Rome imported Asclepius and Cybele, restricted the Bacchanalia (186 BC), and deified Julius Caesar (42 BC)."
+  ],
+  questions: [
+    "How did Roman religion serve political purposes in the Republic?",
+    "Why would Rome welcome Cybele yet crack down on the Bacchanalia?",
+    "Are Mars and Ares really the same god? What changes when a god crosses cultures?"
+  ]
+}
+
+});

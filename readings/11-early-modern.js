@@ -1029,3 +1029,367 @@ These essays explain why American government is designed with so many checks, an
     ]
   }
 });
+
+// ── Added: Colonial America & the Pilgrims (week 4) and the Revolutionary War (week 8) ──
+addReadings("early-modern", {
+  "Pocahontas: Her Life and Legend": {
+    minutes: 6,
+    body: `Most people meet Pocahontas through a legend: a brave Indian princess throws herself over Captain John Smith to save him from execution, then falls in love with him and helps the English colony survive. The real woman's life was shorter, harder and more complicated, and it unfolded alongside the founding of England's first permanent colony in America.
+
+## Jamestown, 1607
+
+In May 1607 about 104 English men and boys, sent by the profit-seeking Virginia Company of London, landed on a marshy peninsula on the James River and built a fort they called Jamestown. They arrived in Tsenacomoco, the homeland of some thirty Algonquian-speaking peoples united under a paramount chief, Wahunsenacah, whom the English called Powhatan. The site was a poor choice: brackish water, mosquitoes and summer drought. Many colonists were gentlemen unused to manual labor, and they searched for gold instead of planting. Disease, hunger and conflict killed most of them. During the *Starving Time* of 1609–1610 the population fell from about 500 to around 60, and archaeologists have confirmed that some desperate survivors resorted to cannibalism.
+
+## The girl called Pocahontas
+
+Pocahontas was born around 1596, a daughter of Powhatan. Her personal names were Amonute and Matoaka; Pocahontas was a nickname often translated as *playful* or *mischievous*. She was perhaps ten or eleven when the English arrived. Colonists remembered her visiting the fort, playing with English boys and bringing food during lean times.
+
+## The rescue story
+
+In December 1607 Smith was captured by Powhatan's warriors and brought before the paramount chief. In his early account (1608) Smith described being treated hospitably. Only in his *Generall Historie* of 1624, years later and after Pocahontas had become famous, did he tell the dramatic story of clubs raised over his head and a girl laying her head on his to save him. Historians are divided. Some think Smith invented or embellished it, since he told similar tales of being saved by women elsewhere. Others suggest he misunderstood a ceremony meant to adopt him as a subordinate chief. Either way, there was no romance: she was a child and he was an adult in his late twenties.
+
+## Captivity, conversion and marriage
+
+Relations between the colony and the Powhatan broke down into open war from 1609. In 1613 Captain Samuel Argall kidnapped Pocahontas and held her for ransom. During her captivity she was taught Christianity and English, was baptized with the name Rebecca, and in April 1614 married the colonist John Rolfe. Historians debate how much choice she had. Some Pamunkey oral traditions, recorded much later, describe her captivity in far darker terms. The marriage brought a temporary peace, sometimes called the Peace of Pocahontas. The couple had a son, Thomas.
+
+## Tobacco
+
+John Rolfe matters for another reason. Around 1612 he planted a sweeter West Indian strain of tobacco, and by 1614 Virginia was shipping it to England. Tobacco became Virginia's cash crop and its economic salvation, but it needed vast land and constant labor. That demand pushed settlers onto Powhatan land and drove the colony to import indentured servants from England and, increasingly, enslaved Africans.
+
+## 1619
+
+In late August 1619 an English privateer, the *White Lion*, arrived at Point Comfort near present-day Hampton carrying "20 and odd" Africans, people from the kingdom of Ndongo in what is now Angola who had been seized from a Portuguese slave ship. They were traded for food. These are the first recorded Africans in English Virginia. Their exact legal status is debated, since Virginia law did not yet define lifelong hereditary slavery; that hardened over the following decades. In the same summer Virginia's General Assembly met for the first time, so 1619 marks both the beginning of representative government and of African bondage in English America.
+
+## England and death
+
+In 1616 the Virginia Company brought the Rolfes to England to advertise the colony's success. Pocahontas was presented at court and painted in English dress. In March 1617, as the family began the voyage home, she fell gravely ill and died at Gravesend, aged about 21. She is buried there. In 1622 her uncle Opechancanough launched a coordinated attack that killed about a quarter of the colonists, and the long wars that followed devastated the Powhatan peoples.
+
+## The legend
+
+Over time Pocahontas became a national myth: the noble native who welcomed the English and embraced their religion, a story that made colonization look like a gift. Modern historians and Virginia's tribes, including the Pamunkey and Mattaponi, stress instead a young woman caught between two worlds who had little control over her fate.`,
+    keyPoints: [
+      "Jamestown (1607) was founded by the Virginia Company in the Powhatan homeland and nearly collapsed during the Starving Time.",
+      "Pocahontas (Amonute/Matoaka, c. 1596–1617) was a child when the English arrived; there was no romance with John Smith.",
+      "Smith's rescue story first appeared in 1624 and is doubted or reinterpreted by historians.",
+      "She was kidnapped in 1613, baptized Rebecca, married John Rolfe in 1614 and died in England in 1617.",
+      "Rolfe's tobacco became Virginia's cash crop, driving demand for land and labor.",
+      "In 1619 the first recorded enslaved Africans arrived in Virginia, the same year its General Assembly first met."
+    ],
+    questions: [
+      "Why might John Smith's 1624 version of events differ from his 1608 account?",
+      "How did tobacco shape Virginia's relationship with both Native land and enslaved labor?",
+      "Why did the Pocahontas legend appeal to later Americans, and what does it leave out?"
+    ]
+  },
+  "Mayflower Compact": {
+    minutes: 5,
+    body: `On November 11, 1620 (by the calendar then used in England), the ship *Mayflower* lay anchored off the tip of Cape Cod after a stormy 66-day crossing. Before anyone went ashore to settle, 41 men aboard signed a short agreement now called the Mayflower Compact. It has often been celebrated as a seed of American democracy. Understanding why it was written helps explain both its importance and its limits.
+
+## Who were the Pilgrims?
+
+The core of the group were *Separatists*, English Protestants who believed the Church of England was so corrupt that true Christians had to leave it entirely. That was illegal in England. A congregation from the village of Scrooby fled to the Netherlands around 1607–1608 and settled in Leiden in 1609. The Dutch tolerated them, but life was hard, work was poorly paid, and parents feared their children were becoming Dutch. They decided to build a community of their own in America.
+
+They obtained permission to settle within the territory of the Virginia Company and financial backing from a group of London investors. Only about half of the 102 passengers were members of the Leiden church; the others, whom the Separatists called *strangers*, were recruited by the investors and included craftsmen, servants and hired men such as the soldier Myles Standish. The name *Pilgrims* comes from a later phrase of their governor William Bradford, who wrote that they knew they were pilgrims.
+
+## Why a compact?
+
+Storms and navigation brought the *Mayflower* to Cape Cod, far north of Virginia's boundaries. Their patent did not cover this land, and Bradford recorded that some of the strangers were muttering that once ashore no one had the authority to command them. To prevent the colony from breaking apart, the leaders drew up a covenant.
+
+## What it says
+
+The Compact is only about 200 words. The signers declare themselves loyal subjects of King James and say the voyage was undertaken for the glory of God, the advancement of the Christian faith and the honor of king and country. Then comes the key clause: they covenant and combine themselves together into a *civil body politic*, with power to enact just and equal laws, ordinances and offices for the general good of the colony, to which they promise all due submission and obedience. John Carver was chosen as the first governor.
+
+The form drew on the Separatists' church practice: their congregations were founded by members covenanting together. The Compact applied the same idea to civil government.
+
+## Plymouth
+
+After weeks of exploring, the colonists chose the site of Patuxet, a Wampanoag village emptied by an epidemic around 1616–1619, and began building Plymouth in late December 1620. That first winter about half of them died of disease, exposure and malnutrition. Carver died in spring 1621, and Bradford became governor, serving for most of the next three decades.
+
+## Significance and limits
+
+The Compact is significant because ordinary people, not a king, created a government by mutual agreement and promised to obey laws they would make. Later Americans, including John Quincy Adams, saw it as an ancestor of the Constitution, and it echoes the social contract ideas of Locke. But it was not a democracy in the modern sense. It was signed only by adult men; women, children and many servants had no voice. It was a temporary emergency measure, not a constitution, and it professed loyalty to the king. It said nothing about the Wampanoag, on whose land the colony would sit. Plymouth remained a small colony and was absorbed into Massachusetts in 1691.
+
+No original document survives. The text is known from a 1622 publication, *Mourt's Relation*, and from Bradford's history *Of Plymouth Plantation*.`,
+    keyPoints: [
+      "The Mayflower Compact was signed by 41 men off Cape Cod on November 11, 1620.",
+      "The Pilgrims' core were Separatists who had lived in Leiden; about half the passengers were not church members.",
+      "Landing outside Virginia's territory threatened order, so the colonists formed a 'civil body politic' by agreement.",
+      "It applied the church covenant idea to government and anticipates social-contract thinking.",
+      "Its limits: signed only by men, temporary, loyal to the king, silent about the Wampanoag."
+    ],
+    questions: [
+      "Why did landing at Cape Cod create a political problem?",
+      "In what ways is the Compact like and unlike a modern constitution?",
+      "Who was left out of the 'civil body politic', and why does that matter?"
+    ]
+  },
+  "Thanksgiving History": {
+    minutes: 6,
+    body: `Every November American schoolchildren learn a story: Pilgrims, helped by friendly Indians, celebrate their first harvest together in 1621, inventing Thanksgiving. Plimoth Patuxet Museums, which tells the story from both the English and the Wampanoag sides, invites visitors to separate that later legend from what the sources actually say.
+
+## The Wampanoag world
+
+The Wampanoag, the People of the First Light, had lived in what is now southeastern Massachusetts and Rhode Island for more than 12,000 years. They farmed corn, beans and squash, fished and hunted, and were organized into communities led by sachems. Between about 1616 and 1619 an epidemic brought by European traders, possibly leptospirosis or another disease, killed a large share of coastal New England's people. Patuxet, where Plymouth would be built, was emptied. The Wampanoag were weakened and threatened by their rivals the Narragansett, who had escaped the worst of the sickness.
+
+## Tisquantum and Massasoit
+
+In March 1621 an Abenaki sachem named Samoset walked into Plymouth and greeted the colonists in English. Days later he returned with Tisquantum, known as Squanto, a Patuxet man with an extraordinary history. In 1614 the English captain Thomas Hunt had kidnapped him and others and sold them as slaves in Málaga, Spain. Tisquantum escaped to England, learned English and eventually returned home in 1619 to find his village dead. He became interpreter and guide to the colonists, showing them how to plant corn with fish as fertilizer. He also pursued his own political ambitions, and died of illness in 1622.
+
+The Wampanoag leader, the *massasoit* or great sachem Ousamequin, known to the English as Massasoit, weighed his options and made a mutual-defense alliance with Plymouth in March 1621. For him it was a strategic choice: English guns could help against the Narragansett.
+
+## The 1621 harvest
+
+Our only eyewitness description comes from a letter by colonist Edward Winslow, published in 1622. After the harvest, Governor Bradford sent four men fowling so they could rejoice together. Massasoit arrived with about ninety men, and for three days they ate and held recreations, including firing guns. The Wampanoag went out and killed five deer for the feast. Bradford's later history adds wild turkeys and waterfowl, cod and bass, and corn.
+
+What the sources do not say matters too. The colonists did not call it a thanksgiving; for them a thanksgiving was a solemn religious day of prayer and fasting. It is unclear whether the Wampanoag were invited or came because they heard gunfire and arrived as allies. There was probably no pumpkin pie, cranberry sauce or potatoes. And about 50 surviving English were outnumbered nearly two to one by their guests.
+
+## How a myth was made
+
+The 1621 event was largely forgotten for two centuries. Days of thanksgiving were proclaimed for many reasons in New England. In 1841 a publication of Winslow's letter labeled the harvest the first Thanksgiving. The magazine editor Sarah Josepha Hale campaigned for years for a national holiday, and in 1863, during the Civil War, Abraham Lincoln proclaimed one. In the late 1800s, amid immigration and national anxiety, the Pilgrim-and-Indian story was promoted in schools as a gentle origin myth.
+
+## What happened next
+
+The alliance lasted about fifty years, but English settlement spread, Wampanoag land was taken, and in 1675 Massasoit's son Metacom led an uprising known as King Philip's War. It was devastating for both sides, proportionally among the deadliest conflicts in American history. Metacom was killed in 1676, and many Native captives, including his wife and son, were sold into slavery in the West Indies.
+
+## The National Day of Mourning
+
+In 1970 the Aquinnah Wampanoag leader Wamsutta Frank James was invited to speak at a celebration of the Pilgrims' landing, but his speech about the suffering of his people was rejected. He and others gathered instead on Cole's Hill above Plymouth Rock. Since then the United American Indians of New England have held a National Day of Mourning there every Thanksgiving Day. The Mashpee and Aquinnah Wampanoag still live in their homeland today, and many families both honor the holiday's spirit of gratitude and insist on the fuller history.`,
+    keyPoints: [
+      "An epidemic around 1616–1619 emptied Patuxet, where Plymouth was built, and weakened the Wampanoag.",
+      "Tisquantum had been kidnapped and enslaved before returning to serve as interpreter; Massasoit allied with Plymouth for strategic reasons.",
+      "The 1621 feast lasted three days with about 90 Wampanoag men and about 50 English; the colonists did not call it a thanksgiving.",
+      "The 'First Thanksgiving' label dates from 1841; Lincoln made Thanksgiving a national holiday in 1863.",
+      "The alliance ended in King Philip's War (1675–76), with devastating Native losses.",
+      "Since 1970 a National Day of Mourning has been held at Plymouth on Thanksgiving Day."
+    ],
+    questions: [
+      "How did the epidemic shape both the Pilgrims' survival and Massasoit's decision to ally with them?",
+      "Why would 19th-century Americans want the Pilgrim-and-Indian story as a national origin myth?",
+      "How might a family celebrate Thanksgiving while also telling the fuller history?"
+    ]
+  },
+  "A Brief History of the Salem Witch Trials": {
+    minutes: 6,
+    body: `In 1692 a farming village in Massachusetts tore itself apart. Before the panic ended, more than 200 people had been accused of witchcraft, 19 had been hanged, one man had been pressed to death with stones, and several more had died in jail. The Salem witch trials have become a byword for hysteria and injustice, and to understand them we need to start with the Puritan world that produced them.
+
+## A city upon a hill
+
+The Puritans were English Protestants who wanted to purify the Church of England of Catholic practices. Unlike the Plymouth Separatists, most did not formally break with the church. In 1630 a fleet led by John Winthrop brought about 700 colonists to found the Massachusetts Bay Colony around Boston. In a lay sermon, A Model of Christian Charity, Winthrop told them they would be as a city upon a hill, with the eyes of all people upon them; if they failed God, they would become a story and a byword through the world. During the Great Migration of the 1630s about 20,000 English people came to New England.
+
+The colony was not a democracy and not a place of religious freedom. Voting was limited to male church members, and dissenters were expelled. Roger Williams, who argued for separating church and state, was banished in 1635 and founded Providence, Rhode Island, in 1636. Anne Hutchinson, who held religious meetings and claimed direct revelation, was tried and banished in 1638.
+
+## Fear in the 1690s
+
+By 1692 Massachusetts was anxious. The colony had lost its charter in 1684 and was waiting for a new one. Brutal frontier wars with the French and their Wabanaki allies were bringing refugees south. The memory of King Philip's War (1675–76), in which Native forces under Metacom destroyed or damaged dozens of English towns before being crushed, was still fresh. Salem Village itself was divided by bitter quarrels over land and its minister, Samuel Parris.
+
+## How it began
+
+In January 1692 Parris's nine-year-old daughter Betty and her eleven-year-old cousin Abigail Williams began having fits, screaming and contorting their bodies. A doctor suggested witchcraft. Pressed to name who was tormenting them, the girls accused Tituba, an enslaved woman in the Parris household, and two other marginal women, Sarah Good and Sarah Osborne. Tituba confessed, describing the Devil and a conspiracy of witches, and her confession made the threat seem real and widespread. More accusers and accused followed, including respected church members such as Rebecca Nurse.
+
+## The court
+
+In May the new governor, William Phips, set up a special Court of Oyer and Terminer. Its judges, including William Stoughton and Samuel Sewall, accepted *spectral evidence*: testimony that the accused person's spirit had appeared to and tormented the victim, something only the accuser could see. Accused people who confessed and named others were generally spared; those who insisted on their innocence were hanged. The first execution, of Bridget Bishop, took place in June. Eighteen more people, mostly women but also men such as John Proctor and the former minister George Burroughs, were hanged by September. Giles Corey, who refused to enter a plea, was crushed under heavy stones.
+
+## The end
+
+By autumn, accusations reached prominent people, including the governor's wife. Ministers led by Increase Mather argued that spectral evidence was unreliable, writing that it was better that ten suspected witches escape than one innocent person be condemned. Phips dissolved the court in October 1692 and later freed the remaining prisoners. In 1697 Sewall publicly apologized, and in 1706 accuser Ann Putnam Jr. asked forgiveness. Massachusetts reversed convictions over the following centuries; the last person cleared was Elizabeth Johnson Jr., exonerated in 2022. In 2016 researchers confirmed Proctor's Ledge as the execution site.
+
+## Why did it happen?
+
+Historians offer many explanations, often combined: village feuds over land and power, fear generated by frontier war, the vulnerability of poor, independent or quarrelsome women, and a religious culture that saw the Devil at work in ordinary misfortune. A popular theory that ergot fungus in rye caused the girls' symptoms has little support among historians. In 1953 Arthur Miller's play *The Crucible* used Salem to criticize the anti-Communist hearings of his own day.`,
+    keyPoints: [
+      "Winthrop's 1630 'city upon a hill' sermon framed Massachusetts Bay as a model community; dissenters like Roger Williams and Anne Hutchinson were banished.",
+      "In 1692 fits suffered by girls in Salem Village led to accusations against Tituba, Sarah Good and Sarah Osborne, then many more.",
+      "Over 200 people were accused; 19 were hanged and Giles Corey was pressed to death.",
+      "The court accepted spectral evidence; confessors were usually spared while those who maintained innocence were executed.",
+      "Frontier war, the memory of King Philip's War, village feuds and religious fear all contributed."
+    ],
+    questions: [
+      "Why was spectral evidence so dangerous for the accused?",
+      "Why did confessing save lives while telling the truth could cost them?",
+      "What modern situations have been compared to a witch hunt, and is the comparison fair?"
+    ]
+  },
+  "American Revolution, 1763–1783 (primary source timeline)": {
+    minutes: 6,
+    body: `The Library of Congress gathers letters, broadsides, maps and newspapers that let you watch the American Revolution unfold. Read together, they show how a quarrel over taxes became a war for independence in barely a dozen years.
+
+## The debt of victory
+
+In 1763 Britain won the Seven Years' War (in North America, the French and Indian War) and took Canada and the land east of the Mississippi from France. Victory left Britain deeply in debt and responsible for a vast territory. To prevent new wars with Native nations after Pontiac's War, the Proclamation of 1763 barred colonists from settling west of the Appalachians, angering land-hungry colonists and speculators, including George Washington. Parliament also believed the colonists, who had benefited from the war, should help pay for their own defense.
+
+## Taxes and protest
+
+- **Sugar Act (1764):** tightened customs enforcement on molasses.
+- **Stamp Act (1765):** required stamped paper for newspapers, legal documents, playing cards and more. It was the first direct tax Parliament placed on the colonies. Colonists replied that they could only be taxed by their own elected assemblies: no taxation without representation. The Stamp Act Congress met, merchants boycotted British goods, and groups such as the Sons of Liberty intimidated stamp distributors. Parliament repealed the tax in 1766 but passed the Declaratory Act, insisting it could legislate for the colonies in all cases whatsoever.
+- **Townshend Acts (1767):** duties on glass, lead, paint, paper and tea, met with new boycotts. British troops were sent to Boston in 1768.
+
+## Boston Massacre and Tea Party
+
+On March 5, 1770, a crowd taunted British soldiers on King Street in Boston; the soldiers fired, killing five people, including Crispus Attucks, a man of African and Native descent. Paul Revere's engraving turned the event into propaganda. John Adams defended the soldiers in court, and most were acquitted, because he believed everyone deserved a fair trial. The Townshend duties were repealed, except on tea.
+
+The Tea Act of 1773 actually made legal tea cheaper but kept the tax and gave the East India Company a monopoly. On December 16, 1773, men loosely disguised as Mohawks boarded three ships in Boston harbor and dumped 342 chests of tea into the water.
+
+## The Intolerable Acts
+
+Parliament responded in 1774 with the Coercive Acts, which colonists called the Intolerable Acts: Boston harbor was closed until the tea was paid for, the Massachusetts charter was altered, and troops could be quartered more easily. Instead of isolating Massachusetts, the punishment united the colonies. Twelve of them sent delegates to the First Continental Congress in Philadelphia in September 1774, which organized a boycott.
+
+## Lexington and Concord
+
+On the night of April 18, 1775, General Thomas Gage sent troops to seize militia weapons at Concord. Paul Revere, William Dawes and others rode to warn the countryside. At dawn on April 19, British regulars met militia on Lexington Green; shots were fired and eight Americans died. At Concord's North Bridge the militia fought back, and as the British marched back to Boston thousands of militiamen fired on them from behind walls and trees. The war had begun. Ralph Waldo Emerson later called it the shot heard round the world.
+
+## From war to independence
+
+The Second Continental Congress made George Washington commander of a new Continental Army in June 1775. Days later, at Bunker Hill (fought mostly on Breed's Hill), the British took the high ground above Boston but suffered over 1,000 casualties. Many colonists still hoped for reconciliation with the king, but in January 1776 Thomas Paine's *Common Sense* argued plainly for independence, and on July 4, 1776, Congress adopted the Declaration of Independence.
+
+## The rest of the story
+
+The Library's sources trace the war through Trenton, Saratoga, the French alliance, Valley Forge and the southern campaigns to the surrender at Yorktown in 1781 and the Treaty of Paris in 1783, in which Britain recognized the independence of the United States.`,
+    keyPoints: [
+      "Debt from the Seven Years' War led Parliament to tax the colonies; the Proclamation of 1763 angered settlers.",
+      "The Stamp Act (1765) prompted the slogan 'no taxation without representation' and organized resistance.",
+      "The Boston Massacre (1770) and Boston Tea Party (1773) escalated the conflict.",
+      "The Intolerable Acts (1774) punished Massachusetts but united the colonies in the First Continental Congress.",
+      "Fighting began at Lexington and Concord on April 19, 1775; independence was declared on July 4, 1776."
+    ],
+    questions: [
+      "Was Parliament's position that colonists should help pay for their defense unreasonable?",
+      "Why did punishing Boston unite the other colonies instead of isolating Massachusetts?",
+      "Why did John Adams defend the British soldiers, and what does that say about the rule of law?"
+    ]
+  },
+  "Saratoga (battle overview)": {
+    minutes: 6,
+    body: `In autumn 1777 a British army surrendered in upstate New York. The Battles of Saratoga are often called the turning point of the American Revolution, not because they ended the war, but because they convinced France to enter it. To see why, we have to follow Washington's army from its darkest days.
+
+## Washington's army
+
+George Washington, a Virginia planter and veteran of the French and Indian War, took command of the Continental Army in July 1775. His soldiers were short enlistment volunteers, poorly supplied and often unpaid. After forcing the British out of Boston in March 1776 by placing cannon on Dorchester Heights, Washington lost New York that summer and fall at Long Island and Manhattan. His army retreated across New Jersey, shrinking as enlistments ran out. Thomas Paine wrote: These are the times that try men's souls.
+
+## Trenton and Princeton
+
+On the night of December 25–26, 1776, Washington led about 2,400 men across the ice-choked Delaware River and, on the morning of December 26, surprised a garrison of Hessian soldiers, German troops hired by Britain, at Trenton, capturing about 900. A week later he won again at Princeton. These small victories saved the cause by restoring morale and encouraging men to re-enlist.
+
+## Burgoyne's plan
+
+For 1777 British General John Burgoyne proposed to march south from Canada down Lake Champlain and the Hudson River to Albany, cutting New England off from the other states. He expected support from forces moving east along the Mohawk Valley and north from New York City. But General William Howe chose instead to attack Philadelphia, which he captured in September. The eastern column was stopped at Fort Stanwix and the bloody Battle of Oriskany, where Haudenosaunee warriors fought on both sides. Burgoyne's own army, slowed by wilderness and supply problems, lost nearly a thousand men at Bennington in August.
+
+## Two battles
+
+Near Saratoga, American forces under General Horatio Gates had fortified Bemis Heights above the Hudson.
+
+- **Freeman's Farm (September 19, 1777):** Burgoyne attacked; Daniel Morgan's riflemen picked off British officers. The British held the field but lost about twice as many men.
+- **Bemis Heights (October 7, 1777):** Burgoyne attacked again and was driven back. Benedict Arnold, who had been relieved of command after quarrelling with Gates, rode into the fight and led the assault on British redoubts until he was badly wounded in the leg. Three years later Arnold would turn traitor.
+
+Surrounded and outnumbered, Burgoyne surrendered on October 17, 1777, with about 5,900 men.
+
+## The French alliance
+
+France had been secretly supplying the Americans with money and weapons, hoping to avenge its defeat in 1763, but it hesitated to commit until the Americans proved they could win. Saratoga provided that proof. Benjamin Franklin, already a celebrity in Paris, negotiated treaties of alliance and commerce signed on February 6, 1778. Spain joined the war as France's ally in 1779, and the Dutch were at war with Britain from 1780. The rebellion had become a global war, and Britain now had to defend the Caribbean, Gibraltar and India as well.
+
+## Valley Forge
+
+Meanwhile, Washington's army spent the winter of 1777–78 at Valley Forge, Pennsylvania, about 12,000 soldiers in log huts. Shortages of food, clothing and shoes were severe, and perhaps 1,700 to 2,000 men died, mostly of disease. In February 1778 the Prussian officer Friedrich Wilhelm von Steuben arrived and began drilling the army in standard formations and bayonet use. His training, later written up as the Blue Book manual, made the Continentals a more professional force, as they showed at Monmouth in June 1778. Volunteers such as the young Marquis de Lafayette also served at Washington's side.
+
+## Why it matters
+
+Saratoga ended British hopes of a quick victory in the north and turned a colonial rebellion into an international war Britain could not easily win.`,
+    keyPoints: [
+      "After losing New York in 1776, Washington revived the cause with surprise victories at Trenton (Dec. 26, 1776) and Princeton.",
+      "Burgoyne's plan to split New England from the other states failed when support never arrived.",
+      "Americans under Gates, with Morgan and Arnold, won at Freeman's Farm and Bemis Heights; Burgoyne surrendered on October 17, 1777.",
+      "Saratoga persuaded France to sign an alliance in February 1778; Spain and the Dutch later joined the war against Britain.",
+      "At Valley Forge (1777–78) the army suffered terribly but was drilled into a professional force by von Steuben."
+    ],
+    questions: [
+      "Why were small victories like Trenton so important to the American cause?",
+      "Why is Saratoga called a turning point even though the war lasted four more years?",
+      "How did Valley Forge change the Continental Army?"
+    ]
+  },
+  "Yorktown (battle overview)": {
+    minutes: 6,
+    body: `On October 19, 1781, British General Charles Cornwallis surrendered his army at Yorktown, Virginia. It was the last major battle of the Revolutionary War, and it happened only because an American army, a French army and a French fleet arrived at the same place at the same time. To reach Yorktown we have to follow the war south.
+
+## The southern strategy
+
+After Saratoga and the French alliance, the war in the north reached a stalemate. British leaders turned south, believing that large numbers of Loyalists in Georgia and the Carolinas would rise to help them, and that enslaved people would flee to British lines. The British captured Savannah in December 1778. In May 1780 they took Charleston, South Carolina, capturing about 5,000 American soldiers, the worst American defeat of the war. In August 1780 Cornwallis crushed Horatio Gates, the victor of Saratoga, at Camden.
+
+## A brutal civil war
+
+The southern war was savage. Patriot and Loyalist militias burned farms, executed prisoners and settled old scores. British cavalry commander Banastre Tarleton became infamous among Patriots after the Waxhaws fight in 1780. Then the tide turned:
+
+- **Kings Mountain (October 1780):** frontier Patriot militia destroyed a Loyalist force on a South Carolina ridge.
+- **Cowpens (January 17, 1781):** Daniel Morgan used his militia and Continentals brilliantly to defeat Tarleton.
+- **Nathanael Greene:** Washington's choice to command in the South, Greene avoided decisive defeat and wore the British down. At Guilford Courthouse in March 1781 Cornwallis won the field but lost a quarter of his army. As Greene put it, they fought, got beat, rose and fought again.
+
+## Cornwallis moves to Virginia
+
+Cornwallis marched into Virginia and, under orders to secure a naval base, fortified the small tobacco port of Yorktown on a peninsula in Chesapeake Bay in the summer of 1781. He expected the Royal Navy to supply or rescue him.
+
+## The trap
+
+Washington had planned to attack New York with the French army of the Comte de Rochambeau. When he learned that a large French fleet under the Comte de Grasse was sailing from the Caribbean to the Chesapeake, he changed plans. Leaving a small force to fool the British in New York, Washington and Rochambeau marched their armies some 400 miles south. Lafayette's troops kept Cornwallis pinned in Virginia. On September 5, 1781, de Grasse's fleet fought a British fleet at the Battle of the Chesapeake (the Virginia Capes), and the British sailed back to New York. Cornwallis was cut off.
+
+## The siege
+
+Roughly 17,000 to 19,000 American and French troops, close to half of them French, surrounded some 8,000 to 9,000 British and German soldiers. Siege trenches crept closer and artillery pounded the town. On the night of October 14, French troops and Americans, the latter led by Alexander Hamilton, stormed two key redoubts. After a failed escape attempt across the York River, Cornwallis asked for terms. On October 19 his troops marched out and laid down their arms. Cornwallis claimed illness; his deputy, Charles O'Hara, offered his sword to Rochambeau, who directed him to Washington, who in turn directed him to his own second in command, Benjamin Lincoln.
+
+## The Treaty of Paris
+
+The war did not end at once. Fighting continued at sea and on the frontier, and British troops held New York, Charleston and Savannah. But Yorktown broke Parliament's will. In March 1782 Lord North's government fell. Peace talks in Paris, conducted for the Americans by Franklin, John Adams and John Jay, produced the Treaty of Paris, signed on September 3, 1783. Britain recognized American independence and set generous borders reaching the Mississippi River. The treaty said nothing about Native nations who had fought as British allies, and their lands were treated as American. The last British troops left New York on November 25, 1783, and in December Washington resigned his commission, returning power to Congress.`,
+    keyPoints: [
+      "Britain shifted to a southern strategy, taking Savannah (1778) and Charleston (1780) and winning at Camden.",
+      "Kings Mountain, Cowpens and Greene's war of attrition wore down Cornwallis.",
+      "A French fleet under de Grasse blocked the Chesapeake while Washington and Rochambeau marched south.",
+      "Cornwallis surrendered at Yorktown on October 19, 1781; French forces were essential to the victory.",
+      "The Treaty of Paris (September 3, 1783) recognized independence but ignored Native nations allied with Britain."
+    ],
+    questions: [
+      "Why did the British expect the South to be easier to win?",
+      "How much credit for Yorktown belongs to France?",
+      "Why might Washington's resignation in 1783 be as important as his victory?"
+    ]
+  },
+  "Dunmore's Proclamation and Black Loyalists": {
+    minutes: 6,
+    body: `The Declaration of Independence proclaimed that all men are created equal, yet about one in five people in the thirteen colonies was enslaved. For Black Americans the question was not simply Patriot or Loyalist, but which side offered a real chance at freedom. Their choices, along with those of Loyalists, Native nations and women, show that the Revolution was many revolutions at once.
+
+## Dunmore's Proclamation
+
+In November 1775 John Murray, Earl of Dunmore and royal governor of Virginia, issued a proclamation declaring martial law and offering freedom to enslaved people of rebels who were able and willing to bear arms for the king. It was a military measure, not an antislavery one: Dunmore himself held enslaved people, and the offer did not apply to Loyalist slaveholders. Still, hundreds escaped to join his Ethiopian Regiment, whose soldiers reportedly wore sashes reading Liberty to Slaves. Defeat at Great Bridge in December 1775 and a smallpox epidemic devastated Dunmore's forces, and he left Virginia in 1776. But the proclamation terrified slaveholders and pushed many white Southerners toward independence. In 1779 General Henry Clinton's Philipsburg Proclamation extended the offer of freedom to enslaved people who fled to British lines, whether or not they fought.
+
+## Black Patriots
+
+Black men also fought for the Revolution. They were at Lexington, Concord and Bunker Hill, where Peter Salem and Salem Poor were noted for bravery. Washington at first barred Black enlistment but reversed course as he needed soldiers. In 1778 Rhode Island formed the 1st Rhode Island Regiment, which enlisted enslaved men promised freedom in return for service; it fought at the Battle of Rhode Island that August. Historians estimate that 5,000 to 8,000 Black men served the Patriot side in some capacity, many winning freedom, though some were re-enslaved. Several northern states began ending slavery during or after the war; Vermont's 1777 constitution banned adult slavery, and Pennsylvania passed a gradual abolition law in 1780.
+
+## Black Loyalists
+
+Larger numbers, perhaps 20,000 by some estimates, fled to the British. Many died of disease in crowded camps. When the war ended, Washington demanded the return of escaped people, including some who had fled from Mount Vernon. The British commander Sir Guy Carleton refused to hand back those who had reached British lines before the peace. Officers recorded about 3,000 names in the Book of Negroes and evacuated them from New York in 1783, most to Nova Scotia. There they faced cold, poor land, racism and broken promises. In 1792 about 1,200 sailed to Sierra Leone in West Africa and founded Freetown, led in part by the Black Loyalist Thomas Peters. Others, such as the preacher Boston King, left memoirs of their journeys.
+
+## Loyalists
+
+Perhaps a fifth of white colonists stayed loyal to the Crown. They included officials, Anglican clergy, merchants, recent immigrants and people who simply feared disorder. Many faced harassment, tarring and feathering, and confiscation of property. Some 60,000 Loyalists left with the British, along with about 15,000 enslaved people, many settling in Canada, where they shaped the future country.
+
+## Native nations
+
+Most Native nations concluded that an independent America hungry for western land was the greater threat, and many sided with Britain. The Haudenosaunee (Iroquois) Confederacy split: the Mohawk under Joseph Brant (Thayendanegea), along with most Seneca, Cayuga and Onondaga, fought for Britain, while most Oneida and Tuscarora supported the Americans. In 1779 the Sullivan Expedition burned about forty Haudenosaunee towns and their crops. The 1783 treaty ignored Britain's Native allies, and Brant led many Mohawk to the Grand River in present-day Ontario.
+
+## Women
+
+In March 1776 Abigail Adams urged her husband John to Remember the Ladies in the new laws, warning that women would not hold themselves bound by laws in which they had no voice. He treated it as a joke. Women ran farms and businesses, organized boycotts and raised money. Thousands of camp followers marched with the armies, cooking, washing and nursing. A few fought: Margaret Corbin took over a cannon at Fort Washington in 1776, and Deborah Sampson enlisted in 1782 disguised as Robert Shurtliff, serving more than a year before her identity was discovered. She later received a military pension.`,
+    keyPoints: [
+      "Dunmore's 1775 proclamation offered freedom to enslaved people of rebels who fought for Britain; it was a military tactic, not abolition.",
+      "An estimated 5,000–8,000 Black men served the Patriots, including in the 1st Rhode Island Regiment (1778).",
+      "About 3,000 Black Loyalists were evacuated from New York in 1783; about 1,200 later founded Freetown, Sierra Leone (1792).",
+      "Some 60,000 Loyalists left the United States; many settled in Canada.",
+      "The Haudenosaunee Confederacy split, with most nations siding with Britain and the Oneida and Tuscarora with the Americans.",
+      "Abigail Adams asked to 'Remember the Ladies'; camp followers and soldiers like Deborah Sampson took part in the war."
+    ],
+    questions: [
+      "Why did more enslaved people see the British, rather than the Patriots, as offering freedom?",
+      "Why did most Native nations side with Britain, and what did they gain or lose?",
+      "Does the Revolution look different when told through Loyalists, Black Americans, Native nations and women?"
+    ]
+  }
+});

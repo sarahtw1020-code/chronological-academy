@@ -27,7 +27,7 @@ COURSES.push({
         L("Stone tools: Oldowan to Acheulean", "Archaeology", ["tc"], "The first technology: how flaked stone and the hand axe made a new way of life possible."),
         L("Fire and cooking", "Anthropology", ["tc","nb"], "Richard Wrangham's cooking hypothesis: did fire make our brains bigger?"),
         L("The original affluent society?", "Economics / Anthropology", ["ec","pj"], "Marshall Sahlins's argument that foragers worked fewer hours than farmers. Evidence from the !Kung and Hadza."),
-        L("The Prometheus myth", "Myth & Literature", ["tc","ge"], "Stolen fire as gift and curse; the first story about technology.")
+        L("The Prometheus myth", "Myth & Literature", ["tc","ge","gm"], "Stolen fire as gift and curse; the first story about technology.")
       ],
       watch: [R("The Agricultural Revolution (and the Paleolithic before it)", "Crash Course World History"), R("How Did Humans Discover Fire?", "PBS Eons"), R("When Did Humans Start Making Stone Tools?", "PBS Eons"), R("The Paleolithic Age", "Khan Academy")],
       listen: [R("The Paleolithic", "In Our Time (BBC)"), R("Prehistoric Britain", "The Rest Is History")],
@@ -52,14 +52,15 @@ COURSES.push({
       lessons: [
         L("Chauvet, Lascaux & Altamira", "Art History", ["ab","mm"], "Painted horses, lions and bison 36,000–17,000 years old. What were they for?"),
         L("Sulawesi & the oldest figurative art", "Art History", ["ab","kn"], "A pig painting in Indonesia over 45,000 years old shows art was not only a European story."),
-        L("Burial & the birth of religion", "Religion", ["mm"], "Grave goods, red ochre, Sungir's beaded burials: the first beliefs about death."),
-        L("Shamanism & animism", "Religion / Anthropology", ["nb","mc"], "Spirits in animals, rivers and mountains; the shaman as healer and guide."),
-        L("Venus figurines", "Art / Anthropology", ["ab","lv"], "The Venus of Willendorf and Hohle Fels: fertility, beauty or self-portrait?")
+        L("Burial & the birth of religion", "Religion", ["mm","gm"], "Grave goods, red ochre, Sungir's beaded burials: the first beliefs about death."),
+        L("Shamanism & animism", "Religion / Anthropology", ["nb","mc","gm"], "Spirits in animals, rivers and mountains; the shaman as healer and guide."),
+        L("Venus figurines", "Art / Anthropology", ["ab","lv","gm"], "The Venus of Willendorf and Hohle Fels: fertility, beauty or self-portrait?"),
+        L("The first gods? Goddesses, shamans and temples", "Religion / Archaeology", ["gm","mm","kn"], "Was there a prehistoric Great Mother Goddess? Were cave painters shamans? Was Göbekli Tepe a temple? How archaeologists argue about belief from objects that cannot speak.")
       ],
       watch: [R("Cave of Forgotten Dreams (trailer & clips)", "Werner Herzog"), R("Lascaux Cave Paintings", "Smarthistory"), R("Prehistoric Art", "Khan Academy / Smarthistory"), R("Why Did Early Humans Make Art?", "TED-Ed")],
       listen: [R("Cave Art", "In Our Time (BBC)"), R("The Origins of Religion", "Philosophize This!")],
-      read: [R("Lascaux Cave", "World History Encyclopedia", "https://www.worldhistory.org/Lascaux_Cave/"), R("Chauvet Cave", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/1426/"), R("Paleolithic Art, an introduction", "Smarthistory", "https://smarthistory.org/paleolithic-art-an-introduction/")],
-      homework: ["Create a 'cave painting' of something you'd want people 30,000 years from now to know about you", "Read book of choice"]
+      read: [R("Lascaux Cave", "World History Encyclopedia", "https://www.worldhistory.org/Lascaux_Cave/"), R("Chauvet Cave", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/1426/"), R("Paleolithic Art, an introduction", "Smarthistory", "https://smarthistory.org/paleolithic-art-an-introduction/"), R("Mother goddess", "Encyclopaedia Britannica", "https://www.britannica.com/topic/mother-goddess")],
+      homework: ["Create a 'cave painting' of something you'd want people 30,000 years from now to know about you", "Read book of choice", "Write a short case for and against calling the Venus of Willendorf a goddess"]
     },
     {
       n: "4", title: "The Mesolithic: After the Ice", focus: "A warming world, new tools and the first settled villages (c. 10,000 – 8000 BC)",
@@ -80,7 +81,7 @@ COURSES.push({
         L("Domestication", "Biology / Archaeology", ["nb","tc"], "Wheat, barley, rice, maize, dogs, sheep, cattle: how humans and species changed each other."),
         L("Independent centers of farming", "Geography", ["kn","nb"], "The Fertile Crescent, China's Yangtze & Yellow Rivers, Mesoamerica, the Andes, New Guinea."),
         L("Disease, diet & 'the worst mistake'", "Anthropology", ["kn","ec"], "Jared Diamond's essay and the evidence from skeletons: shorter, sicker farmers."),
-        L("Cain and Abel", "Religion & Literature", ["ge"], "Farmer kills herder: the Bible's first murder as a memory of the farming revolution?")
+        L("Cain and Abel", "Religion & Literature", ["ge","gm"], "Farmer kills herder: the Bible's first murder as a memory of the farming revolution?")
       ],
       watch: [R("The Agricultural Revolution", "Crash Course World History"), R("The Neolithic Revolution", "History Matters"), R("The Neolithic Revolution", "Khan Academy"), R("Why Did Humans Start Farming?", "TED-Ed")],
       listen: [R("The Neolithic Revolution", "In Our Time (BBC)"), R("Against the Grain with James C. Scott", "New Books Network")],
@@ -90,7 +91,7 @@ COURSES.push({
     {
       n: "6", title: "Villages, Monuments & the First Inequality", focus: "Göbekli Tepe, Çatalhöyük, Stonehenge, and the rise of property (c. 9500 – 3000 BC)",
       lessons: [
-        L("Göbekli Tepe & sacred places", "Archaeology", ["mm","ab"], "The world's oldest known monumental site (c. 9500 BC): did temples come before farms?"),
+        L("Göbekli Tepe & sacred places", "Archaeology", ["mm","ab","gm"], "The world's oldest known monumental site (c. 9500 BC): did temples come before farms?"),
         L("Çatalhöyük", "Archaeology", ["lv","pj"], "A town of thousands with no streets and few signs of rulers. A more equal society?"),
         L("Stonehenge & megaliths", "Archaeology / Astronomy", ["kn","nb","ab"], "Solstice alignments and the people who moved bluestones from Wales."),
         L("Property, surplus & inequality", "Economics / Philosophy", ["ec","pj","ge"], "Rousseau's claim that private property was the root of evil; the first elites."),
@@ -108,15 +109,17 @@ COURSES.push({
     B("Guns, Germs, and Steel", "Jared Diamond", "1997", ["tc","pj","nb"], "Why did farming arise where it did, and what followed?", "core"),
     B("Catching Fire: How Cooking Made Us Human", "Richard Wrangham", "2009", ["tc","nb"], "A bold hypothesis about fire and the human brain.", "core"),
     B("Against the Grain", "James C. Scott", "2017", ["pj","ec"], "A deep history of the earliest states and why people resisted them.", "deep"),
-    B("The Hero with a Thousand Faces", "Joseph Campbell", "1949", ["mm","mc","ab"], "The patterns underneath world mythology.", "classic"),
+    B("The Hero with a Thousand Faces", "Joseph Campbell", "1949", ["mm","mc","ab","gm"], "The patterns underneath world mythology.", "classic"),
     B("Discourse on Inequality", "Jean-Jacques Rousseau", "1755", ["pj","ge","ec"], "'The first man who, having enclosed a piece of ground, bethought himself of saying This is mine...'", "classic"),
-    B("Genesis 2–4 (Eden, the Fall, Cain & Abel)", "Hebrew Bible", "c. 6th c. BCE (compiled)", ["ge","mm"], "A memory of the move from foraging to farming, and the first stories of sin and murder.", "classic"),
+    B("Genesis 2–4 (Eden, the Fall, Cain & Abel)", "Hebrew Bible", "c. 6th c. BCE (compiled)", ["ge","mm","gm"], "A memory of the move from foraging to farming, and the first stories of sin and murder.", "classic"),
     B("Aesop's Fables", "Aesop (attributed)", "c. 6th c. BCE (oral, far older)", ["ge","pj"], "The oldest kind of moral story: animals teaching right and wrong.", "classic"),
     B("Humankind: A Hopeful History", "Rutger Bregman", "2019", ["ge","pj"], "Argues humans are basically decent; a debate partner for Hobbes.", "core"),
     B("The Clan of the Cave Bear", "Jean M. Auel", "1980", ["lv","mc"], "Novel imagining life between Neanderthals and Homo sapiens.", "novel"),
     B("The Inheritors", "William Golding", "1955", ["ge","mc"], "Golding (Lord of the Flies) tells the end of the Neanderthals from their side.", "novel"),
     B("Wolf Brother", "Michelle Paver", "2004", ["nb","lv"], "A boy and a wolf cub in a richly researched Mesolithic forest world.", "novel"),
-    B("The Storytelling Animal", "Jonathan Gottschall", "2012", ["mc","ab"], "Why the human brain is built for stories.", "core")
+    B("The Storytelling Animal", "Jonathan Gottschall", "2012", ["mc","ab"], "Why the human brain is built for stories.", "core"),
+    B("The Language of the Goddess", "Marija Gimbutas", "1989", ["gm","lv","ab"], "The famous (and much-criticized) case that Old Europe worshipped a Great Goddess. Read it alongside its critics.", "deep"),
+    B("The Mind in the Cave", "David Lewis-Williams", "2002", ["gm","mc","ab"], "The shamanic, altered-states theory of cave art, argued by its leading champion.", "deep")
   ],
   materials: {
     documentaries: [R("Cave of Forgotten Dreams", "Werner Herzog (2010)"), R("Walking with Cavemen", "BBC (2003)"), R("The Day the World Took Off: Episode 1", "Channel 4"), R("Origins: The Journey of Humankind", "National Geographic")],
@@ -137,7 +140,9 @@ COURSES.push({
       C("Stratigraphy", "Reading layers of soil; deeper layers are usually older."),
       C("Animism", "Belief that animals, places and natural objects have spirits."),
       C("Megalith", "A large stone used to build a monument, such as Stonehenge."),
-      C("Fertile Crescent", "The arc of land from the Nile to the Tigris and Euphrates where early farming began.")
+      C("Fertile Crescent", "The arc of land from the Nile to the Tigris and Euphrates where early farming began."),
+      C("Mother goddess hypothesis", "The contested idea that prehistoric peoples worshipped a single Great Goddess of fertility, based mainly on female figurines."),
+      C("Shamanistic theory of cave art", "David Lewis-Williams's argument that some cave images record visions seen in trance by ritual specialists; influential but debated.")
     ],
     timeline: [
       T("3.3 million years ago", "Earliest known stone tools (Lomekwi, Kenya)"),
@@ -150,6 +155,8 @@ COURSES.push({
       T("c. 65,000–50,000 years ago", "Humans reach Australia"),
       T("c. 45,500 years ago", "Sulawesi pig painting, among the oldest figurative art"),
       T("c. 36,000 years ago", "Chauvet Cave paintings"),
+      T("c. 35,000–40,000 years ago", "Venus of Hohle Fels carved from mammoth ivory, the oldest undisputed figurine of a human body"),
+      T("c. 30,000 years ago", "Venus of Willendorf carved from oolite stone (a 2022 study traced the stone to northern Italy)"),
       T("c. 17,000 years ago", "Lascaux Cave paintings"),
       T("10,000 BC", "Mesolithic Age begins: transition to farming"),
       T("c. 10,000 BC", "Neolithic Revolution: agriculture begins in the Fertile Crescent"),
@@ -158,7 +165,7 @@ COURSES.push({
       T("c. 7400 BC", "Çatalhöyük settled"),
       T("c. 7000 BC", "Rice farming in the Yangtze valley; Mehrgarh in South Asia"),
       T("c. 3300 BC", "Ötzi the Iceman dies in the Alps"),
-      T("c. 3000 BC", "Stonehenge's first phase; end of the Neolithic as writing and bronze arrive")
+      T("c. 3000 BC", "Stonehenge's first phase; end of the Neolithic as writing and bronze arrive"),
     ],
     people: [
       P("Mary & Louis Leakey", "Pioneered East African discoveries of early humans and their tools"),
@@ -168,7 +175,9 @@ COURSES.push({
       P("Ian Hodder", "Led the modern excavations at Çatalhöyük"),
       P("Christopher Henshilwood", "Excavated Blombos Cave's engraved ochre"),
       P("Marshall Sahlins", "Argued foragers were the 'original affluent society'"),
-      P("Jared Diamond", "Called agriculture 'the worst mistake in the history of the human race'")
+      P("Jared Diamond", "Called agriculture 'the worst mistake in the history of the human race'"),
+      P("Marija Gimbutas", "Archaeologist who argued Neolithic Europe worshipped a Great Goddess"),
+      P("David Lewis-Williams", "Proposed that much rock and cave art is linked to shamanic trance")
     ],
     vocab: [
       C("Hominin", "Humans and their extinct close relatives"),
@@ -218,7 +227,10 @@ COURSES.push({
       C("Radiocarbon dating", "Dating organic remains through carbon-14 decay"),
       C("Excavation", "Systematic digging of an archaeological site"),
       C("Doggerland", "Land bridge between Britain and Europe drowned c. 6500 BC"),
-      C("Pottery", "Fired clay vessels, a hallmark of many Neolithic cultures")
+      C("Pottery", "Fired clay vessels, a hallmark of many Neolithic cultures"),
+      C("Mother goddess", "Hypothetical prehistoric Great Goddess of fertility and life"),
+      C("Entoptic images", "Geometric patterns the brain produces in altered states, cited in shaman theories of cave art"),
+      C("Sanctuary", "Sacred place set apart for ritual or worship")
     ]
   },
   finalExam: {

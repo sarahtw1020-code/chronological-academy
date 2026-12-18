@@ -1035,3 +1035,259 @@ Notice that in Tolkien's reading, evil is not simply a puzzle to be explained aw
     ]
   }
 });
+
+// ── Gods & Goddesses additions (Norse, Shinto, Yoruba, Maya, Aztec) and Vlad the Impaler ──
+addReadings("middle-ages", {
+  "Norse Mythology": {
+    minutes: 6,
+    body: `The gods of the Vikings, Odin, Thor, Loki and Freyja, are some of the best-known gods in the world today, thanks to comics, films and video games. Yet the people who worshipped them left almost no written account of their beliefs. What survives was mostly written down in **Iceland in the 13th century**, more than two hundred years after the Icelanders accepted Christianity around the year 1000. The old myths reach us through Christian hands.
+
+## The sources
+
+The **Poetic Edda** is a collection of anonymous Old Norse poems preserved mainly in one manuscript, the *Codex Regius*, copied around 1270 and rediscovered in 1643. Some poems may be much older than the manuscript. The most famous, the **Völuspá** (The Seeress's Prophecy), tells the whole story of the cosmos from creation to destruction. The **Hávamál** (Sayings of the High One) gives Odin's advice on hospitality, friendship and wisdom.
+
+The **Prose Edda** was written around 1220 by **Snorri Sturluson**, an Icelandic chieftain, poet and politician. He wanted to preserve the old myths so that young poets could understand the references in traditional verse. As a Christian, he framed the gods in his prologue as human heroes from Troy whom people mistook for gods. His retellings are lively and indispensable, but scholars must always ask what he added or arranged. Other evidence includes runestones, place names, picture stones, the Danish history of Saxo Grammaticus, and outside observers such as Adam of Bremen, who described a great temple at Uppsala around 1070.
+
+## The world-tree
+
+At the center of the cosmos stands **Yggdrasil**, a huge ash tree whose roots and branches connect **nine worlds**, including Asgard (home of the gods), Midgard (the world of humans) and Hel (realm of the dead). At its roots lie wells of fate and wisdom, and the three **Norns** spin the destinies of gods and humans. A serpent gnaws at the roots, and a squirrel carries insults up and down the trunk. Even the tree is suffering, a sign that this cosmos is not eternal.
+
+## The gods
+
+**Odin**, the Allfather, is god of wisdom, poetry, magic, war and the dead. He gave one eye for a drink from the well of wisdom and, according to the Hávamál, hung himself on the tree for nine nights to win the secret of the runes. Two ravens, Huginn and Muninn (Thought and Memory), bring him news. Chosen warriors who fall in battle are carried by Valkyries to his hall, **Valhalla**.
+
+**Thor**, son of Odin, is the thunder god and protector of gods and humans against the giants. His hammer **Mjölnir** was worn as an amulet by ordinary people, and he was probably the most widely worshipped god of the Viking Age. **Frigg**, Odin's wife, knows the fate of all things but does not speak it. **Freyja**, of the Vanir family of gods, is goddess of love, fertility, magic and war; she receives half of the battle-dead in her hall. Our words *Wednesday* (Woden's day), *Thursday* (Thor's day) and *Friday* (usually traced to Frigg) preserve these names.
+
+**Loki** is the most puzzling figure: a shape-shifting trickster who gets the gods into trouble and then out of it, until he arranges the death of Odin's beloved son **Baldr** with a dart of mistletoe. Loki is bound in punishment, and his monstrous children, the wolf Fenrir and the world-serpent Jörmungandr, wait for the end.
+
+## Ragnarök
+
+The myths look ahead to **Ragnarök**, the "doom of the gods." After a winter of three winters, Loki and the giants break free. Fenrir swallows Odin; Thor kills the world-serpent but staggers nine steps and dies of its venom; fire engulfs the world, and it sinks into the sea. Then a green earth rises again, Baldr returns, and a human couple who sheltered in the tree repopulate the world. Whether the hopeful ending reflects Christian influence is still debated.
+
+## Why it matters
+
+Norse myth is a religion of courage in the face of certain defeat. The gods know they will lose and fight anyway. That idea of heroic fate also echoes in Beowulf and in Tolkien's work, which drew heavily on these Icelandic sources.`,
+    keyPoints: [
+      "Most Norse myths survive in texts written in Christian Iceland in the 13th century.",
+      "The Poetic Edda (Codex Regius, c. 1270) and Snorri Sturluson's Prose Edda (c. 1220) are the main sources.",
+      "Yggdrasil, the world-tree, links nine worlds including Asgard, Midgard and Hel.",
+      "Odin seeks wisdom at great cost; Thor defends against giants; Loki is the trickster who causes Baldr's death.",
+      "Ragnarök brings the death of the gods and the world, followed by a renewed earth."
+    ],
+    questions: [
+      "How should knowing that a Christian wrote the Prose Edda change the way we read it?",
+      "Why might ordinary Vikings have worshipped Thor more than Odin?",
+      "What does a religion in which the gods know they will lose say about the values of its believers?"
+    ]
+  },
+
+  "Shinto": {
+    minutes: 5,
+    body: `Shinto, "the way of the kami," is Japan's native religious tradition. It has no single founder, no fixed creed and, for most of its history, no one holy book. Instead it centers on the **kami**: sacred powers or spirits found in gods of myth, in ancestors and heroes, and in striking parts of nature such as mountains, waterfalls, ancient trees and rocks. Japanese tradition speaks of *yaoyorozu no kami*, "eight million kami," meaning countless.
+
+## The Kojiki and Nihon Shoki
+
+Shinto's great myths were written down in the early 700s, when Japan's imperial court was building a centralized state on the Chinese model. The **Kojiki** (Record of Ancient Matters), compiled by the courtier **Ō no Yasumaro** and presented in **712**, is Japan's oldest surviving book. It was followed in **720** by the **Nihon Shoki** (Chronicles of Japan). Both begin with the creation of the world and run on into the history of the emperors, a design that made the ruling family's authority part of the sacred order.
+
+## Izanagi and Izanami
+
+In the beginning, the divine couple **Izanagi** (He Who Invites) and **Izanami** (She Who Invites) stand on the Floating Bridge of Heaven and stir the ocean with a jeweled spear. Brine dripping from its tip forms the first island. They marry and give birth to the islands of Japan and to many kami. But when Izanami gives birth to the fire god, she is burned and dies.
+
+Grieving, Izanagi follows her to **Yomi**, the land of the dead. She asks him not to look at her, but he lights a torch and sees her body rotting. Ashamed and furious, she chases him out. He blocks the entrance with a boulder, and from opposite sides they speak the words that bring death and birth into the world: she will kill a thousand people a day, and he will cause fifteen hundred to be born.
+
+## Amaterasu and Susanoo
+
+Polluted by Yomi, Izanagi bathes in a river. From his left eye is born **Amaterasu**, the sun goddess; from his right eye **Tsukuyomi**, the moon god; and from his nose **Susanoo**, the unruly storm god. Susanoo wrecks his sister's rice fields and defiles her hall, and Amaterasu retreats into a cave, plunging the world into darkness. The other kami gather outside. The goddess **Ame-no-Uzume** performs a wild dance that makes the gods roar with laughter. Curious, Amaterasu peeks out, sees her reflection in a mirror hung on a tree, and is drawn out, restoring light.
+
+Susanoo is banished to earth, where he redeems himself by slaying an eight-headed serpent and finding a sword in its tail. Later, Amaterasu's grandson **Ninigi** descends to rule Japan bearing a mirror, a sword and a jewel, and his great-grandson becomes **Jimmu**, the legendary first emperor. These three objects are still the **Imperial Regalia** of Japan.
+
+## Shrines, purity and festivals
+
+Shinto worship happens at **shrines**, marked by a **torii** gate separating sacred from ordinary space. Visitors purify their hands and mouths with water, bow, clap and pray. Purity and the removal of pollution are central themes, echoing Izanagi's bath. Seasonal **matsuri** (festivals) carry the kami through the streets in portable shrines. The most sacred site, the **Ise Grand Shrine**, honors Amaterasu and is ritually rebuilt every twenty years.
+
+## Shinto and history
+
+For centuries Shinto and Buddhism blended, with kami often seen as forms of buddhas. In 1868 the Meiji government separated them and later promoted **State Shinto**, which taught the emperor's divine descent and fed wartime nationalism. After 1945 it was disestablished, and in 1946 the emperor publicly denied being a living god. Today Shinto is mostly a matter of practice: many Japanese visit shrines at New Year or for blessings without calling themselves religious.`,
+    keyPoints: [
+      "Shinto centers on kami, sacred powers found in gods, ancestors and nature.",
+      "The Kojiki (712) and Nihon Shoki (720) record the myths and link them to the imperial family.",
+      "Izanagi and Izanami create Japan; Izanami's death and Izanagi's visit to Yomi explain death and pollution.",
+      "Amaterasu, the sun goddess, hides in a cave after Susanoo's outrages and is lured out with dance and a mirror.",
+      "State Shinto promoted the emperor's divinity until 1945; today Shinto is largely a practice of shrines and festivals."
+    ],
+    questions: [
+      "Why would a royal court in the 700s want myths of creation to flow directly into the history of its own family?",
+      "Compare Izanagi's journey to Yomi with Orpheus's descent to the underworld. What do both stories suggest about death?",
+      "Can a religion be centered on practice rather than belief? What would that mean for someone who says they are 'not religious'?"
+    ]
+  },
+
+  "Orisha": {
+    minutes: 6,
+    body: `The **Yoruba** people, today numbering tens of millions mainly in southwestern Nigeria and neighboring Benin and Togo, developed one of the world's richest religious traditions. It survived not only in West Africa but across the Atlantic, carried by enslaved people to Cuba, Brazil, Trinidad and beyond. Its divine beings, the **orishas** (òrìṣà), are honored today by millions on several continents.
+
+## Olodumare and the orishas
+
+At the top of the Yoruba spiritual world is **Olodumare** (also called Olorun, "owner of the sky"), the supreme creator. Olodumare is vast and distant and is rarely approached directly; there are few shrines to Olodumare. Instead people turn to the orishas, powerful beings who act in the world, each with its own personality, colors, foods, songs, drum rhythms and domains. Tradition speaks of 401 orishas or more, a number meaning "beyond counting." Some may once have been human heroes or rulers who became deified. Central to all of this is **àṣẹ**, the divine power to make things happen, which flows from Olodumare through the orishas, rituals and words.
+
+## Creation at Ife
+
+In a widely told creation story, Olodumare sends **Obatala**, the orisha of purity and creation (associated with white cloth), down a chain from the sky with a snail shell of earth and a hen. Obatala pours the earth onto the primordial waters, the hen scratches it into dry land, and the place where this happens is **Ile-Ife**, the sacred city regarded as the cradle of the Yoruba. In some versions Obatala gets drunk on palm wine, and his brother **Oduduwa**, later remembered as the first king of Ife, completes the task. Obatala then shapes human bodies from clay, into which Olodumare breathes life. Versions differ from town to town, as one would expect of a living oral tradition.
+
+## Some major orishas
+
+- **Ogun**: orisha of iron, metalwork, hunting, war and, today, of cars, trains and technology. He clears the path through the forest with his blade.
+- **Shango** (Ṣàngó): orisha of thunder, lightning and justice, carrying a double-headed axe. Tradition remembers him as an early king of the Oyo empire who became an orisha.
+- **Oshun** (Ọ̀ṣun): orisha of rivers, fresh water, love, beauty, fertility and wealth. Her sacred grove at Osogbo is a UNESCO World Heritage Site.
+- **Eshu** (Èṣù, also Elegba): the messenger and trickster of the crossroads, who carries sacrifices to the gods and must be honored first. Christian missionaries often wrongly equated him with the devil, but he is better understood as the guardian of communication and chance.
+- **Orunmila**: orisha of wisdom and destiny, linked to **Ifá**, a complex system of divination whose diviners memorize vast bodies of verse. UNESCO recognizes Ifá as intangible cultural heritage.
+
+## The art of Ife
+
+Between about 1100 and 1400, artists at Ife created naturalistic heads and figures in copper alloy and terracotta of astonishing skill. When European scholars first saw them in the early 20th century, some refused to believe Africans had made them and invented theories about lost Greek influence. The works are now recognized as among the masterpieces of world sculpture and evidence of a sophisticated city-state with sacred kingship.
+
+## Across the Atlantic
+
+The Atlantic slave trade carried hundreds of thousands of Yoruba people to the Americas, especially in the late 1700s and 1800s. Under slavery, African religion was often forbidden, but it adapted. In Cuba, orisha worship became **Santería** (also called Regla de Ocha or Lucumí); in Brazil, **Candomblé**, especially in Bahia; in Trinidad, the Orisha or Shango religion. Practitioners paired orishas with Catholic saints, partly as cover and partly as genuine blending (**syncretism**): Shango with Saint Barbara, Oshun with Our Lady of Charity, Yemoja (Yemaya), mother of waters, with Our Lady of Regla, and Babalú-Ayé with Saint Lazarus. In 1993 the U.S. Supreme Court ruled, in a case brought by a Santería church in Hialeah, Florida, that a city could not single out the religion's animal sacrifice for prohibition.
+
+## Why it matters
+
+The orisha tradition shows how a religion can survive conquest and enslavement by adapting. Its music, dance, art and ideas run deep in Afro-Caribbean and Afro-Brazilian culture, from samba and salsa rhythms to modern novels and films.`,
+    keyPoints: [
+      "The Yoruba supreme god Olodumare is distant; people approach the orishas, powerful beings with their own domains.",
+      "In a common creation story, Obatala creates dry land at Ile-Ife, the sacred cradle of the Yoruba.",
+      "Major orishas include Ogun (iron), Shango (thunder), Oshun (rivers and love), Eshu (messenger) and Orunmila (Ifá divination).",
+      "Ife's copper-alloy and terracotta heads (c. 1100–1400) are masterpieces of world sculpture.",
+      "Enslaved Yoruba carried the orishas to the Americas, where they survive in Santería, Candomblé and other traditions."
+    ],
+    questions: [
+      "Why might a supreme god be distant while lesser divine beings receive most worship?",
+      "Was pairing orishas with Catholic saints a disguise, a genuine blending, or both?",
+      "What does the European disbelief about Ife sculpture reveal about prejudice in early scholarship?"
+    ]
+  },
+
+  "Popol Vuh": {
+    minutes: 6,
+    body: `The **Popol Vuh**, "Book of the Council" or "Book of the Community," is the most important surviving work of Maya literature. It tells how the gods made the world and humans, how a pair of divine twins defeated the lords of death, and how the **K'iche' (Quiché) Maya** kingdom of highland Guatemala came to be. It is sometimes called the Maya Bible, though it is closer to an epic and a history combined.
+
+## A book that survived twice
+
+The Maya had their own writing system, carved on monuments and painted in folding books, but Spanish priests burned most of the books after the conquest. Around **1554–1558**, K'iche' nobles who had learned the Latin alphabet wrote down the Popol Vuh in their own language, perhaps transcribing an older hieroglyphic book or oral performance. That manuscript is lost. Around **1701**, a Dominican friar, **Francisco Ximénez**, copied it in the town of Chichicastenango and added a Spanish translation. His copy, now in the Newberry Library in Chicago, is the source of every modern edition.
+
+## Making humans
+
+In the beginning there is only calm sea and empty sky. The creator gods, including **Tepeu** and **Gucumatz** (the Sovereign Plumed Serpent) and **Heart of Sky**, decide to make beings who will speak their names and honor them. First they make animals, but the animals can only squawk and howl. Next they make people of **mud**, who crumble and dissolve. Then they carve people of **wood**, who can talk but have no hearts or minds and forget their makers; a great flood destroys them, and their survivors become monkeys. Finally, the gods make humans from **maize**, white and yellow corn ground into dough. These people are so wise and far-seeing that the gods cloud their vision to keep them from becoming rivals. The story reflects how central maize was to Maya life: humans are literally made of the food that sustains them.
+
+## The Hero Twins
+
+The longest section tells of the **Hero Twins**, **Hunahpu** and **Xbalanque**. Their father and uncle, keen ballplayers, were summoned to **Xibalba**, the underworld, by its lords, One Death and Seven Death, tricked and killed. Their father's head was hung in a calabash tree. When a daughter of an underworld lord, Xquic, came to see it, the skull spat into her hand and she became pregnant with the twins.
+
+The twins grow up to be brilliant ballplayers and tricksters. They defeat the boastful bird-demon Seven Macaw, who falsely claims to be the sun. Then they too are summoned to Xibalba. They pass through houses of trials, darkness, razors, cold, jaguars, fire and killer bats, using cunning to survive; in the Bat House, Hunahpu's head is cut off, but they recover it. Knowing the lords plan to burn them, they leap into an oven willingly, and their ground bones are thrown into a river. They return as wandering performers who can sacrifice someone and bring them back to life. The amazed lords ask to be sacrificed and revived too. The twins sacrifice them, and do not revive them. Death is defeated, and the twins rise into the sky as the sun and the moon.
+
+## Other Maya gods
+
+The Popol Vuh comes from the K'iche' of the 1500s, but Maya religion stretches back two thousand years. Earlier Maya across the lowlands honored **Itzamna**, an old creator and sky god linked to writing and wisdom; **Chaak**, the rain god with his lightning axe; the **Maize God**, whose death and rebirth mirrored the planting cycle; and **K'awiil**, god of royal power. Classic Maya kings performed **bloodletting** rituals, offering their own blood, and sacrificed captives, often of rival nobility. Scenes of the ballgame and the Hero Twins appear on vases painted centuries before the Popol Vuh was written down, showing how old the stories are.
+
+## Why it matters
+
+The Popol Vuh is a reminder that the Americas had their own classics. It is a creation story about failure and revision, a heroic tale about defeating death through cleverness, and an act of cultural survival written under colonial rule.`,
+    keyPoints: [
+      "The Popol Vuh is the sacred book of the K'iche' Maya, written in K'iche' with the Latin alphabet around 1554–1558.",
+      "It survives through Francisco Ximénez's copy of about 1701; the original is lost.",
+      "The gods fail to make proper humans from mud and wood before succeeding with maize.",
+      "The Hero Twins Hunahpu and Xbalanque outwit and defeat the lords of Xibalba and become the sun and moon.",
+      "Earlier Maya gods include Itzamna, Chaak, the Maize God and K'awiil; Hero Twin scenes appear on much older vases."
+    ],
+    questions: [
+      "What does it mean that the Maya gods failed several times before making humans? Compare Genesis.",
+      "How do the Hero Twins defeat death, and why might cleverness matter more than strength in this story?",
+      "Why is it significant that the Popol Vuh was written down by K'iche' nobles under Spanish rule?"
+    ]
+  },
+
+  "Templo Mayor: The Aztecs' Greatest Temple": {
+    minutes: 6,
+    body: `At the heart of **Tenochtitlan**, the island capital of the Mexica (Aztecs), rose the **Templo Mayor**, the Great Temple. It was a stepped pyramid about 45 meters (roughly 150 feet) high, topped by two shrines side by side: one to **Huitzilopochtli**, god of the sun and war, and one to **Tlaloc**, god of rain and fertility. War and water, conquest and crops: the two things the Aztec state depended on. The Spanish tore it down after 1521 and built Mexico City on its ruins. For centuries it lay buried.
+
+## Rediscovery
+
+In **1978**, electrical workers digging in central Mexico City struck a huge carved stone disk. It showed **Coyolxauhqui**, a moon goddess, dismembered. Archaeologists led by **Eduardo Matos Moctezuma** began an excavation that uncovered the temple's foundations. It turned out to have been rebuilt and enlarged **seven times**, each new temple encasing the last, like nesting boxes. Thousands of offerings were found buried within: jaguar skeletons, seashells, coral, masks from far older cities, and sacrificed animals. The Museo del Templo Mayor now displays them, and digging continues.
+
+## The myth in stone
+
+The Coyolxauhqui stone illustrates a myth. On the hill of Coatepec, the earth goddess **Coatlicue** became miraculously pregnant. Her daughter Coyolxauhqui and her four hundred sons, outraged, set out to kill her. But at the moment of attack **Huitzilopochtli** was born fully armed, killed his sister and threw her body down the hill, where it broke apart. The temple was a model of Coatepec, and the stone lay at the foot of its stairs, where sacrificial victims' bodies were sent tumbling down, reenacting the myth.
+
+## The gods
+
+- **Huitzilopochtli** ("Hummingbird of the South" or "of the Left") was the Mexica's own patron, who in their legend led them from their homeland to the island where they saw an eagle on a cactus, today the symbol on Mexico's flag.
+- **Tlaloc**, the goggle-eyed rain god, brought life-giving rain but also floods and hail. He was one of the oldest gods of central Mexico.
+- **Quetzalcoatl**, the Feathered Serpent, was god of wind, learning, the calendar and priesthood, honored across Mesoamerica for over a thousand years. A popular story says the emperor Moctezuma II believed Hernán Cortés was Quetzalcoatl returning. Many historians now think this tale was largely created after the conquest.
+- **Tezcatlipoca**, "Smoking Mirror," was a powerful and unpredictable god of night, sorcery, fate and kingship, often Quetzalcoatl's rival.
+
+## Human sacrifice: what we know
+
+Aztec religion held that the gods had sacrificed themselves to create the present world, the **Fifth Sun**, and set it moving. Humans owed them a debt, repaid with offerings, including human blood and lives. Most victims were war captives; others included enslaved people and, for Tlaloc, children, whose remains archaeologists have found in temple offerings.
+
+For a long time, some doubted the Spanish accounts, which had obvious reasons to exaggerate the "savagery" of the people they conquered. Some chroniclers claimed 80,400 people were sacrificed at the temple's rededication in 1487, a figure most scholars now consider impossible. But archaeology has confirmed the practice was real and substantial. Since 2015, excavations near the temple have uncovered the **Huei Tzompantli**, a great rack and tower of human skulls set in mortar; by 2020 more than 600 skulls had been counted, including some of women and children.
+
+Current scholarship tries to hold two truths. Human sacrifice was real, central to state religion, and also served political ends, terrifying subject peoples. It was also not unique: many societies, including Europe's with its public executions and burnings, killed people in ritual spectacles. Understanding the Aztec worldview is not the same as excusing it.
+
+## Why it matters
+
+The Templo Mayor shows how a city's religion, politics and identity were built into a single monument, and how archaeology can test, correct and sometimes confirm the stories written by conquerors.`,
+    keyPoints: [
+      "The Templo Mayor had twin shrines to Huitzilopochtli (sun and war) and Tlaloc (rain).",
+      "The 1978 discovery of the Coyolxauhqui stone led to excavations revealing seven building phases.",
+      "The temple modeled the myth of Huitzilopochtli's birth on Coatepec and his killing of Coyolxauhqui.",
+      "Aztec sacrifice was understood as repaying the gods; archaeology, including the Huei Tzompantli, confirms it was real.",
+      "Spanish figures such as 80,400 victims in 1487 are widely seen as exaggerated; the Quetzalcoatl-Cortés story is doubted."
+    ],
+    questions: [
+      "Why put a war god and a rain god side by side on the same temple?",
+      "How can historians judge Spanish accounts of the Aztecs when the writers had reasons to exaggerate?",
+      "Is it possible to understand a practice like human sacrifice from the inside without excusing it?"
+    ]
+  },
+
+  "Vlad the Impaler": {
+    minutes: 6,
+    body: `Vlad III, prince of **Wallachia** (in today's southern Romania), lived from about 1431 to 1476 or 1477. He is remembered by three very different names. To his own people he was **Vlad Dracula**, "son of the Dragon." Later Romanians called him **Vlad Țepeș**, "the Impaler," and the Ottomans called him *Kazıklı Bey*, the "Impaler Lord." And to the rest of the world, thanks to an Irish novelist, his name became a byword for vampires.
+
+## The son of the Dragon
+
+Vlad was probably born around 1431, possibly in the Transylvanian town of Sighișoara. His father, **Vlad II**, had been admitted to the **Order of the Dragon**, a crusading brotherhood founded in 1408 by Sigismund of Luxembourg, king of Hungary, to defend Christendom against the Ottoman Turks. Vlad II took the name **Dracul**, from the Latin *draco*, "dragon." *Dracula* means "son of Dracul." (In Romanian, *drac* also came to mean "devil," which later helped the name's sinister reputation.)
+
+Wallachia was a small principality squeezed between the Kingdom of Hungary and the expanding Ottoman Empire. To keep his throne, Vlad II paid tribute to the sultan, and in 1442 he handed over his young sons **Vlad and Radu** as hostages at the Ottoman court. Vlad spent years there, learning Turkish and the ways of the empire. His younger brother Radu stayed loyal to the Ottomans and became Vlad's rival.
+
+## Three reigns
+
+- **1448**: After his father and elder brother were killed by rebellious nobles (boyars) and their Hungarian-backed rival, Vlad briefly seized the throne with Ottoman support. He was driven out within about two months.
+- **1456–1462**: His main reign. Vlad strengthened central power, crushed disloyal boyars and, according to later chronicles, punished thieves and enemies with extreme severity. He stopped paying tribute to the sultan. In the winter of 1461–1462 he raided Ottoman territory along the Danube; in a letter to the king of Hungary he boasted of killing more than 23,000 people. In 1462 **Mehmed II**, conqueror of Constantinople, invaded with a large army. On the night of 17 June, Vlad led a daring raid on the sultan's camp, the **Night Attack**, which failed to kill Mehmed. Chroniclers say that near Târgoviște the advancing Ottomans found a "forest" of thousands of impaled captives. The sultan withdrew, but Radu won the boyars' support and took the throne. Vlad fled to Hungary, where King Matthias Corvinus imprisoned him for about twelve years.
+- **1476**: With Hungarian backing, Vlad regained the throne in November, but within weeks, in late December 1476 or early January 1477, he was killed fighting near Bucharest. His head was reportedly sent to Mehmed in Constantinople. His burial place is unknown; the traditional site at Snagov monastery has not held up under excavation.
+
+## Monster or hero?
+
+Vlad's cruelty is real: impalement, a slow and agonizing execution, was his signature punishment, used against enemies, boyars, prisoners and criminals. But his monstrous reputation was spread by **propaganda**. From the 1460s onward, German poems and printed pamphlets from cities such as Nuremberg, Vienna and Strasbourg described his atrocities in lurid detail, with woodcuts showing him dining among the impaled. Some stories came from Saxon merchants in Transylvania whom he had attacked; others may have suited Matthias Corvinus, who needed to justify imprisoning an ally. Reprinted again and again, they were some of the most popular secular works of the early printing era. Russian accounts of the same period are more ambivalent, presenting him as cruel but just.
+
+The numbers are especially uncertain. Later writers claimed he killed 40,000, 80,000 or even 100,000 people. These figures come from enemies, rumors or boasts, and historians treat them with great caution. No reliable count exists.
+
+In **Romania**, by contrast, Vlad has long been remembered as a defender of independence who stood up to a superpower and enforced order and honesty. Nineteenth-century nationalists and the Communist government of the 1970s celebrated him as a national hero. Both images contain part of the truth.
+
+## From prince to vampire
+
+In 1897 the Irish writer **Bram Stoker** published *Dracula*. His notes show he found the name in an 1820 book on Wallachia by William Wilkinson, which mentioned a "Dracula" who fought the Turks and noted that the word could mean "devil." Stoker originally planned to call his vampire Count Wampyr. Scholars such as Elizabeth Miller have argued that Stoker knew little else about the real Vlad; the count's castle, aristocracy and vampirism come from folklore, Gothic fiction and Stoker's imagination. Yet the link stuck, and today tourists flock to Bran Castle in Transylvania, which has only a slight connection to Vlad.`,
+    keyPoints: [
+      "Vlad III ruled Wallachia in 1448, 1456–1462 and 1476, between Hungary and the Ottoman Empire.",
+      "'Dracula' means 'son of Dracul,' from his father's membership in the Order of the Dragon (founded 1408).",
+      "He fought Mehmed II, including the Night Attack of June 1462, then was imprisoned in Hungary for about twelve years.",
+      "German printed pamphlets spread lurid tales of his cruelty; death-toll figures are uncertain and come from biased sources.",
+      "Romanians often remember him as a hero; Bram Stoker borrowed only his name for the 1897 vampire novel."
+    ],
+    questions: [
+      "How did the new technology of printing shape Vlad's reputation, and is there a modern parallel?",
+      "Why might Romanian and German memories of Vlad differ so sharply?",
+      "Can a ruler be both a defender of his country and a tyrant? How should historians judge such figures?"
+    ]
+  }
+});

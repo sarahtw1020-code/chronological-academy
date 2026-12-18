@@ -69,3 +69,26 @@ addQuestions("late-antiquity", [
   { week: "7", q: "True or false: Many historians now see Rome's 'fall' in the West as a gradual transformation rather than a single collapse.", a: "True", wrong: ["False"], explain: "Scholars of 'late antiquity' stress continuity alongside decline, along with factors such as climate and plague." },
   { week: "7", q: "The 'Crisis of the Third Century' saw roughly how many emperors in about 50 years?", a: "More than twenty", wrong: ["Two", "Five", "Over two hundred"], explain: "From 235 to 284 some two dozen recognized emperors rose and fell amid civil war, invasion and inflation." }
 ]);
+
+// ── Gods & Goddesses additions: Roman religion, Celtic gods & druids, Mithras ──
+addQuestions("late-antiquity", [
+  // Week 1 — Roman state religion & the imperial cult
+  { week: "1", q: "The Roman idea that correct ritual kept the gods' favor and the state safe was called the:", a: "Pax deorum", wrong: ["Pax Romana", "Mos maiorum", "Cursus honorum"], explain: "The 'peace of the gods' depended on rites performed correctly, which is why Roman religion stressed practice over belief." },
+  { week: "1", q: "From 12 BC until the late 4th century, Roman emperors also held which religious office?", a: "Pontifex maximus", wrong: ["Chief Vestal priest", "High augur of Jupiter", "Flamen of Mars"], explain: "Augustus became pontifex maximus, Rome's chief priest, in 12 BC, joining religious and political power; emperors kept the title until Gratian gave it up around 379–383." },
+  { week: "1", q: "In the imperial cult, an emperor declared a god by the Senate after his death received the title:", a: "Divus", wrong: ["Augustus", "Princeps", "Imperator"], explain: "Julius Caesar (42 BC) and Augustus (AD 14) were among the first to be made divi, with temples and priests." },
+  { week: "1", q: "True or false: Rome's Vestal Virgins tended a sacred fire believed to protect the state.", a: "True", wrong: ["False"], explain: "The six Vestals kept Vesta's flame burning in the Forum; its going out was seen as an omen of disaster." },
+
+  // Week 1 — Celtic gods & the druids
+  { week: "1", q: "Most of what we know about Celtic gods comes from:", a: "Roman writers and later Irish Christian monks", wrong: ["Druid scriptures carved on standing stones", "Celtic royal chronicles kept in Gaul", "Greek translations of druid hymn books"], explain: "The druids refused to write down their teachings, so outsiders and later Christian scribes are our main sources." },
+  { week: "1", q: "Which Irish god, master of every skill, killed the giant Balor and gave his name to an August harvest festival?", a: "Lugh", wrong: ["The Dagda", "Nuada", "Manannán"], explain: "Lugh's festival is Lughnasadh (1 August); the Gaulish god Lugus is his continental counterpart." },
+  { week: "1", q: "The Irish goddess of war, prophecy and fate, often appearing as a crow, is:", a: "The Morrígan", wrong: ["The Cailleach", "Áine of Knockainey", "Brigid"], explain: "The Morrígan appears in the Ulster tales around Cú Chulainn as a shape-shifting war goddess." },
+  { week: "1", q: "The antlered god Cernunnos is named in writing on only one surviving monument, found in:", a: "Paris", wrong: ["Dublin", "Lyon", "Bath"], explain: "His name appears on the Pillar of the Boatmen, dedicated in Lutetia (Paris) under Tiberius." },
+  { week: "1", q: "According to Pliny the Elder, druids cut mistletoe from which sacred tree?", a: "The oak", wrong: ["The yew", "The ash", "The rowan"], explain: "Pliny describes white-robed druids cutting mistletoe from an oak with a golden sickle." },
+  { week: "1", q: "In AD 60 or 61, a Roman army attacked a druid stronghold on which island?", a: "Anglesey (Mona)", wrong: ["The Isle of Man", "Iona", "The Isle of Wight"], explain: "Tacitus describes the assault on Mona led by Suetonius Paulinus, including the cutting down of sacred groves." },
+
+  // Week 4 — Mithras & the mystery cults
+  { week: "4", q: "The central image in every temple of Mithras shows him:", a: "Slaying a bull", wrong: ["Riding a chariot of fire", "Fighting a sea serpent", "Being born from a lotus"], explain: "The tauroctony (bull-slaying scene) appeared in every mithraeum; its exact meaning is still debated." },
+  { week: "4", q: "Temples of Mithras were usually built to resemble:", a: "A cave", wrong: ["A mountaintop", "A ship", "A royal palace"], explain: "Mithraea were narrow, dark, often underground rooms recalling the cave where Mithras slew the bull." },
+  { week: "4", q: "Which group was excluded from the cult of Mithras?", a: "Women", wrong: ["Soldiers", "Freed slaves", "Merchants"], explain: "Mithraism admitted men only, unlike the cult of Isis, which drew many women." },
+  { week: "4", q: "True or false: Most scholars today think Roman Mithraism was simply the Persian religion of Mithra moved unchanged to Rome.", a: "False", wrong: ["True"], explain: "Most now see it as a largely new Roman creation of the late 1st century AD that borrowed a Persian name and flavor." }
+]);

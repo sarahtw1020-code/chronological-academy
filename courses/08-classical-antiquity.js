@@ -26,14 +26,16 @@ COURSES.push({
       lessons: [
         L("The heroic code", "Literature", ["wp","mm","lv"], "Kleos (glory), timē (honor) and the wrath of Achilles. Is Achilles a hero?"),
         L("The Odyssey: the long way home", "Literature", ["lv","mc"], "Cunning, hospitality (xenia), temptation and Penelope's loyalty."),
-        L("The Greek gods", "Religion & Myth", ["ff","ge"], "Gods who are powerful but not good: what does that mean for human morality?"),
+        L("The Greek gods", "Religion & Myth", ["ff","ge","gm"], "Gods who are powerful but not good: what does that mean for human morality?"),
         L("The first Olympics", "History / Culture", ["ab","pj"], "776 BC: competition, the body and Panhellenic identity."),
-        L("The alphabet arrives", "Linguistics / Technology", ["tc"], "Greeks adapt the Phoenician alphabet and add vowels.")
+        L("The alphabet arrives", "Linguistics / Technology", ["tc"], "Greeks adapt the Phoenician alphabet and add vowels."),
+        L("The twelve Olympians and their Roman names", "Religion / Art", ["gm","ab"], "Zeus/Jupiter, Hera/Juno, Poseidon/Neptune, Athena/Minerva, Aphrodite/Venus and the rest: their powers, symbols, sacred places and how to recognize them in art."),
+        L("Hesiod's Theogony: from Chaos to Zeus", "Myth / Literature", ["gm","nb","pj"], "The birth of the gods, the overthrow of Ouranos and Kronos, the war with the Titans, Typhon, Prometheus and Pandora, and the Near Eastern myths behind it.")
       ],
       watch: [R("The Iliad", "Overly Sarcastic Productions"), R("The Odyssey", "Crash Course Literature"), R("The Ancient Olympics", "TED-Ed"), R("Why Should You Read the Iliad?", "TED-Ed")],
       listen: [R("The Iliad", "In Our Time (BBC)"), R("Homer's Odyssey", "In Our Time (BBC)"), R("The Trojan War", "The Ancients (History Hit)")],
-      read: [R("Homer", "World History Encyclopedia", "https://www.worldhistory.org/homer/"), R("Ancient Olympic Games", "World History Encyclopedia", "https://www.worldhistory.org/Olympic_Games/"), R("Greek Mythology", "Theoi Project", "https://www.theoi.com/greek-mythology/greek-gods.html")],
-      homework: ["Read the Iliad, Books 1, 6, 9, 22 and 24 (Fagles, Lombardo or Emily Wilson translation)", "Begin book of choice under course material", "Read book of choice"]
+      read: [R("Homer", "World History Encyclopedia", "https://www.worldhistory.org/homer/"), R("Ancient Olympic Games", "World History Encyclopedia", "https://www.worldhistory.org/Olympic_Games/"), R("Greek Mythology", "Theoi Project", "https://www.theoi.com/greek-mythology/greek-gods.html"), R("Olympian Gods", "Theoi Project", "https://www.theoi.com/greek-mythology/olympian-gods.html"), R("Theogony", "World History Encyclopedia", "https://www.worldhistory.org/Theogony/")],
+      homework: ["Read the Iliad, Books 1, 6, 9, 22 and 24 (Fagles, Lombardo or Emily Wilson translation)", "Begin book of choice under course material", "Read book of choice", "Make a two-column chart of the Olympians with their Greek and Roman names, domains and symbols"]
     },
     {
       n: "2", title: "Persia, Athens & Sparta", focus: "Empire, democracy and war (550 – 404 BC)",
@@ -84,26 +86,29 @@ COURSES.push({
         L("Pythagoras, Euclid & Archimedes", "Mathematics", ["kn","tc"], "Proof, geometry, and 'Eureka!'"),
         L("Hippocrates & medicine", "Medicine / Ethics", ["kn","ge"], "Disease has natural causes; 'first, do no harm.'"),
         L("Alexander the Great", "History", ["wp","pj"], "An empire from Greece to India in 13 years (336–323 BC)."),
-        L("Epicureans, Stoics & Skeptics", "Philosophy", ["mm","ff"], "Three answers to how to be happy in an uncertain world.")
+        L("Epicureans, Stoics & Skeptics", "Philosophy", ["mm","ff"], "Three answers to how to be happy in an uncertain world."),
+        L("Mystery cults: Eleusis, Dionysus and Isis", "Religion", ["gm","mm","lv"], "Secret initiations that promised a better fate after death: Demeter and Persephone at Eleusis, the ecstatic rites of Dionysus, and the Egyptian goddess Isis spreading across the Hellenistic world.")
       ],
       watch: [R("Alexander the Great", "Crash Course World History #8"), R("Eratosthenes Measures the Earth", "Carl Sagan, Cosmos"), R("Archimedes", "TED-Ed"), R("The Antikythera Mechanism", "Smithsonian / Nature video")],
       listen: [R("Pythagoras", "In Our Time (BBC)"), R("Epicureanism", "Philosophize This!"), R("Alexander the Great", "The Rest Is History")],
-      read: [R("Hellenistic Period", "World History Encyclopedia", "https://www.worldhistory.org/Hellenistic_Period/"), R("Library of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Library_of_Alexandria/"), R("Epicurus", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/epicurus/")],
+      read: [R("Hellenistic Period", "World History Encyclopedia", "https://www.worldhistory.org/Hellenistic_Period/"), R("Library of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Library_of_Alexandria/"), R("Epicurus", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/epicurus/"), R("The Eleusinian Mysteries: The Rites of Demeter", "World History Encyclopedia", "https://www.worldhistory.org/article/32/the-eleusinian-mysteries-the-rites-of-demeter/")],
       homework: ["Repeat Eratosthenes' experiment with a stick and shadow on the equinox (or use online data)", "Read book of choice"]
     },
     {
       n: "6", title: "India: The Buddha, the Gita & Ashoka", focus: "Karma, suffering, duty and a conqueror who turned to peace (600 – 200 BC)",
       lessons: [
-        L("Karma, dharma & reincarnation", "Religion & Philosophy", ["ff","ge","mm"], "The Upanishads' atman and Brahman: 'Thou art that.'"),
+        L("Karma, dharma & reincarnation", "Religion & Philosophy", ["ff","ge","mm","gm"], "The Upanishads' atman and Brahman: 'Thou art that.'"),
         L("The Buddha & the Four Noble Truths", "Religion & Philosophy", ["mm","mc"], "Suffering, craving, and the Eightfold Path. The self as illusion."),
         L("Mahavira & Jain nonviolence", "Religion", ["ge","nb"], "Ahimsa toward every living thing."),
-        L("The Bhagavad Gita", "Literature / Philosophy", ["ge","ff","wp"], "Arjuna refuses to fight his kin; Krishna answers with a philosophy of selfless action."),
-        L("Ashoka", "History", ["wp","ge","pj"], "After the bloody Kalinga war (c. 261 BC), the Mauryan emperor embraces Buddhism and carves edicts of compassion.")
+        L("The Bhagavad Gita", "Literature / Philosophy", ["ge","ff","wp","gm"], "Arjuna refuses to fight his kin; Krishna answers with a philosophy of selfless action."),
+        L("Ashoka", "History", ["wp","ge","pj"], "After the bloody Kalinga war (c. 261 BC), the Mauryan emperor embraces Buddhism and carves edicts of compassion."),
+        L("The great Hindu gods: Brahma, Vishnu and Shiva", "Religion", ["gm","ff","nb"], "Creator, preserver and destroyer: how Vedic Vishnu and Rudra grew into the supreme gods of the epics and Puranas, and Vishnu's ten avatars from the fish Matsya to Rama, Krishna and Kalki."),
+        L("The Goddess and her family: Devi, Durga, Lakshmi and Ganesha", "Religion / Art", ["gm","lv","ab"], "Parvati, fierce Durga slaying the buffalo demon, Kali, Lakshmi and Sarasvati, and the elephant-headed remover of obstacles. Note: much of this develops in the centuries just after this era.")
       ],
       watch: [R("Buddha and Ashoka", "Crash Course World History #6"), R("The Bhagavad Gita", "Let's Talk Religion"), R("Hinduism & Buddhism", "Crash Course World Religions"), R("Who Was the Buddha?", "The School of Life")],
       listen: [R("The Buddha", "Philosophize This!"), R("The Bhagavad Gita", "In Our Time (BBC)"), R("Ashoka the Great", "In Our Time (BBC)")],
-      read: [R("Buddhism", "World History Encyclopedia", "https://www.worldhistory.org/buddhism/"), R("Edicts of Ashoka", "World History Encyclopedia", "https://www.worldhistory.org/Edicts_of_Ashoka/"), R("Mauryan Empire", "World History Encyclopedia", "https://www.worldhistory.org/Mauryan_Empire/")],
-      homework: ["Read the Bhagavad Gita, chapters 1–3", "Spend a week practicing 10 minutes of mindfulness daily and journal it", "Read book of choice"]
+      read: [R("Buddhism", "World History Encyclopedia", "https://www.worldhistory.org/buddhism/"), R("Edicts of Ashoka", "World History Encyclopedia", "https://www.worldhistory.org/Edicts_of_Ashoka/"), R("Mauryan Empire", "World History Encyclopedia", "https://www.worldhistory.org/Mauryan_Empire/"), R("Vishnu", "World History Encyclopedia", "https://www.worldhistory.org/Vishnu/"), R("Shiva", "World History Encyclopedia", "https://www.worldhistory.org/Shiva/")],
+      homework: ["Read the Bhagavad Gita, chapters 1–3", "Spend a week practicing 10 minutes of mindfulness daily and journal it", "Read book of choice", "Find images of Vishnu, Shiva Nataraja, Durga and Ganesha (try the Met or the Seattle Asian Art Museum online) and label every symbol they hold"]
     },
     {
       n: "7", title: "China: Confucius, Laozi & the First Emperor", focus: "Order out of chaos (551 – 87 BC)",
@@ -126,30 +131,31 @@ COURSES.push({
         L("The problem of evil & the Book of Job", "Philosophy / Religion", ["ge","mm"], "If God is good and all-powerful, why do the innocent suffer?"),
         L("The Roman Republic", "History / Politics", ["pj"], "509 BC: Senate, consuls, tribunes, checks and balances."),
         L("Spartacus & Roman slavery", "History", ["pj","ge","ec"], "A society built on enslaved labor, and the uprising of 73–71 BC."),
-        L("How republics fall", "History / Politics", ["pj","wp"], "The Gracchi, Marius and Sulla, Julius Caesar, and Augustus becoming emperor in 27 BC.")
+        L("How republics fall", "History / Politics", ["pj","wp"], "The Gracchi, Marius and Sulla, Julius Caesar, and Augustus becoming emperor in 27 BC."),
+        L("Roman gods: borrowing and renaming the Greeks", "Religion / History", ["gm","pj"], "Janus, Vesta and the household Lares; the Capitoline Triad; how Rome matched its gods to the Greek Olympians, imported Cybele and Asclepius, banned the Bacchanalia and deified Julius Caesar.")
       ],
       watch: [R("The Roman Empire. Or Republic. Or...Which Was It?", "Crash Course World History #10"), R("Overview: Job", "BibleProject"), R("The Fall of the Roman Republic", "Historia Civilis"), R("Julius Caesar", "Kings and Generals")],
       listen: [R("The History of Rome (Episodes 1–45)", "Mike Duncan"), R("The Book of Job", "In Our Time (BBC)"), R("The Fall of the Roman Republic", "The Rest Is History")],
-      read: [R("Roman Republic", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Republic/"), R("Problem of Evil", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/evil-log/"), R("Spartacus", "World History Encyclopedia", "https://www.worldhistory.org/spartacus/")],
+      read: [R("Roman Republic", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Republic/"), R("Problem of Evil", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/evil-log/"), R("Spartacus", "World History Encyclopedia", "https://www.worldhistory.org/spartacus/"), R("Roman Religion", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Religion/")],
       homework: ["Read the Book of Job", "Write a modern 'Job': a dialogue between someone suffering and a friend who tries to explain why", "Read book of choice"]
     }
   ],
   books: [
-    B("The Iliad", "Homer", "c. 8th c. BC", ["wp","mm","lv"], "Rage, war and grief. Ends not with victory but with a father begging for his son's body.", "classic"),
-    B("The Odyssey", "Homer", "c. 8th c. BC", ["lv","mc","mm"], "The long way home: cunning, temptation, loyalty. Try Emily Wilson's translation.", "classic"),
+    B("The Iliad", "Homer", "c. 8th c. BC", ["wp","mm","lv","gm"], "Rage, war and grief. Ends not with victory but with a father begging for his son's body.", "classic"),
+    B("The Odyssey", "Homer", "c. 8th c. BC", ["lv","mc","mm","gm"], "The long way home: cunning, temptation, loyalty. Try Emily Wilson's translation.", "classic"),
     B("Oedipus Rex", "Sophocles", "c. 429 BC", ["ff","ge","mc"], "Can you escape your fate? The detective is the culprit.", "classic"),
     B("Antigone", "Sophocles", "c. 441 BC", ["pj","ge","lv"], "Divine law vs the state's law.", "classic"),
-    B("The Oresteia", "Aeschylus", "458 BC", ["ge","pj"], "From the blood feud to the law court: the birth of justice.", "classic"),
+    B("The Oresteia", "Aeschylus", "458 BC", ["ge","pj","gm"], "From the blood feud to the law court: the birth of justice.", "classic"),
     B("Medea", "Euripides", "431 BC", ["ge","lv","pj"], "Betrayal and revenge; evil born from injustice.", "classic"),
     B("Apology, Crito & Phaedo", "Plato", "c. 399–360 BC", ["mm","pj","ge"], "Socrates's trial, refusal to escape, and death.", "classic"),
     B("The Republic", "Plato", "c. 375 BC", ["pj","ge","kn"], "What is justice? The Ring of Gyges and the Allegory of the Cave.", "classic"),
     B("Nicomachean Ethics", "Aristotle", "c. 340 BC", ["ge","lv","mm"], "Happiness as a lifetime of virtue; the great chapters on friendship.", "classic"),
     B("History of the Peloponnesian War", "Thucydides", "c. 400 BC", ["wp","pj"], "The Funeral Oration and the Melian Dialogue.", "classic"),
     B("The Histories", "Herodotus", "c. 430 BC", ["wp","kn"], "The first work of history: the Persian Wars and the wonders of the world.", "classic"),
-    B("The Bhagavad Gita", "Anonymous (from the Mahabharata)", "c. 200 BC – 200 AD", ["ge","ff","wp","mm"], "On a battlefield, Krishna teaches Arjuna duty and selfless action.", "classic"),
-    B("The Upanishads", "Various sages", "c. 800–200 BC", ["mc","mm"], "'Thou art that.' The search for the true self.", "classic"),
+    B("The Bhagavad Gita", "Anonymous (from the Mahabharata)", "c. 200 BC – 200 AD", ["ge","ff","wp","mm","gm"], "On a battlefield, Krishna teaches Arjuna duty and selfless action.", "classic"),
+    B("The Upanishads", "Various sages", "c. 800–200 BC", ["mc","mm","gm"], "'Thou art that.' The search for the true self.", "classic"),
     B("The Dhammapada", "Sayings of the Buddha", "c. 3rd c. BC", ["mm","ge","mc"], "'Hatred is never ended by hatred, but by love alone.'", "classic"),
-    B("The Ramayana", "Valmiki", "c. 5th c. BC – 2nd c. AD", ["ge","lv"], "Rama vs the demon king Ravana: one of the great good-vs-evil epics.", "classic"),
+    B("The Ramayana", "Valmiki", "c. 5th c. BC – 2nd c. AD", ["ge","lv","gm"], "Rama vs the demon king Ravana: one of the great good-vs-evil epics.", "classic"),
     B("The Analects", "Confucius", "c. 5th–3rd c. BC", ["pj","lv"], "How to be a good person, child and ruler.", "classic"),
     B("Tao Te Ching", "Laozi", "c. 4th c. BC", ["nb","pj","mm"], "81 short poems on the way of nature and the power of yielding.", "classic"),
     B("The Art of War", "Sun Tzu", "c. 5th c. BC", ["wp","pj"], "'The supreme art of war is to subdue the enemy without fighting.'", "classic"),
@@ -158,9 +164,21 @@ COURSES.push({
     B("SPQR: A History of Ancient Rome", "Mary Beard", "2015", ["pj","wp"], "The best modern history of Rome's first thousand years.", "core"),
     B("The Greeks: A Global History", "Roderick Beaton", "2021", ["pj","ab"], "Greek civilization from the Bronze Age to today.", "core"),
     B("The Song of Achilles", "Madeline Miller", "2011", ["lv","wp","mm"], "The Iliad retold as the love story of Achilles and Patroclus.", "novel"),
-    B("Circe", "Madeline Miller", "2018", ["mc","lv","pj"], "The witch of the Odyssey tells her own story.", "novel"),
+    B("Circe", "Madeline Miller", "2018", ["mc","lv","pj","gm"], "The witch of the Odyssey tells her own story.", "novel"),
     B("The Last of the Wine", "Mary Renault", "1956", ["lv","pj","mm"], "Two young Athenians, students of Socrates, during the Peloponnesian War.", "novel"),
-    B("Siddhartha", "Hermann Hesse", "1922", ["mm","mc"], "A seeker's path to enlightenment in the Buddha's India.", "novel")
+    B("Siddhartha", "Hermann Hesse", "1922", ["mm","mc"], "A seeker's path to enlightenment in the Buddha's India.", "novel"),
+    B("Theogony and Works and Days", "Hesiod", "c. 700 BC", ["gm","nb","pj"], "The Greek story of how the gods were born and Zeus came to rule, plus a farmer-poet's advice on justice and work.", "classic"),
+    B("The Homeric Hymns", "Anonymous (attributed to Homer)", "c. 7th–6th c. BC", ["gm","mm"], "Early poems to the gods; the Hymn to Demeter tells the Persephone story behind the Eleusinian Mysteries.", "classic"),
+    B("Mythology: Timeless Tales of Gods and Heroes", "Edith Hamilton", "1942", ["gm","ab"], "The classic readable guide to Greek, Roman and Norse myths.", "core"),
+    B("Mythos", "Stephen Fry", "2017", ["gm","lv"], "A witty modern retelling of the Greek myths from Chaos to the Olympians.", "core"),
+    B("Greek Religion", "Walter Burkert", "1977 (English 1985)", ["gm","mm"], "The standard scholarly account of how Greeks actually worshipped: sacrifice, festivals, oracles and mysteries.", "deep"),
+    B("Hindu Myths: A Sourcebook", "Wendy Doniger O'Flaherty (trans.)", "1975", ["gm","ff"], "Translated myths of Indra, Vishnu, Shiva, the Goddess and more from Sanskrit sources.", "classic"),
+    // ── Added classics (literature expansion) ──
+    B("The Book of Ruth", "Hebrew Bible", "c. 6th–4th c. BC (debated)", ["lv","pj","gm"], "A four-chapter masterpiece of loyalty in which a foreign widow becomes King David's great-grandmother.", "classic"),
+    B("On the Nature of Things", "Lucretius", "c. 55 BC", ["kn","nb","mm"], "An atomic theory of the universe in verse, whose rediscovery in 1417 helped spark modern science.", "classic"),
+    B("The Mahabharata", "Attributed to Vyasa", "c. 400 BC – AD 400", ["ge","wp","ff","gm"], "The world's longest epic, a family war that contains the Bhagavad Gita and asks whether dharma can survive total war.", "classic"),
+    B("The Clouds", "Aristophanes", "423 BC", ["kn","pj","mc"], "The comedy that mocked Socrates, which Plato says helped bring about his trial; the best surviving Old Comedy for this course.", "classic"),
+    B("Poems of Sappho", "Sappho", "c. 600 BC", ["lv","ab","mm"], "The first great woman poet of the West: desire, memory and old age, in fragments still being recovered from papyrus.", "classic")
   ],
   materials: {
     documentaries: [R("The Greeks: Crucible of Civilization", "PBS"), R("The Spartans", "PBS (Bettany Hughes)"), R("The Story of India (Episode 2: The Power of Ideas)", "BBC (Michael Wood)"), R("The Story of China", "BBC/PBS (Michael Wood)"), R("Rome", "HBO drama series")],
@@ -183,31 +201,48 @@ COURSES.push({
       C("Wu wei", "Taoist effortless action in harmony with nature."),
       C("Problem of evil", "How can a good, all-powerful God allow suffering?"),
       C("Republic", "Government where power rests with citizens and elected officials, not a king."),
-      C("Hellenism", "The spread of Greek culture after Alexander's conquests.")
+      C("Hellenism", "The spread of Greek culture after Alexander's conquests."),
+      C("The Olympians", "The twelve chief Greek gods believed to live on Mount Olympus, led by Zeus."),
+      C("Succession myth", "Hesiod's story of power passing violently from Ouranos to Kronos to Zeus, with parallels in Hittite and Babylonian myth."),
+      C("Mystery cult", "A religion of secret initiation, such as Eleusis or the cult of Isis, promising a closer bond with a god and a better afterlife."),
+      C("Interpretatio romana", "The Roman habit of identifying foreign gods with their own (Zeus as Jupiter, Athena as Minerva)."),
+      C("Trimurti", "The Hindu triad of Brahma the creator, Vishnu the preserver and Shiva the destroyer."),
+      C("Avatar", "An earthly 'descent' of a god, especially the ten avatars of Vishnu, including Rama and Krishna."),
+      C("Bhakti", "Loving devotion to a personal god, central to later Vishnu, Shiva and Devi worship.")
     ],
     timeline: [
       T("776 BC", "First Ancient Olympic Games"),
       T("753 BC", "Founding of Ancient Rome (traditional date)"),
       T("c. 750 BC", "Homer's Iliad and Odyssey take written form; Amos and Isaiah prophesy"),
+      T("c. 700 BC", "Hesiod composes the Theogony"),
+      T("c. 7th–6th c. BC", "Homeric Hymn to Demeter tells the myth behind the Eleusinian Mysteries"),
       T("586 BC", "Babylon destroys Jerusalem; the Babylonian exile"),
       T("c. 563–483 BC", "Life of the Buddha (traditional dates; many scholars place him c. 480–400 BC)"),
       T("551–479 BC", "Life of Confucius"),
       T("550 BC", "Cyrus the Great founds the Persian (Achaemenid) Empire"),
       T("539 BC", "Cyrus takes Babylon and allows the Jews to return"),
+      T("522/521 BC", "Altar of the Twelve Gods set up in the Athenian Agora"),
       T("509 BC", "Roman Republic begins"),
       T("508 BC", "Democracy begins in Athens under Cleisthenes"),
       T("490 BC", "Persian Wars begin: Battle of Marathon"),
       T("480 BC", "Thermopylae and Salamis"),
       T("431–404 BC", "Peloponnesian War"),
+      T("415 BC", "Scandal in Athens over the profaning of the Mysteries; Alcibiades accused"),
       T("399 BC", "Trial and execution of Socrates"),
       T("c. 387 BC", "Plato founds the Academy"),
       T("336–323 BC", "Empire of Alexander the Great"),
       T("c. 268–232 BC", "Reign of Ashoka in India"),
       T("221 BC", "Qin Dynasty unifies China"),
+      T("217 BC", "Rome honors twelve gods in six male-female pairs, matching the Greek Olympians"),
       T("206 BC", "Han Dynasty begins"),
+      T("204 BC", "Rome brings the cult of Cybele (Magna Mater) from Asia Minor"),
+      T("c. 200 BC – AD 500", "Epics and early Puranas raise Vishnu, Shiva and the Goddess to supremacy"),
+      T("186 BC", "Roman Senate cracks down on the Bacchanalia, the rites of Bacchus"),
+      T("c. 113 BC", "Heliodorus pillar at Vidisha: a Greek ambassador honors Vasudeva (Krishna)"),
       T("73–71 BC", "Spartacus revolt"),
       T("44 BC", "Julius Caesar assassinated"),
-      T("27 BC", "Roman Empire begins under Augustus")
+      T("42 BC", "Julius Caesar officially declared a god (Divus Iulius)"),
+      T("27 BC", "Roman Empire begins under Augustus"),
     ],
     people: [
       P("Homer", "Poet of the Iliad and Odyssey"),
@@ -220,7 +255,9 @@ COURSES.push({
       P("Confucius", "Chinese teacher of virtue and social harmony"),
       P("Cyrus the Great", "Founder of the Persian Empire"),
       P("Ashoka", "Mauryan emperor who renounced war"),
-      P("Julius Caesar", "General whose dictatorship ended the Republic")
+      P("Julius Caesar", "General whose dictatorship ended the Republic"),
+      P("Hesiod", "Boeotian poet of the Theogony and Works and Days"),
+      P("Heliodorus", "Greek ambassador whose pillar at Vidisha is early evidence of Krishna devotion")
     ],
     vocab: [
       C("Polis", "Greek city-state"),
@@ -269,7 +306,24 @@ COURSES.push({
       C("Senate", "Roman governing council of elders"),
       C("Consul", "One of two annually elected Roman chief magistrates"),
       C("Tribune", "Official protecting plebeian rights"),
-      C("Dictator", "Roman emergency ruler with temporary absolute power")
+      C("Dictator", "Roman emergency ruler with temporary absolute power"),
+      C("Olympian", "One of the twelve chief Greek gods of Mount Olympus"),
+      C("Titan", "Elder gods, children of Gaia and Ouranos, overthrown by Zeus"),
+      C("Theogony", "'Birth of the gods': Hesiod's poem of divine origins"),
+      C("Jupiter", "Roman king of the gods, identified with Zeus"),
+      C("Juno", "Roman queen of the gods, identified with Hera"),
+      C("Minerva", "Roman goddess of wisdom and crafts, identified with Athena"),
+      C("Lares and Penates", "Roman household gods of the home and storeroom"),
+      C("Vestal Virgins", "Priestesses who kept Rome's sacred fire of Vesta burning"),
+      C("Pontifex maximus", "Rome's chief priest"),
+      C("Eleusinian Mysteries", "Secret initiation rites of Demeter and Persephone at Eleusis"),
+      C("Kykeon", "Barley-and-mint drink taken by initiates at Eleusis"),
+      C("Bacchanalia", "Ecstatic rites of Bacchus (Dionysus), restricted at Rome in 186 BC"),
+      C("Vishnu", "Hindu preserver god who descends as avatars"),
+      C("Shiva", "Hindu god of destruction, renewal, asceticism and dance"),
+      C("Devi", "'The Goddess': the great Hindu goddess in her many forms"),
+      C("Durga", "Warrior form of the Goddess who slays the buffalo demon"),
+      C("Ganesha", "Elephant-headed Hindu god, remover of obstacles")
     ]
   },
   finalExam: {

@@ -964,3 +964,101 @@ Historians and philosophers across the centuries, from Augustine's Confessions t
   }
 
 });
+
+// ── Added: Putin profile and HIV/AIDS ──
+addReadings("contemporary", {
+
+"Vladimir Putin": {
+  minutes: 7,
+  body: `Vladimir Vladimirovich Putin has dominated Russia since 1999, longer than any Russian or Soviet leader since Stalin. Because he is a living leader and the war he launched in Ukraine is ongoing, this reading sticks to well-documented facts and notes where interpretations differ. Events are current **as of mid-December 2026**.
+
+## From Leningrad to the KGB
+
+Putin was born in 1952 in Leningrad (now Saint Petersburg), in a working-class family that had survived the Nazi siege of the city. As a boy he took up judo and, inspired by Soviet spy films, approached the KGB as a teenager. After studying law at Leningrad State University, he joined the KGB in 1975 and served from 1985 to 1990 in Dresden, East Germany. He watched the Berlin Wall fall and the Soviet bloc collapse, an experience biographers see as formative. He later called the Soviet Union's collapse "the greatest geopolitical catastrophe" of the twentieth century.
+
+## A rapid rise
+
+Back in Leningrad he became a deputy to the reformist mayor Anatoly Sobchak. In 1996 he moved to Moscow and rose quickly in President Boris Yeltsin's administration, becoming head of the FSB (the KGB's main successor) in 1998 and prime minister in August 1999. That autumn, deadly apartment bombings in Russian cities were blamed on Chechen militants, and Putin launched the **Second Chechen War**, which made him popular as a tough leader; questions about the bombings, including a suspicious incident involving FSB agents in Ryazan, have never been fully resolved. When Yeltsin resigned on December 31, 1999, Putin became acting president, and he won the election of March 2000.
+
+## Consolidating power
+
+In the 2000s, rising oil prices brought a decade of economic growth and higher living standards, which underpinned his popularity. At the same time he steadily concentrated power:
+
+- independent national television was brought under state control;
+- oligarchs who challenged him were jailed or exiled (oil tycoon Mikhail Khodorkovsky was arrested in 2003);
+- regional governors' elections were abolished for years, and the parliament became largely obedient;
+- critics and journalists were killed in cases often linked by investigators to the state, including Anna Politkovskaya (2006) and Boris Nemtsov (2015), and opponents abroad were poisoned, such as Alexander Litvinenko (2006).
+
+Political scientists describe the system as a **"managed" or electoral authoritarian regime**: elections continue, but outcomes are controlled. Barred by term limits in 2008, Putin became prime minister while his ally Dmitry Medvedev served as president, then returned to the presidency in 2012 amid large street protests. **Constitutional amendments in 2020** reset his term count, allowing him to run again in 2024 and 2030, potentially ruling until 2036. He won a fifth term in March 2024 in a vote international observers did not consider free or fair. Opposition leader **Alexei Navalny**, poisoned with a nerve agent in 2020 and imprisoned after returning to Russia, died in an Arctic penal colony in February 2024.
+
+## Wars
+
+- **Chechnya (1999–2009):** the war devastated Grozny and killed tens of thousands; Chechnya is now ruled by the Kremlin-backed Ramzan Kadyrov.
+- **Georgia (2008):** a five-day war left Russian troops in the breakaway regions of South Ossetia and Abkhazia.
+- **Syria (from 2015):** Russian air power helped keep Bashar al-Assad in power until his regime fell in December 2024.
+- **Ukraine (from 2014):** after protests ousted Ukraine's pro-Russian president, Russia seized and annexed **Crimea** in 2014 and backed armed separatists in the eastern Donbas region.
+- **Full-scale invasion (February 24, 2022):** Putin claimed he was "demilitarizing" and "denazifying" Ukraine, a claim widely rejected; the attempt to take Kyiv failed, but Russia occupied large parts of the south and east and in September 2022 claimed to annex four Ukrainian regions. The war has killed and wounded hundreds of thousands of soldiers on both sides, killed many thousands of Ukrainian civilians, and displaced millions. In 2023 the International Criminal Court issued an arrest warrant for Putin over the unlawful deportation of Ukrainian children.
+
+## The war as of December 2026
+
+US-led negotiations began in early 2025 and included a Trump–Putin summit in Alaska in August 2025 and a US peace framework, revised into a 20-point plan, from late 2025 onward. As of mid-December 2026 they had **not produced a ceasefire or peace agreement**. Russia continued to occupy roughly a fifth of Ukraine and to demand Ukraine's withdrawal from the regions it claims, while Ukraine offered a ceasefire along current front lines with security guarantees. In mid-December 2026, after calls with US President Trump, Russia and Ukraine agreed to short holiday truces around Christmas, New Year and Orthodox Christmas, along with a large prisoner exchange, though reports differed on the exact dates and Russia made the pauses conditional on Ukraine reciprocating. Zelensky proposed extending them into a longer ceasefire. Check current news for later developments.
+
+## Interpretations
+
+Historians and analysts debate what drives Putin: a KGB-trained instinct for control and fear of popular revolt; a project to restore Russian imperial greatness and a belief that Ukrainians and Russians are "one people"; resentment of NATO expansion, which some realist scholars emphasize and many others reject as an excuse; or the logic of a personalist regime that needs enemies. Most agree that his rule has left Russia more isolated and repressive, and that its long-term future after him is deeply uncertain.`,
+  keyPoints: [
+    "Born in Leningrad in 1952; KGB officer (1975–1991), including Dresden in 1985–90.",
+    "Rose from FSB chief to prime minister (1999) and president (2000), boosted by the Second Chechen War.",
+    "Built an authoritarian system: controlled media, jailed or exiled rivals, managed elections; 2020 amendments allow rule potentially to 2036.",
+    "Wars in Chechnya, Georgia (2008), Crimea and Donbas (2014), and the full-scale invasion of Ukraine (2022).",
+    "As of mid-December 2026, US-led talks had produced no ceasefire or peace deal; only short holiday truces had been agreed."
+  ],
+  questions: [
+    "How did Putin use elections and law to strengthen, rather than limit, his power? Compare with Hitler's use of the Enabling Act.",
+    "Which explanation of Putin's decision to invade Ukraine do you find most convincing, and why?",
+    "Why is it harder to write history about a living leader and an ongoing war?"
+  ]
+},
+
+"A Timeline of HIV and AIDS": {
+  minutes: 6,
+  body: `HIV/AIDS has killed more than 44 million people since the early 1980s. Its history is a story of fear and prejudice, of ordinary people who forced governments and scientists to act, and of one of the great medical turnarounds of modern times. Figures here are current as of late 2026.
+
+## A mysterious illness (1981–1985)
+
+On **June 5, 1981**, the US Centers for Disease Control reported five cases of a rare pneumonia in previously healthy young gay men in Los Angeles. Reports of a rare cancer, Kaposi's sarcoma, followed. Because the first recognized cases were among gay men, the illness was at first called "gay-related immune deficiency," a label that fueled stigma. By 1982 the name **AIDS** (acquired immunodeficiency syndrome) was adopted as cases appeared among people who injected drugs, people with hemophilia who had received blood products, women, infants and Haitian immigrants.
+
+In 1983 scientists at France's Pasteur Institute, including **Françoise Barré-Sinoussi** and **Luc Montagnier**, identified the virus later named **HIV**, the human immunodeficiency virus (they won the Nobel Prize in 2008); Robert Gallo's US team confirmed it as the cause in 1984. HIV spreads through blood, sexual contact, and from mother to child, not through casual contact. A blood test became available in 1985, the year actor Rock Hudson's death made headlines. Teenager Ryan White, infected through a blood product, was barred from his Indiana school, becoming a national symbol against ignorance.
+
+## Silence and activism
+
+For years, many political and religious leaders responded slowly or with hostility. US President Ronald Reagan did not give a major speech on AIDS until 1987. Activists stepped in. Writer **Larry Kramer** co-founded **ACT UP** (AIDS Coalition to Unleash Power) in New York in March 1987. Its slogan was "Silence = Death," and its members staged dramatic protests, including shutting down the FDA headquarters in 1988, to demand faster drug approvals, cheaper treatment and a role for patients in research. They largely succeeded: drug-approval processes changed and patient advocates gained seats at the table. The **AIDS Memorial Quilt**, begun in 1987, gave each person lost a fabric panel and became a powerful public memorial.
+
+## From AZT to combination therapy
+
+The first drug, **AZT**, was approved in 1987. It helped some patients but was expensive, toxic and lost effectiveness as the virus mutated. The breakthrough came in **1996**, when researchers showed that a **combination** of drugs, including the new protease inhibitors, could suppress the virus. US AIDS deaths fell dramatically within two years. HIV began to shift from a death sentence to a manageable chronic illness, at least for those who could get treatment.
+
+## A global epidemic
+
+Most infections, then and now, occurred in **sub-Saharan Africa**, where expensive drugs were out of reach. Battles over patents and generic drugs, and campaigns by activists such as South Africa's Treatment Action Campaign, helped prices fall from over 10,000 dollars per person per year to under 100. In 2003 the US launched **PEPFAR** (the President's Emergency Plan for AIDS Relief) under President George W. Bush; it is credited with saving more than 25 million lives. The Global Fund (2002) also became a major funder. Science added new tools: medicines that prevent mother-to-child transmission, daily **PrEP** pills to prevent infection (approved in the US in 2012), and the finding that people whose virus is suppressed by treatment cannot pass it on sexually, summed up as **"Undetectable = Untransmittable."**
+
+## Where things stand (late 2026)
+
+According to UNAIDS's 2026 reports, at the end of 2025 about **41 million people** were living with HIV, about **1.2 million** were newly infected that year (down from 2.1 million in 2010), and about **570,000** died from AIDS-related illnesses. Around 32 million people were on treatment. A major new prevention tool is **lenacapavir**, an injection given only twice a year, which in large trials prevented nearly all infections. It was approved in the US in June 2025 and recommended by WHO the next month; by late 2026, with support from the Global Fund and PEPFAR, it was reaching people in a growing number of countries, and the first cheaper generic doses arrived in Zambia in November 2026.
+
+But progress is fragile. US foreign-aid cuts and the restructuring of PEPFAR in 2025, along with reduced funding from other donors, disrupted clinics, testing and prevention programs, and UNAIDS warned that the full effect may not yet show in the numbers. There is still no cure or vaccine for HIV, although a handful of people have been cured after stem-cell transplants for cancer.`,
+  keyPoints: [
+    "The CDC's first report on June 5, 1981, described the illness later named AIDS; HIV was identified in 1983.",
+    "Stigma and official silence slowed the response; ACT UP (1987) forced changes in drug research and approval.",
+    "AZT (1987) was limited; combination therapy (1996) turned HIV into a manageable illness for those with access.",
+    "PEPFAR (2003) and the Global Fund expanded treatment worldwide; PrEP and 'Undetectable = Untransmittable' transformed prevention.",
+    "As of late 2026: about 41 million living with HIV, 1.2 million new infections and 570,000 deaths in 2025; twice-yearly lenacapavir is rolling out while funding cuts threaten progress."
+  ],
+  questions: [
+    "How did stigma against particular groups affect the early response to AIDS?",
+    "What can other patient and activist movements learn from ACT UP?",
+    "Why does the story of HIV show that a medical breakthrough is not enough without money, politics and access?"
+  ]
+}
+
+});

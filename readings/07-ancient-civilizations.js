@@ -898,3 +898,253 @@ The Sea Peoples show how climate disaster, collapse and migration can combine, a
 }
 
 });
+
+// ── Gods & Goddesses seminar additions ──────────────────────
+addReadings("ancient", {
+
+"Mesopotamian Religion": {
+  minutes: 6,
+  body: `For roughly three thousand years, from the first Sumerian cities to the fall of Babylon, the people of Mesopotamia worshipped a crowded and quarrelsome family of gods. Sumerians, Akkadians, Babylonians and Assyrians spoke different languages, but they shared much of the same religion, often giving the same god a Sumerian and a Semitic name (Inanna and Ishtar, Enki and Ea, Utu and Shamash, Nanna and Sin).
+
+## Why humans exist
+
+Mesopotamian myths give a blunt answer to the question of human purpose. In the poem **Atrahasis**, the junior gods grow tired of digging the rivers and canals that keep the world running, and they go on strike. The wise god Enki proposes a solution: make a new creature from clay mixed with the flesh and blood of a slain god, and let it do the work. That creature is humanity. People were made to be the gods' servants, feeding them with sacrifices, housing them in temples and clothing their statues. In return, the gods might grant rain, harvests, children and victory, or might not.
+
+## The great gods
+
+- **An (Anu)**, the sky, is the father of the gods. He is ancient and honored, but distant; he rarely acts in the stories.
+- **Enlil**, lord of the wind and air, is the effective king of the gods, with his great temple, the Ekur, at Nippur. He grants kingship to earthly rulers. He can be harsh: in Atrahasis and in Gilgamesh it is Enlil who, annoyed by the noise of growing humanity, decides to wipe it out with a flood.
+- **Enki (Ea)**, god of the sweet underground waters (the Abzu), wisdom, magic and crafts, lives at Eridu. He is the trickster and friend of humans: he warns the flood hero to build a boat, and in other myths he rescues Inanna from death.
+- **Nanna (Sin)**, the moon, rules Ur; **Utu (Shamash)**, the sun, sees everything and is the god of justice. Hammurabi is shown receiving his laws from Shamash.
+- **Inanna (Ishtar)**, goddess of love, sex and war, linked with the planet Venus, rules Uruk.
+- **Ereshkigal** rules the underworld with Nergal, god of plague and war.
+
+Below them were hundreds of lesser deities, demons and protective spirits, such as the winged, human-headed bulls (lamassu) that guarded Assyrian palace doors.
+
+## Gods who live in cities
+
+Each city belonged to a god, who literally lived in the temple in the form of a statue. Priests washed, dressed and fed the statue with two meals a day, and carried it in processions at festivals. When an enemy captured a city, they often carried off its god's statue, and a city's people might say that their god had abandoned them in anger.
+
+This is why the gods' ranks could change with politics. As the city of Babylon grew powerful under Hammurabi and later kings, its once-minor patron **Marduk** rose to the top. The creation epic **Enuma Elish**, probably composed in its known form in the late second millennium BC, tells how the gods, threatened by the primeval sea goddess Tiamat, made Marduk their king in exchange for defeating her. He splits her body to make the sky and earth and takes over Enlil's role. The poem was recited at the New Year (Akitu) festival in Babylon, when the king's right to rule was renewed. In Assyria, the national god **Ashur** played a similar role.
+
+## Learning the gods' will
+
+Since the gods controlled events, people tried to read their intentions. Specialists examined the livers of sacrificed sheep, watched the stars and planets, and recorded omens in huge reference collections. Babylonian astronomy, among the most accurate in the ancient world, grew partly out of this effort to read divine messages in the sky.
+
+## Death
+
+The afterlife offered little comfort. The dead went to the "House of Dust," a dark land under the earth ruled by Ereshkigal, where they ate clay and dust. Their only relief came from offerings of food and drink left by living descendants. This bleak view explains why Gilgamesh is so terrified of death, and why the epic's advice is to enjoy life, family and good work while you have them.
+
+## Why it matters
+
+Mesopotamian religion shaped the whole Near East. Its flood story, its creation by divine combat, its idea of a heavenly court and its sacred kingship echo in the Hebrew Bible, in Greek myths of the succession of gods, and beyond. It also shows clearly how religion and politics intertwined: when cities and kings rose and fell, so did their gods.`,
+  keyPoints: [
+    "Mesopotamians believed humans were created to serve the gods and relieve them of labor (Atrahasis).",
+    "An was the distant sky father, Enlil the king of the gods, and Enki the wise friend of humanity.",
+    "Each city had a patron god who lived in its temple as a cared-for statue.",
+    "Marduk rose to supremacy with Babylon; Enuma Elish celebrates his kingship.",
+    "The afterlife was a gloomy 'House of Dust' ruled by Ereshkigal."
+  ],
+  questions: [
+    "What does the Atrahasis story suggest about how Mesopotamians saw their relationship with the gods?",
+    "How did the political fortunes of a city affect the rank of its god?",
+    "Compare Enlil and Enki's roles in the flood story. Why might a culture need both kinds of god?"
+  ]
+},
+
+"Inanna": {
+  minutes: 6,
+  body: `**Inanna**, known in Akkadian as **Ishtar**, was the most important goddess of ancient Mesopotamia and one of the most complex divine figures of any religion. She was goddess of love and sexual desire, of war and battle fury, of the morning and evening star (the planet Venus), and of political power. Her worship spans more than two thousand years, from early Uruk to the last centuries BC.
+
+## Queen of Heaven
+
+Inanna's chief temple, the Eanna ("House of Heaven"), stood at **Uruk**, the great early city. Her symbol was a bundle of reeds with a looped top, and later an eight-pointed star; her sacred animal was the lion. Her family connections vary in different sources, but she is often the daughter of the moon god Nanna, the twin of the sun god Utu, and the younger sister of Ereshkigal, queen of the underworld.
+
+What makes Inanna striking is that she refuses to fit a single role. She is not a mother goddess or a dutiful wife. She is young, restless, ambitious, sensual and dangerous. Hymns praise her for blessing lovers and also for laying waste to rebel lands. Scholars describe her as a goddess of boundaries and their crossing: between male and female, heaven and underworld, order and chaos. Some of her priests and devotees were people who lived outside ordinary gender roles.
+
+## Enheduanna's goddess
+
+Around 2300 BC, **Enheduanna**, daughter of Sargon of Akkad and high priestess at Ur, composed hymns to Inanna, including the *Exaltation of Inanna* (nin-me-šara). In them, the poet describes being driven from her temple by a rebel and calls on Inanna, "lady of all the divine powers," to restore her. These hymns helped merge Sumerian Inanna with Akkadian Ishtar and spread her worship across Sargon's empire.
+
+## Inanna and the divine powers
+
+In one myth, Inanna visits Enki, the god of wisdom, at his city Eridu. During a drinking feast, the tipsy Enki gives her the **me**, the divine decrees that make civilization work: kingship, priesthood, crafts, music, writing, law, even lovemaking and deceit. Inanna loads them onto her boat and sails home to Uruk before Enki sobers up and tries to get them back. The story explains how Uruk became a center of culture, and it shows Inanna's cunning.
+
+## The Descent of Inanna
+
+Her most famous myth is her journey to the underworld. Inanna decides to visit the realm of her sister Ereshkigal. Before going, she tells her minister Ninshubur to raise help if she does not return. At each of the seven gates of the underworld, a gatekeeper strips away one of her garments or ornaments of power, until she arrives naked and powerless before Ereshkigal. The judges of the dead glare at her, and she is turned into a corpse and hung on a hook.
+
+After three days, Ninshubur goes for help. Enlil and Nanna refuse, but Enki makes two tiny creatures from the dirt under his fingernails. They slip into the underworld, sympathize with Ereshkigal's pain, and are rewarded with Inanna's body, which they revive with the food and water of life.
+
+But no one leaves the land of the dead without a substitute. Demons follow Inanna home looking for someone to take her place. She finds her husband, the shepherd god **Dumuzi**, sitting on his throne in fine clothes, not mourning for her at all, and she hands him over. In the end, Dumuzi and his sister Geshtinanna share the punishment, each spending half the year below. Many scholars connect this with the seasonal cycle and with rituals of mourning for Dumuzi (later Tammuz, whose mourners are mentioned in the biblical book of Ezekiel).
+
+## Ishtar in Gilgamesh
+
+In the Epic of Gilgamesh, Ishtar proposes to Gilgamesh, who insults her by listing the sad fates of her former lovers. Furious, she sends the Bull of Heaven to destroy Uruk. Gilgamesh and Enkidu kill it, and the gods decree Enkidu's death in response. The episode shows a later, less flattering picture of the goddess.
+
+## Legacy
+
+Inanna-Ishtar influenced later goddesses across the region, such as Astarte in Canaan and Phoenicia, and scholars debate links to Aphrodite. The famous blue-glazed **Ishtar Gate** of Babylon, built by Nebuchadnezzar II around 575 BC, now stands reconstructed in Berlin's Pergamon Museum (closed for a long renovation since 2023). Her descent myth has become a favorite of modern poets, psychologists and artists as a story of loss, transformation and return.`,
+  keyPoints: [
+    "Inanna/Ishtar was goddess of love, war, the planet Venus and political power, centered at Uruk.",
+    "Enheduanna's hymns around 2300 BC praised her and blended Sumerian and Akkadian traditions.",
+    "In one myth she takes the 'me' (divine powers of civilization) from a drunken Enki.",
+    "In the Descent, she passes seven gates, dies, is revived through Enki, and gives up Dumuzi as her substitute.",
+    "She influenced later goddesses such as Astarte, and Babylon's Ishtar Gate bears her name."
+  ],
+  questions: [
+    "Why might one goddess rule both love and war? What connects them?",
+    "What does Inanna lose at each gate, and what might the stripping away symbolize?",
+    "Compare Inanna's descent with another story of a journey to the underworld (Persephone, Orpheus or Jesus's descent)."
+  ]
+},
+
+"Egyptian Gods - The Complete List": {
+  minutes: 7,
+  body: `Ancient Egyptians worshipped hundreds, perhaps thousands, of gods over three thousand years. Some were worshipped only in one town; others were honored across the country. Many could appear in several forms, merge with one another, or be shown as humans, animals, or humans with animal heads. Learning a few of the major gods by name and by their visual clues opens up almost every tomb painting, temple wall and museum case of Egyptian art.
+
+## Order and chaos
+
+At the heart of Egyptian religion was **ma'at**: truth, justice, balance and the right order of the cosmos. Every day, the forces of chaos (isfet) threatened to overwhelm the world. The gods, the pharaoh and ordinary people all had a duty to uphold ma'at. Temples were the places where this cosmic maintenance happened: priests cared for the god's statue every day so that the god would keep the world running.
+
+## Creation and the Ennead
+
+There were several creation stories, each tied to a great temple city. At Heliopolis, the creator **Atum** emerged from the dark waters of Nun on a primeval mound and produced **Shu** (air) and **Tefnut** (moisture). They gave birth to **Geb** (earth) and **Nut** (sky, often shown arching over the world). Geb and Nut's children were **Osiris**, **Isis**, **Set** and **Nephthys**. These nine are the **Ennead**. At Memphis, priests taught instead that the craftsman god **Ptah** created the world by thinking it in his heart and speaking it with his tongue.
+
+## A who's who of major gods
+
+- **Ra (Re):** the sun god, often falcon-headed with a sun disk. He sails across the sky in a boat by day and through the underworld by night, where he must defeat the chaos serpent **Apophis** each night to rise again.
+- **Amun:** "the Hidden One," god of Thebes, who rose to national importance in the Middle and New Kingdoms and was merged with Ra as **Amun-Ra**, king of the gods. His temple at Karnak is one of the largest religious complexes ever built.
+- **Osiris:** god of the dead, resurrection and the fertility of the land, shown as a mummified king with a green or black face, holding the crook and flail.
+- **Isis:** wife of Osiris and mother of Horus, a powerful magician and protective mother, often shown with a throne-shaped headdress or nursing her son.
+- **Horus:** falcon god of the sky and kingship. Each living pharaoh was the earthly Horus. His eye (the wedjat or Eye of Horus) was a symbol of healing and protection.
+- **Set (Seth):** god of storms, deserts, foreigners and chaos, shown with the head of a strange animal with a curved snout and squared ears. He murdered Osiris, but he also defended Ra's boat against Apophis, showing that chaos had its uses.
+- **Nephthys:** sister of Isis, who helped mourn and protect Osiris.
+- **Anubis:** jackal-headed god of embalming and cemeteries, who guided souls and oversaw the weighing of the heart.
+- **Thoth:** god of writing, wisdom and the moon, shown as an ibis-headed man or a baboon; he records the verdict at the judgment of the dead.
+- **Ma'at:** the goddess who personifies truth and order, wearing an ostrich feather; her feather is weighed against the heart of the dead.
+- **Hathor:** cow goddess (or woman with cow horns and a sun disk) of love, music, joy and motherhood.
+- **Sekhmet:** lioness goddess of war and plague, whose fury once almost destroyed humanity. **Bastet**, the cat goddess, was her gentler counterpart.
+- **Ptah:** the creator and craftsman god of Memphis, patron of builders and artisans.
+- **Bes and Taweret:** household protectors of children and childbirth, a dwarf god and a hippopotamus goddess, popular in ordinary homes.
+
+## Akhenaten's experiment
+
+Around 1350 BC, the pharaoh **Amenhotep IV** renamed himself **Akhenaten** and promoted the **Aten**, the sun disk whose rays end in little hands holding out the sign of life. He built a new capital at Amarna, closed or neglected the temples of other gods, and had the name of Amun chiseled from monuments. His *Great Hymn to the Aten* praises the sun as the creator of all life, and some scholars note parallels with Psalm 104. Whether this was true monotheism, or a worship of one god above all (henotheism) centered on the king himself, is still debated. After his death, his successors, including Tutankhamun, restored the old gods, and later kings tried to erase Akhenaten from history.
+
+## Why it matters
+
+Egyptian gods were not distant abstractions. They were present in statues, animals, the sun, the Nile flood and the king himself. Knowing their names and roles turns Egyptian art from mysterious decoration into a readable story about order, death and renewal.`,
+  keyPoints: [
+    "Egyptian religion centered on ma'at (cosmic order) against isfet (chaos).",
+    "The Ennead of Heliopolis: Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Set and Nephthys.",
+    "Key gods: Ra (sun), Amun (Thebes, later Amun-Ra), Osiris, Isis, Horus, Set, Anubis, Thoth, Ma'at, Hathor.",
+    "Gods are recognized in art by their animal heads, crowns and symbols.",
+    "Akhenaten promoted the Aten as supreme; his reform was reversed after his death."
+  ],
+  questions: [
+    "Why might Egyptians show their gods with animal heads? What does each animal suggest about the god?",
+    "How can Set be both a villain and a protector of Ra? What does this say about chaos in Egyptian thought?",
+    "Was Akhenaten's religion monotheism? Give evidence for both sides."
+  ]
+},
+
+"Osiris": {
+  minutes: 6,
+  body: `**Osiris** was the Egyptian god of the dead, the underworld, resurrection and the fertility of the land. His myth, the story of a murdered king brought back to a new kind of life, was the most important story in Egyptian religion. It explained kingship, mummification, the Nile flood and the hope that every person might live again after death.
+
+## The sources
+
+No single complete Egyptian version of the myth survives. Osiris is already named in the **Pyramid Texts**, carved inside royal pyramids from about 2400 BC, and episodes appear in hymns, coffin texts, the Book of the Dead and temple inscriptions. The fullest connected telling comes much later, from the Greek writer **Plutarch** around AD 100, in his essay *On Isis and Osiris*. Egyptologists use Plutarch carefully, since some details may be Greek additions.
+
+## The murder
+
+Osiris, eldest son of the earth god Geb and the sky goddess Nut, ruled Egypt as a good king, teaching people agriculture, law and the worship of the gods. His wife and sister was **Isis**. His brother **Set** envied him. In Plutarch's version, Set had a beautiful chest made to Osiris's exact measurements and, at a banquet, promised it to whoever fit inside. When Osiris lay down in it, Set's followers slammed the lid, sealed it and threw it into the Nile. Egyptian sources tend to avoid describing the murder directly, perhaps because naming such a deed was thought to have power, but they agree that Set killed him.
+
+## Isis searches
+
+Grieving Isis searched for her husband's body. In Plutarch's telling, the chest drifted to Byblos in Lebanon and became enclosed in a tree trunk that a king made into a pillar of his palace; Isis recovered it. Then Set found the body and tore it into pieces (fourteen in Plutarch, more in some Egyptian lists), scattering them across Egypt. Isis and her sister **Nephthys**, in the form of kites (birds of prey) wailing in mourning, searched the land and gathered the pieces. Different temples claimed to hold a part of Osiris, which helped explain why many places had tombs of the god.
+
+With the help of Anubis, the god of embalming, the pieces were reassembled and wrapped. Osiris became the first mummy. Using her magic, Isis briefly revived him and conceived a son, **Horus**.
+
+## King of the dead
+
+Osiris could not return to rule the living. Instead, he became king of the underworld (the Duat), judge of the dead and the model of resurrection. From the Middle Kingdom onward, ordinary Egyptians, not just pharaohs, hoped to become "an Osiris" after death: properly mummified, judged worthy in the Hall of Two Truths where the heart was weighed against the feather of Ma'at, and reborn to eternal life. His green or black skin symbolized vegetation and the fertile black soil left by the Nile flood. Egyptians made "Osiris beds," mummy-shaped trays of earth planted with grain that sprouted, to show life rising from death.
+
+## Horus and Set
+
+Isis hid baby Horus in the marshes of the Delta, protecting him from scorpions, snakes and Set. When he grew up, Horus challenged Set for the throne of Egypt. A New Kingdom story, *The Contendings of Horus and Seth*, describes eighty years of contests before a divine court: boat races, shape-shifting battles and legal arguments, told with surprising humor. In one fight Set tore out Horus's eye, which was healed (by Thoth or Hathor in different versions) and became the protective **wedjat** eye. Finally the gods awarded the throne to Horus.
+
+This ending carried a political message. Each living pharaoh was the earthly **Horus**, and each dead pharaoh became **Osiris**. Royal succession was a re-enactment of the myth, with the son's burial of his father confirming his right to rule.
+
+## Worship
+
+The center of Osiris's cult was **Abydos**, where his head was said to be buried. Every year a festival re-enacted his death and resurrection, and many Egyptians set up memorial stones there to share in his blessings. In the Greco-Roman period, the cult of Isis and her husband (often in the Hellenized form **Serapis**) spread across the Mediterranean, from Alexandria to Rome and even Britain.
+
+## Why it matters
+
+The Osiris myth is one of the oldest stories of a god who dies and rises. Scholars warn against lumping all such figures together, but the myth shows how the Egyptians turned the yearly rhythm of drought and flood, and the grief of losing loved ones, into a hope that death was not the end.`,
+  keyPoints: [
+    "Osiris, a good king, was murdered by his jealous brother Set.",
+    "Isis and Nephthys gathered his scattered body; with Anubis he became the first mummy.",
+    "Osiris became king and judge of the dead; Egyptians hoped to become 'an Osiris' after death.",
+    "Horus, son of Isis and Osiris, defeated Set for the throne; pharaohs were living Horus figures.",
+    "The fullest connected version comes from Plutarch (c. AD 100); earlier Egyptian sources give episodes."
+  ],
+  questions: [
+    "How does the Osiris myth explain both mummification and royal succession?",
+    "Why might Egyptian texts avoid describing Osiris's murder directly?",
+    "What role does Isis play in the story, and why did her worship spread so widely later?"
+  ]
+},
+
+"Indra": {
+  minutes: 6,
+  body: `**Indra** was the king of the gods in the oldest Hindu scripture, the **Rig Veda**, composed in an early form of Sanskrit in northwestern India roughly between 1500 and 1000 BC. About a quarter of its 1,028 hymns are addressed to him, more than to any other deity. Studying Indra and his fellow Vedic gods shows what Hindu religion looked like before the great gods of later Hinduism, such as Vishnu and Shiva, became central.
+
+## Indra the dragon-slayer
+
+Indra is a god of storms, rain, thunder and war. He rides a chariot (and in later art, a white elephant named Airavata) and wields the **vajra**, a thunderbolt. His most famous deed is the killing of **Vritra**, a serpent or dragon of drought who had coiled around the mountains and trapped the waters. Strengthened by drinking huge amounts of soma, Indra strikes Vritra with the vajra, and the released rivers rush down to the sea "like lowing cows." The myth celebrated monsoon rains, the flow of rivers and life-giving water, and also the warrior's power. Vedic poets called on Indra for victory in battle, cattle and prosperity.
+
+Indra is boisterous and very human: he boasts, drinks, fights and enjoys praise. One famous hymn (Rig Veda 10.119) seems to be a monologue by a god, usually understood to be Indra, giddy on soma, imagining himself big enough to pick up the Earth.
+
+## The other Vedic gods
+
+- **Agni**, fire, is second only to Indra in the number of hymns. The very first hymn of the Rig Veda is addressed to him. As the sacrificial fire, Agni carries offerings up to the gods and acts as their messenger and priest. He lives in every hearth and in lightning.
+- **Varuna** is the solemn guardian of **rita**, the cosmic and moral order. He watches humans with thousands of eyes, knows when they lie and binds sinners with his noose. Hymns to Varuna contain some of the Veda's most personal pleas for forgiveness. He is often paired with **Mitra**, god of contracts and friendship.
+- **Soma** is both a sacred plant drink, pressed and filtered in the ritual, and the god who embodies it. The entire ninth book of the Rig Veda is devoted to him. The plant's identity is unknown and debated.
+- **Ushas**, the Dawn, is a radiant young goddess celebrated in some of the Veda's most beautiful poetry.
+- **Surya**, the sun; **Vayu**, the wind; the **Maruts**, storm gods who ride with Indra; and the **Ashvins**, twin horsemen and healers.
+- **Rudra**, a fierce god of storms, wild places and disease who can also heal, is feared and appeased. He is a key ancestor of the later god **Shiva**.
+- **Vishnu**, a minor figure in the Rig Veda, is praised for taking three great strides that measured out the universe. Centuries later he would become one of the two greatest gods of Hinduism.
+
+## Gods of the sacrifice
+
+Vedic religion revolved around the **yajna**, the fire sacrifice. Priests chanted hymns, poured clarified butter (ghee) and soma into the fire, and offered grain and sometimes animals. The ritual was believed to nourish the gods and keep rita, the order of the world, running. Over time, priests (brahmins) developed ever more elaborate rituals, and the later Vedic texts (the Brahmanas) suggest that the sacrifice itself, correctly performed, was the true power behind the universe.
+
+## A shared heritage
+
+The Vedic gods have relatives elsewhere. A treaty between the Hittite king and the Mitanni kingdom of northern Syria, from the fourteenth century BC, invokes **Mitra, Varuna, Indra** and the **Nasatyas** (Ashvins) as witnesses, showing that Indo-Aryan speakers and their gods had reached the Near East. The sky father **Dyaus Pita** shares an ancestral name with the Greek Zeus Pater and Roman Jupiter. In Zoroastrian Persia, by contrast, the word *daeva* (related to Sanskrit *deva*, god) came to mean a demon, and Indra appears among them.
+
+## Indra's decline
+
+In later Hinduism, Indra remained king of the heavens, but he became a secondary figure. In the epics and Puranas, he is often shown as vain, jealous and in need of help from Vishnu or Shiva. In one well-known story Krishna persuades villagers to stop worshipping Indra; when Indra sends a flood in anger, Krishna lifts Mount Govardhan to shelter them. The shift from Indra to Vishnu and Shiva mirrors a larger change in Indian religion, from public sacrifices for worldly blessings to devotion (bhakti) and the search for liberation.
+
+## Why it matters
+
+The Vedic hymns are among the oldest religious texts still in use. Brahmin priests still recite them, and they show a world of fire, storm and sacrifice from which the later Hindu traditions grew.`,
+  keyPoints: [
+    "Indra, god of storms and war, is the most-praised god in the Rig Veda (about a quarter of its hymns).",
+    "His great deed is slaying the drought-serpent Vritra to release the waters.",
+    "Agni (fire), Varuna (cosmic order), Soma and Ushas (dawn) are other major Vedic deities.",
+    "Rudra and Vishnu, minor in the Rig Veda, later become Shiva and the great god Vishnu.",
+    "A 14th-century-BC treaty names Mitra, Varuna and Indra, showing their ancient reach."
+  ],
+  questions: [
+    "What natural and social needs does the Indra-Vritra myth express?",
+    "Why might Varuna, the god of moral order, inspire more fear and confession than Indra?",
+    "What does Indra's later decline suggest about how religions change over time?"
+  ]
+}
+
+});

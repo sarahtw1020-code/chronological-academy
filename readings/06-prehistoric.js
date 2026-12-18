@@ -582,3 +582,60 @@ Stonehenge shows how prehistoric communities could organize labor across great d
 }
 
 });
+
+// ── Gods & Goddesses seminar additions ──────────────────────
+addReadings("prehistoric", {
+
+"Mother goddess": {
+  minutes: 5,
+  body: `A **mother goddess** is a divine figure who embodies fertility, birth, the earth and the renewal of life. Historic religions are full of them: Inanna and Ishtar in Mesopotamia, Isis in Egypt, Cybele in Anatolia, Demeter in Greece, Devi in India. The harder question, and the one this reading is about, is whether such a goddess goes back to the very beginning of religion, long before writing. Did the people who carved the first human figurines worship a Great Mother?
+
+## The figurines
+
+From about 40,000 to 20,000 years ago, people across Europe and into Siberia carved small female figures in ivory, stone, bone and fired clay. The **Venus of Hohle Fels**, carved from mammoth ivory in what is now Germany at least 35,000 years ago, is the oldest undisputed image of a human body. The **Venus of Willendorf**, found in Austria in 1908, is about 30,000 years old; a 2022 study of its oolite stone suggested the rock came from northern Italy, hundreds of kilometers away. Many of these figures exaggerate breasts, belly and hips, while faces are blank or missing and feet often taper to a point.
+
+The nickname "Venus," given by nineteenth-century scholars after the Roman goddess of love, already assumed an answer: that these were images of a goddess or of an ideal of beauty. Archaeologists today use the name out of habit, not agreement.
+
+## The Great Goddess theory
+
+In the nineteenth and early twentieth centuries, several writers proposed that the earliest human societies honored a supreme female deity and were organized around mothers. The idea reached its most famous form in the work of the Lithuanian-American archaeologist **Marija Gimbutas** (1921–1994). In books such as *The Language of the Goddess* (1989), she argued that Neolithic "Old Europe" was a peaceful, goddess-centered, relatively egalitarian civilization, later overrun by warlike, male-god-worshipping herders from the steppe. She read spirals, zigzags, birds and snakes on pottery as a symbolic alphabet of the Goddess.
+
+Her vision inspired artists, feminist thinkers and modern goddess spirituality. At **Çatalhöyük**, a clay figure of a large seated woman flanked by two felines, found in the 1960s, became an icon of the theory.
+
+## The critics
+
+Most archaeologists now treat the single Great Goddess as unproven. Their main objections:
+
+- **Variety:** the figurines differ enormously across 20,000 years and thousands of kilometers. Lumping them into one religion flattens real differences.
+- **Many are not obviously divine.** Some may be toys, teaching aids for childbirth, charms, portraits, or tokens of identity. One suggestion is that some were made by women looking down at their own bodies.
+- **Context matters.** At Çatalhöyük, Ian Hodder's team found that most figurines were discarded in trash and fill, not placed in shrines, and that many show older women or animals, not mothers.
+- **The leap to social structure** (that goddess worship means women ruled) does not follow; many historic societies worshipped powerful goddesses and were still dominated by men.
+
+The fair conclusion is that the figurines show deep interest in the female body, fertility and perhaps the life cycle, but we cannot read a theology from them.
+
+## Shamans in the caves?
+
+A second big theory concerns cave art. The South African archaeologist **David Lewis-Williams** argued in *The Mind in the Cave* (2002) that some Paleolithic images, especially geometric dots, grids and zigzags, match the patterns the human nervous system produces in trance. He suggested that ritual specialists, comparable to the **shamans** of many recorded hunter-gatherer peoples, entered altered states and painted what they saw, treating the cave wall as a membrane to a spirit world. Critics reply that the comparison with San rock art in southern Africa cannot simply be transferred to Ice Age France, and that trance does not explain why most of the paintings are carefully observed animals.
+
+## Göbekli Tepe: a temple before farming?
+
+The third debate is about **Göbekli Tepe** in southeastern Turkey (c. 9500 BC). Its excavator, Klaus Schmidt, called it a mountain sanctuary built by hunter-gatherers and summed it up as "first came the temple, then the city." Its T-shaped pillars have arms and belts carved on them, and many read them as stylized supernatural beings or ancestors. Since Schmidt's death in 2014, the team led by Lee Clare has found water cisterns, everyday tools and buildings that look domestic, suggesting people also lived there. The current view is more cautious: Göbekli Tepe was clearly a place of shared ritual and feasting, but "temple" may be too simple a label for it.
+
+## Why it matters
+
+These three debates show both how much and how little we can know. Prehistoric people clearly had rich ritual lives: they buried their dead with ochre and ornaments, made images of animals and women, and gathered to raise great stones. But the names of their gods, if they had gods, are lost. Every interpretation tells us something about the evidence, and something about the interpreter.`,
+  keyPoints: [
+    "Female 'Venus' figurines appear across Ice Age Eurasia; Hohle Fels (35,000+ years) is the oldest known.",
+    "Marija Gimbutas argued Neolithic Old Europe worshipped a Great Goddess; most archaeologists now see this as unproven.",
+    "Critics stress the figurines' variety, their find contexts and other possible uses.",
+    "David Lewis-Williams linked cave art to shamanic trance; the theory is influential but debated.",
+    "Göbekli Tepe was a major ritual site, but new evidence of habitation complicates the 'first temple' label."
+  ],
+  questions: [
+    "What does calling a figurine a 'Venus' assume, and what other names might be more neutral?",
+    "Why is a figurine found in a trash pit harder to interpret as a goddess?",
+    "Which of the three theories (Great Goddess, shamanic caves, first temple) do you find most convincing, and why?"
+  ]
+}
+
+});

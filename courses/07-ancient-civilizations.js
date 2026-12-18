@@ -26,7 +26,7 @@ COURSES.push({
       lessons: [
         L("What makes a civilization?", "History", ["pj","ec"], "Cities, writing, specialized labor, monumental building, organized religion and government."),
         L("From tokens to cuneiform", "Linguistics / Technology", ["tc","kn"], "Clay tokens become pictographs and then wedge-shaped writing used for accounts, letters and poetry."),
-        L("Enheduanna: the first named author", "Literature", ["ab","mm"], "A priestess and daughter of Sargon of Akkad who wrote hymns to Inanna around 2300 BC."),
+        L("Enheduanna: the first named author", "Literature", ["ab","mm","gm"], "A priestess and daughter of Sargon of Akkad who wrote hymns to Inanna around 2300 BC."),
         L("Base-60 mathematics", "Mathematics", ["kn","tc"], "Why an hour has 60 minutes and a circle 360 degrees."),
         L("Sargon of Akkad: the first empire", "History / Politics", ["pj","wp"], "Conquest unites the Sumerian city-states around 2334 BC.")
       ],
@@ -38,15 +38,17 @@ COURSES.push({
     {
       n: "2", title: "Gilgamesh & the Mesopotamian Mind", focus: "Gods, kings, the flood, and the first great book",
       lessons: [
-        L("The Epic of Gilgamesh", "Literature", ["mm","lv","pj"], "A tyrant-king, his wild friend Enkidu, the death that changes everything, and the failed quest for immortality."),
-        L("The flood story", "Religion / Comparative Literature", ["ge","nb"], "Utnapishtim and Noah: comparing the Mesopotamian and biblical floods. Why do the gods send it?"),
-        L("Mesopotamian religion", "Religion", ["mm","ff"], "Humans as servants of capricious gods; the gloomy 'House of Dust' afterlife."),
-        L("Enuma Elish", "Myth", ["nb","wp"], "Marduk defeats Tiamat and builds the world from her body: creation as war.")
+        L("The Epic of Gilgamesh", "Literature", ["mm","lv","pj","gm"], "A tyrant-king, his wild friend Enkidu, the death that changes everything, and the failed quest for immortality."),
+        L("The flood story", "Religion / Comparative Literature", ["ge","nb","gm"], "Utnapishtim and Noah: comparing the Mesopotamian and biblical floods. Why do the gods send it?"),
+        L("Mesopotamian religion", "Religion", ["mm","ff","gm"], "Humans as servants of capricious gods; the gloomy 'House of Dust' afterlife."),
+        L("Enuma Elish", "Myth", ["nb","wp","gm"], "Marduk defeats Tiamat and builds the world from her body: creation as war."),
+        L("The Mesopotamian pantheon: Anu, Enlil and Enki", "Religion", ["gm","pj","nb"], "The distant sky god, the stern lord of the wind who sends the flood, and the clever god of fresh water who saves humanity; plus Nanna, Utu/Shamash and how Marduk of Babylon rose above them all."),
+        L("Inanna/Ishtar: love, war and the descent to the underworld", "Religion / Literature", ["gm","lv","mm"], "The most powerful goddess of the ancient Near East strips off her powers at seven gates, dies in her sister Ereshkigal's realm, and returns at a price.")
       ],
       watch: [R("The Epic of Gilgamesh", "Overly Sarcastic Productions"), R("The Epic of Gilgamesh, Lecture", "Yale / Open Yale Courses"), R("Gilgamesh & the Flood Tablet", "British Museum")],
       listen: [R("The Epic of Gilgamesh", "In Our Time (BBC)"), R("Gilgamesh", "Myths and Legends podcast")],
-      read: [R("The Epic of Gilgamesh", "World History Encyclopedia", "https://www.worldhistory.org/gilgamesh/"), R("Enuma Elish", "World History Encyclopedia", "https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/")],
-      homework: ["Read the Epic of Gilgamesh (Andrew George or Stephen Mitchell translation)", "Write a one-page reflection: what does Gilgamesh learn about death?", "Read book of choice"]
+      read: [R("The Epic of Gilgamesh", "World History Encyclopedia", "https://www.worldhistory.org/gilgamesh/"), R("Enuma Elish", "World History Encyclopedia", "https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/"), R("Mesopotamian Religion", "World History Encyclopedia", "https://www.worldhistory.org/Mesopotamian_Religion/"), R("Inanna", "World History Encyclopedia", "https://www.worldhistory.org/Inanna/")],
+      homework: ["Read the Epic of Gilgamesh (Andrew George or Stephen Mitchell translation)", "Write a one-page reflection: what does Gilgamesh learn about death?", "Read book of choice", "Make a family tree of the Mesopotamian gods (An, Enlil, Enki, Nanna, Utu, Inanna, Ereshkigal, Marduk) with each god's city and domain"]
     },
     {
       n: "3", title: "Babylon & the First Laws", focus: "Hammurabi, justice and punishment (2000 – 1595 BC)",
@@ -64,23 +66,26 @@ COURSES.push({
     {
       n: "4", title: "Ancient Egypt", focus: "Pharaohs, pyramids, hieroglyphs and the afterlife (3100 – 1070 BC)",
       lessons: [
-        L("Unification & divine kingship", "History / Politics", ["pj"], "Narmer unites Upper and Lower Egypt around 3100 BC; the pharaoh as a living god."),
-        L("Ma'at & the weighing of the heart", "Religion", ["ge","mm"], "The heart weighed against the feather of truth: the first judgment of good and evil after death."),
+        L("Unification & divine kingship", "History / Politics", ["pj","gm"], "Narmer unites Upper and Lower Egypt around 3100 BC; the pharaoh as a living god."),
+        L("Ma'at & the weighing of the heart", "Religion", ["ge","mm","gm"], "The heart weighed against the feather of truth: the first judgment of good and evil after death."),
         L("The pyramids & monumental art", "Art & Engineering", ["ab","tc","ec"], "Giza (c. 2560 BC): who built them and how? Paid laborers, not slaves."),
         L("Hieroglyphs & the Rosetta Stone", "Linguistics", ["kn"], "How Champollion cracked the code in 1822."),
-        L("Hatshepsut & Akhenaten", "History / Religion", ["pj","mm"], "A female pharaoh and a king who tried to worship a single sun god.")
+        L("Hatshepsut & Akhenaten", "History / Religion", ["pj","mm","gm"], "A female pharaoh and a king who tried to worship a single sun god."),
+        L("The Egyptian gods by name", "Religion / Art", ["gm","ab","nb"], "Ra the sun, Osiris of the dead, Isis the magician-mother, falcon Horus, chaotic Set, jackal Anubis, ibis-headed Thoth and Ma'at with her feather: how to recognize each in art and what each did."),
+        L("The Osiris myth", "Myth / Religion", ["gm","mm","ge"], "Murdered by his brother Set, reassembled by Isis, Osiris becomes king of the dead while Horus fights for the throne: the story behind mummies, kingship and hope of resurrection."),
+        L("Akhenaten's Aten: the first monotheism?", "Religion / History", ["gm","kn","pj"], "The pharaoh closes the old temples, builds a new city at Amarna for the sun disk, and is erased by his successors. Was it true monotheism?")
       ],
       watch: [R("Ancient Egypt", "Crash Course World History #4"), R("The Rosetta Stone", "British Museum"), R("Egypt's Old Kingdom", "Fall of Civilizations (YouTube)"), R("Ancient Egyptian Art", "Smarthistory")],
       listen: [R("Egypt's Old Kingdom", "Fall of Civilizations Podcast"), R("The History of Egypt Podcast", "Dominic Perry"), R("Akhenaten", "In Our Time (BBC)")],
-      read: [R("Ancient Egypt", "World History Encyclopedia", "https://www.worldhistory.org/egypt/"), R("Ma'at", "World History Encyclopedia", "https://www.worldhistory.org/Ma'at/"), R("Ancient Egyptian Art", "Metropolitan Museum Heilbrunn Timeline (Egypt, 8000–2000 B.C.)", "https://www.metmuseum.org/toah/ht/02/afe.html")],
-      homework: ["Read the Negative Confession from the Book of the Dead and write your own 42 'I have not' statements", "Read book of choice"]
+      read: [R("Ancient Egypt", "World History Encyclopedia", "https://www.worldhistory.org/egypt/"), R("Ma'at", "World History Encyclopedia", "https://www.worldhistory.org/Ma'at/"), R("Ancient Egyptian Art", "Metropolitan Museum Heilbrunn Timeline (Egypt, 8000–2000 B.C.)", "https://www.metmuseum.org/toah/ht/02/afe.html"), R("Egyptian Gods - The Complete List", "World History Encyclopedia", "https://www.worldhistory.org/article/885/egyptian-gods---the-complete-list/"), R("Osiris", "World History Encyclopedia", "https://www.worldhistory.org/Osiris/")],
+      homework: ["Read the Negative Confession from the Book of the Dead and write your own 42 'I have not' statements", "Read book of choice", "Draw eight Egyptian gods with their heads, crowns and symbols, and label what each one governs"]
     },
     {
       n: "5", title: "The Indus Valley & Shang China", focus: "Planned cities, undeciphered scripts, oracle bones and bronze",
       lessons: [
         L("Harappa & Mohenjo-daro", "Archaeology", ["pj","tc"], "Grid streets, drains and standard weights, but no obvious palaces. A peaceful civilization?"),
         L("The Indus script mystery", "Linguistics", ["kn"], "Over 4,000 inscriptions and no Rosetta Stone."),
-        L("Shang oracle bones", "History / Religion", ["kn","ff"], "Questions to ancestors cracked into turtle shells: the earliest Chinese writing."),
+        L("Shang oracle bones", "History / Religion", ["kn","ff","gm"], "Questions to ancestors cracked into turtle shells: the earliest Chinese writing."),
         L("Bronze & ritual", "Art / Technology", ["ab","tc"], "Shang ritual bronzes and the tomb of Fu Hao, queen and general."),
         L("The Mandate of Heaven", "Political Philosophy", ["pj","ge"], "The Zhou justify overthrowing the Shang (c. 1046 BC): heaven removes wicked rulers.")
       ],
@@ -92,14 +97,15 @@ COURSES.push({
     {
       n: "6", title: "Early India, Israel & Persia: Order, Covenant and the Cosmic War", focus: "The Vedas, the Hebrew patriarchs and Zoroaster (1500 – 800 BC)",
       lessons: [
-        L("The Rig Veda & cosmic order", "Religion", ["nb","ff"], "Rita (cosmic order), sacrifice, and the Nasadiya hymn: 'Who really knows how creation came?'"),
-        L("Zoroastrianism: the first cosmic war of good and evil", "Religion", ["ge","ff"], "Ahura Mazda vs Angra Mainyu, free choice, final judgment: ideas that echo in Judaism, Christianity and Islam."),
-        L("The Hebrew patriarchs & Exodus", "Religion / Literature", ["pj","ff","lv"], "Abraham, Moses, covenant and liberation from slavery as foundational story."),
-        L("The Ten Commandments vs Hammurabi", "Law / Ethics", ["ge","pj"], "Law from a king vs law from God: what's different?")
+        L("The Rig Veda & cosmic order", "Religion", ["nb","ff","gm"], "Rita (cosmic order), sacrifice, and the Nasadiya hymn: 'Who really knows how creation came?'"),
+        L("Zoroastrianism: the first cosmic war of good and evil", "Religion", ["ge","ff","gm"], "Ahura Mazda vs Angra Mainyu, free choice, final judgment: ideas that echo in Judaism, Christianity and Islam."),
+        L("The Hebrew patriarchs & Exodus", "Religion / Literature", ["pj","ff","lv","gm"], "Abraham, Moses, covenant and liberation from slavery as foundational story."),
+        L("The Ten Commandments vs Hammurabi", "Law / Ethics", ["ge","pj"], "Law from a king vs law from God: what's different?"),
+        L("The Vedic gods: Indra, Agni and Varuna", "Religion", ["gm","nb","wp"], "The thunder-wielding dragon-slayer, the sacred fire that carries offerings to heaven, and the all-seeing guardian of cosmic order, with Soma, Ushas and the small early roles of Vishnu and Rudra.")
       ],
       watch: [R("Zoroastrianism", "Let's Talk Religion"), R("The Vedas", "Let's Talk Religion"), R("Overview: Exodus", "BibleProject"), R("Ancient Israel", "Crash Course World History")],
       listen: [R("Zoroastrianism", "In Our Time (BBC)"), R("The Rig Veda", "In Our Time (BBC)")],
-      read: [R("Zoroastrianism", "World History Encyclopedia", "https://www.worldhistory.org/zoroastrianism/"), R("Vedic Period", "World History Encyclopedia (The Vedas)", "https://www.worldhistory.org/The_Vedas/"), R("Ancient Israel", "World History Encyclopedia (Kingdom of Israel)", "https://www.worldhistory.org/Kingdom_of_Israel/")],
+      read: [R("Zoroastrianism", "World History Encyclopedia", "https://www.worldhistory.org/zoroastrianism/"), R("Vedic Period", "World History Encyclopedia (The Vedas)", "https://www.worldhistory.org/The_Vedas/"), R("Ancient Israel", "World History Encyclopedia (Kingdom of Israel)", "https://www.worldhistory.org/Kingdom_of_Israel/"), R("Indra", "World History Encyclopedia", "https://www.worldhistory.org/Indra/")],
       homework: ["Compare three creation stories (Enuma Elish, Genesis 1, Nasadiya hymn) in a chart", "Read book of choice"]
     },
     {
@@ -117,20 +123,24 @@ COURSES.push({
     }
   ],
   books: [
-    B("The Epic of Gilgamesh", "Anonymous (Babylonian)", "c. 2100–1200 BC", ["mm","lv","pj"], "The oldest great work of literature: friendship, a flood, and the failed quest for immortality.", "classic"),
+    B("The Epic of Gilgamesh", "Anonymous (Babylonian)", "c. 2100–1200 BC", ["mm","lv","pj","gm"], "The oldest great work of literature: friendship, a flood, and the failed quest for immortality.", "classic"),
     B("The Code of Hammurabi", "Hammurabi of Babylon", "c. 1754 BC", ["pj","ge"], "Read a selection of the 282 laws. What did this society fear and value?", "classic"),
-    B("The Egyptian Book of the Dead", "Anonymous", "c. 1550 BC", ["mm","ge"], "Spells for the afterlife, including the 'Negative Confession' of sins not committed.", "classic"),
+    B("The Egyptian Book of the Dead", "Anonymous", "c. 1550 BC", ["mm","ge","gm"], "Spells for the afterlife, including the 'Negative Confession' of sins not committed.", "classic"),
     B("The Tale of Sinuhe", "Anonymous (Egyptian)", "c. 1875 BC", ["lv","mm"], "An exile longs for home; among the oldest stories ever written.", "classic"),
-    B("Enuma Elish", "Anonymous (Babylonian)", "c. 1100 BC (older roots)", ["nb","wp"], "The Babylonian creation epic of Marduk and Tiamat.", "classic"),
-    B("Hymns to Inanna", "Enheduanna", "c. 2300 BC", ["ab","mm"], "Poetry by the first author known by name.", "classic"),
-    B("The Rig Veda (selected hymns)", "Vedic poets", "c. 1500–1000 BC", ["nb","mm","ff"], "Start with the Nasadiya (creation) hymn and the Purusha hymn.", "classic"),
-    B("The Gathas", "Zoroaster", "c. 1200–1000 BC", ["ge"], "Hymns attributed to Zoroaster: choose between Truth and the Lie.", "classic"),
-    B("Genesis & Exodus", "Hebrew Bible", "c. 6th c. BC (compiled from older traditions)", ["ge","pj","ff"], "Creation, the patriarchs and the archetypal story of liberation from slavery.", "classic"),
+    B("Enuma Elish", "Anonymous (Babylonian)", "c. 1100 BC (older roots)", ["nb","wp","gm"], "The Babylonian creation epic of Marduk and Tiamat.", "classic"),
+    B("Hymns to Inanna", "Enheduanna", "c. 2300 BC", ["ab","mm","gm"], "Poetry by the first author known by name.", "classic"),
+    B("The Rig Veda (selected hymns)", "Vedic poets", "c. 1500–1000 BC", ["nb","mm","ff","gm"], "Start with the Nasadiya (creation) hymn and the Purusha hymn.", "classic"),
+    B("The Gathas", "Zoroaster", "c. 1200–1000 BC", ["ge","gm"], "Hymns attributed to Zoroaster: choose between Truth and the Lie.", "classic"),
+    B("Genesis & Exodus", "Hebrew Bible", "c. 6th c. BC (compiled from older traditions)", ["ge","pj","ff","gm"], "Creation, the patriarchs and the archetypal story of liberation from slavery.", "classic"),
     B("1177 B.C.: The Year Civilization Collapsed", "Eric H. Cline", "2014", ["wp","ec","nb"], "The Late Bronze Age collapse as a systems failure.", "core"),
     B("The Sumerians: Their History, Culture, and Character", "Samuel Noah Kramer", "1963", ["kn","pj"], "Classic introduction by the great Sumerologist ('History Begins at Sumer').", "core"),
     B("The Rise and Fall of Ancient Egypt", "Toby Wilkinson", "2010", ["pj","mm"], "A vivid 3,000-year narrative of Egyptian civilization.", "core"),
     B("Gods, Graves and Scholars", "C. W. Ceram", "1949", ["kn"], "The adventure story of archaeology: Troy, Egypt, Mesopotamia, the Maya.", "core"),
-    B("The Egyptian", "Mika Waltari", "1945", ["mm","pj","lv"], "Epic novel narrated by a physician at the court of Akhenaten.", "novel")
+    B("The Egyptian", "Mika Waltari", "1945", ["mm","pj","lv"], "Epic novel narrated by a physician at the court of Akhenaten.", "novel"),
+    B("Inanna, Queen of Heaven and Earth", "Diane Wolkstein & Samuel Noah Kramer", "1983", ["gm","lv","mm"], "Sumerian hymns and stories of Inanna, including her descent to the underworld, retold from Kramer's translations.", "classic"),
+    B("Myths from Mesopotamia", "Stephanie Dalley (trans.)", "1989", ["gm","nb","mm"], "Scholarly translations of Atrahasis, the Descent of Ishtar, Enuma Elish, Gilgamesh and more in one volume.", "classic"),
+    B("The Complete Gods and Goddesses of Ancient Egypt", "Richard H. Wilkinson", "2003", ["gm","ab"], "An illustrated who's who of the Egyptian pantheon, with how each god was shown and worshipped.", "core"),
+    B("On Isis and Osiris", "Plutarch", "c. AD 100", ["gm","mm"], "The fullest surviving telling of the Osiris myth, by a Greek priest of Delphi; late, but invaluable.", "classic")
   ],
   materials: {
     documentaries: [R("Egypt's Golden Empire", "PBS"), R("Mesopotamia: Return to Eden", "Time-Life Lost Civilizations"), R("Lost Treasures of the Ancient World", "documentary series"), R("Ancient Worlds (Episode 1: Come Together)", "BBC, Richard Miles")],
@@ -151,7 +161,12 @@ COURSES.push({
       C("Covenant", "A binding agreement between God and a people (Hebrew Bible)."),
       C("Polytheism vs monotheism", "Belief in many gods vs one god."),
       C("Bronze Age collapse", "Collapse of Eastern Mediterranean civilizations around 1200 BC."),
-      C("Irrigation", "Channeling river water to fields; the economic basis of river civilizations.")
+      C("Irrigation", "Channeling river water to fields; the economic basis of river civilizations."),
+      C("Pantheon", "The full set of gods worshipped by a people, often organized like a royal family or court."),
+      C("City god", "In Mesopotamia, each city belonged to a patron deity (Enlil at Nippur, Inanna at Uruk, Marduk at Babylon) whose fortunes rose and fell with the city."),
+      C("Ennead of Heliopolis", "The nine gods of Egypt's main creation myth: Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Set and Nephthys."),
+      C("Syncretism", "Blending gods or beliefs, as when Amun merged with Ra as Amun-Ra."),
+      C("Henotheism", "Worshipping one god above others without denying they exist; a possible description of Akhenaten's or early Israel's religion.")
     ],
     timeline: [
       T("3500 BC", "Sumerian civilization: first cities and writing"),
@@ -159,18 +174,21 @@ COURSES.push({
       T("3100 BC", "Unification of Ancient Egypt under Narmer"),
       T("c. 2600 BC", "Indus Valley Civilization at its height (Harappa, Mohenjo-daro)"),
       T("c. 2560 BC", "Great Pyramid of Giza completed"),
+      T("c. 2400–2300 BC", "Pyramid Texts carved inside royal pyramids, the earliest writings about Osiris"),
       T("c. 2334 BC", "Sargon of Akkad founds the first empire"),
       T("c. 2300 BC", "Enheduanna writes hymns to Inanna"),
       T("2000 BC", "Early Babylonian Empire"),
       T("c. 1754 BC", "Code of Hammurabi"),
+      T("c. 1750 BC onward", "Marduk rises as Babylon's power grows; Enuma Elish later makes him king of the gods"),
       T("1600 BC", "Shang Dynasty in China"),
       T("c. 1500 BC", "Rig Veda composed in northern India"),
       T("1479–1458 BC", "Reign of Hatshepsut"),
       T("c. 1350 BC", "Akhenaten's religious revolution"),
+      T("14th century BC", "Mitanni-Hittite treaty names the Vedic gods Mitra, Varuna, Indra and the Nasatyas"),
       T("1274 BC", "Battle of Kadesh between Egypt and the Hittites"),
       T("c. 1200 BC", "Bronze Age collapse; Zoroaster may live around this time (dates debated)"),
       T("c. 1046 BC", "Zhou overthrow the Shang, claiming the Mandate of Heaven"),
-      T("c. 1000 BC", "Kingdom of Israel under David and Solomon (traditional dating)")
+      T("c. 1000 BC", "Kingdom of Israel under David and Solomon (traditional dating)"),
     ],
     people: [
       P("Enheduanna", "Akkadian priestess, the first author known by name"),
@@ -182,7 +200,10 @@ COURSES.push({
       P("Ramesses II", "Great builder-pharaoh; signed the first known peace treaty"),
       P("Fu Hao", "Shang queen, priestess and military general"),
       P("Zoroaster (Zarathustra)", "Persian prophet of the cosmic struggle between good and evil"),
-      P("Jean-François Champollion", "Deciphered Egyptian hieroglyphs in 1822")
+      P("Jean-François Champollion", "Deciphered Egyptian hieroglyphs in 1822"),
+      P("Nefertiti", "Akhenaten's queen, shown worshipping the Aten alongside him"),
+      P("Tutankhamun", "Boy-king who restored the worship of Amun after Akhenaten"),
+      P("Samuel Noah Kramer", "Sumerologist who pieced together and translated the myths of Inanna")
     ],
     vocab: [
       C("Mesopotamia", "'Land between the rivers': the Tigris and Euphrates"),
@@ -233,7 +254,25 @@ COURSES.push({
       C("Polytheism", "Belief in many gods"),
       C("Sea Peoples", "Mysterious raiders linked to the Bronze Age collapse"),
       C("Hittites", "Anatolian empire that fought Egypt at Kadesh"),
-      C("Irrigation", "Artificial watering of crops")
+      C("Irrigation", "Artificial watering of crops"),
+      C("An (Anu)", "Mesopotamian sky god, father of the gods"),
+      C("Enlil", "Mesopotamian god of wind and air, king of the gods at Nippur"),
+      C("Enki (Ea)", "Mesopotamian god of fresh water, wisdom and craft"),
+      C("Inanna (Ishtar)", "Mesopotamian goddess of love, war and the planet Venus"),
+      C("Ereshkigal", "Mesopotamian queen of the underworld, Inanna's sister"),
+      C("Marduk", "Patron god of Babylon who became king of the gods"),
+      C("Ra (Re)", "Egyptian sun god who sails across the sky in a boat"),
+      C("Osiris", "Egyptian god of the dead, resurrection and fertility"),
+      C("Isis", "Egyptian goddess of magic and motherhood, wife of Osiris"),
+      C("Horus", "Falcon god of kingship, son of Isis and Osiris"),
+      C("Set (Seth)", "Egyptian god of storms, deserts and chaos, murderer of Osiris"),
+      C("Anubis", "Jackal-headed Egyptian god of embalming and cemeteries"),
+      C("Thoth", "Ibis-headed Egyptian god of writing and wisdom"),
+      C("Aten", "The sun disk worshipped by Akhenaten"),
+      C("Indra", "Vedic king of the gods, wielder of the thunderbolt"),
+      C("Agni", "Vedic god of fire and the sacrificial flame"),
+      C("Varuna", "Vedic guardian of rita and moral order"),
+      C("Soma", "Sacred ritual drink of the Vedas, also worshipped as a god")
     ]
   },
   finalExam: {

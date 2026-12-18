@@ -26,7 +26,7 @@ COURSES.push({
   weeks: [
     { n: "1", title: "Before the Big Bang", focus: "What (if anything) existed before the universe.",
       lessons: [
-        L("Creation myths around the world", "Religion & Myth", ["nb","mm"], "Compare Genesis 1, the Rig Veda's Nasadiya hymn ('Who really knows?'), the Babylonian Enuma Elish, the Chinese Pangu story and the Maori Rangi and Papa. What questions do they all ask?"),
+        L("Creation myths around the world", "Religion & Myth", ["nb","mm","gm"], "Compare Genesis 1, the Rig Veda's Nasadiya hymn ('Who really knows?'), the Babylonian Enuma Elish, the Chinese Pangu story and the Maori Rangi and Papa. What questions do they all ask?"),
         L("Why is there something rather than nothing?", "Philosophy", ["kn","mm"], "Leibniz's question. Aristotle's 'unmoved mover'. Where does physics end and metaphysics begin?"),
         L("Did time have a beginning?", "Physics / Philosophy", ["kn"], "Augustine said God created time along with the world; Hawking asked what lies 'north of the North Pole'.")
       ],
@@ -99,7 +99,7 @@ COURSES.push({
       lessons: [
         L("Vera Rubin & the missing mass", "History of Science", ["kn","pj"], "How a woman barred from Princeton's astronomy program proved galaxies spin too fast for their visible matter."),
         L("The cosmic web", "Astronomy", ["nb"], "Filaments, walls and voids: the largest structures in existence."),
-        L("Stars in human culture", "Art & Myth", ["ab","nb"], "Constellations, Polynesian navigation, astrology vs astronomy, and Van Gogh's 'The Starry Night'.")
+        L("Stars in human culture", "Art & Myth", ["ab","nb","gm"], "Constellations, Polynesian navigation, astrology vs astronomy, and Van Gogh's 'The Starry Night'.")
       ],
       watch: [
         R("The Birth of the Solar System", "SEA"),

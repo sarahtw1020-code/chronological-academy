@@ -216,3 +216,23 @@ ol.quiz { padding-left: 0; list-style: none; counter-reset: q; }
 .result .big { font-family: var(--display); font-weight: 100; font-size: 64px; line-height: 1; }
 .result.pass { border-color: #9cc5ad; background: #f6fbf8; }
 .result.fail { background: var(--wash); }
+
+/* ── Timeline of Everything & People ── */
+.tl-era { margin-top: 26px; }
+.tl-row { display: grid; grid-template-columns: 150px 22px 1fr; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.tl-y { font-family: var(--display); font-weight: 300; font-size: 13px; letter-spacing: .04em; color: var(--soft); text-align: right; }
+.tl-i { text-align: center; color: var(--faint); font-size: 13px; }
+.tl-t a { text-decoration: none; border-bottom: 1px solid var(--line); }
+.tl-t a:hover { border-color: var(--ink); }
+.tl-person .tl-t > a { font-weight: 600; }
+.tl-bible { background: #faf7ef; }
+.tl-row.got .tl-i::after { content: " ✓"; color: var(--done); }
+.tl-jump .pill { text-decoration: none; font-size: 12px; padding: 4px 10px; }
+.ppl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 4px 18px; }
+.callout { border-left: 3px solid var(--ink); background: var(--wash); padding: 12px 16px; border-radius: 0 8px 8px 0; }
+@media (max-width: 860px) { .tl-row { grid-template-columns: 92px 18px 1fr; } .tl-y { font-size: 11px; } }
+.print-root .ptl { font-size: 8.4pt; line-height: 1.35; }
+.print-root .ptl-row { break-inside: avoid; margin-bottom: 2.5pt; }
+.print-root .ptl-bible { color: #6b5a2e; }
+.print-root .pperson p { margin: 3pt 0; }
+.print-root .pperson h4 { margin-top: 4pt; }

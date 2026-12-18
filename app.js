@@ -57,6 +57,8 @@ function shell(route, content) {
       <a class="brand" href="#/">Chronological<br>Interdisciplinary<br>Academy</a>
       <nav>
         ${link("#/", "Home & Timeline", route.name === "home")}
+        ${link("#/timeline", "Timeline of Everything", route.name === "timeline")}
+        ${link("#/people", "People", route.name === "people" || route.name === "person")}
         ${link("#/tracks", "Seminar Classes", route.name === "tracks" || route.name === "track")}
         ${link("#/library", "Library", route.name === "library")}
         ${link("#/testing", "Testing", route.name === "testing" || route.name === "test")}
@@ -195,6 +197,32 @@ function readerPage(c, wi, i) {
       ${next ? `<a class="btn" href="${link(next)}">${esc(next.r.title)} →</a>` : `<a class="btn" href="#/era/${c.id}/syllabus">Back to syllabus →</a>`}
     </div></article>`;
 }
+function printTimeline() {
+  const items = tlItems(), byEra = {};
+  items.forEach(it => (byEra[it.era] = byEra[it.era] || []).push(it));
+  const plain = h => h.replace(/<[^>]+>/g, "");
+  const tlRows = COURSES.filter(c => byEra[c.id]).map(c => `
+    <section class="pg divider"><div><h1>${esc(c.title)}</h1><p class="muted">${esc(c.span)}</p></div></section>
+    <section class="pg"><div class="pcols2 ptl">${byEra[c.id].sort((a, b) => a.y - b.y || (a.type === "event" ? -1 : 1)).map(it =>
+      `<div class="ptl-row ptl-${it.type}"><b>${esc(fmtYear(it.y, it.p?.approx))}</b> ${TL_ICON[it.type]} ${it.type === "book" ? `<i>${esc(it.b.title)}</i> by ${esc(it.b.author)}` : esc(plain(it.html))}${it.p ? ` — ${esc(it.p.office || it.p.role)}` : ""}</div>`).join("")}</div></section>`).join("");
+  const ppl = COURSES.filter(c => PEOPLE.some(p => p.era === c.id)).map(c => `
+    <section class="pg"><h2>People of the ${esc(c.title)}</h2><div class="sub">${esc(c.span)}</div><div class="pcols2">
+    ${PEOPLE.filter(p => p.era === c.id).sort((a, b) => a.born - b.born).map(p => `<div class="blk pperson"><h4>${esc(p.name)} <span class="muted" style="font-weight:400">${esc(lifespan(p))}</span></h4>
+      <div class="muted" style="font-size:8pt">${esc(p.office || p.role)}${p.region ? " · " + esc(p.region) : ""}</div>
+      <p>${esc(p.bio)}</p>${(p.facts || []).length ? `<ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+      ${p.project ? `<p><b>Project:</b> ${esc(p.project)}</p>` : ""}${p.read ? `<p><b>Read:</b> ${esc(p.read)}</p>` : ""}</div>`).join("")}</div></section>`).join("");
+  return `<div class="print-root"><div class="no-print row" style="margin-bottom:20px"><button class="btn" onclick="print()">Print / Save as PDF</button><a class="btn ghost" href="#/timeline">← Back to app</a></div>
+    <section class="pg cover"><div class="display">The Timeline<br>of Everything</div>
+      <p class="muted">Chronological Interdisciplinary Academy</p>
+      <p class="muted">${items.length} entries · ${PEOPLE.length} people · ${EVENTS.length} events · from the Big Bang to ${new Date().getFullYear()}</p></section>
+    <section class="pg"><h2>How to read this timeline</h2><div class="pcols2"><p>Every person (👤, placed at their birth), event (◆), Bible-tradition entry (✡︎) and book (📖, placed when it was written) in the Academy, era by era, in one continuous line.</p>
+      <p>The Bible lane follows the traditional biblical chronology (for example Archbishop James Ussher's 1650 date of 4004 BC for Creation and Adam and Eve), and each entry notes what historians and archaeologists know.</p>
+      <p>Dates with “c.” are approximate. BC years count down to AD 1; there is no year 0. Very ancient dates are given as “years ago”.</p>
+      <p>After the timeline, every person has a short profile with the nitty-gritty details, a project and a book to read.</p></div></section>
+    ${tlRows}
+    <section class="pg divider"><div><h1>People</h1><p class="muted">Get to know them</p></div></section>
+    ${ppl}</div>`;
+}
 function printReadings(only) {
   const list = (only ? COURSES.filter(c => c.id === only) : COURSES).map(c => ({ c, items: readList(c) })).filter(x => x.items.length);
   const total = list.reduce((a, x) => a + x.items.length, 0);
@@ -235,7 +263,7 @@ function syllabus(c) {
 let bookFilter = "all";
 function bookRow(b, key, c) {
   return `<div class="book ${done[key] ? "done" : ""}">${check(key)}<div>
-    <div><span class="t">${esc(b.title)}</span><span class="kind ${esc(b.kind)}">${esc(b.kind)}</span></div>
+    <div><span class="t">${COMPANIONS[b.title] ? `<a href="#/book/${enc(b.title)}" style="text-decoration:none">${esc(b.title)}</a> <a class="chip" href="#/book/${enc(b.title)}">guide</a>` : esc(b.title)}</span><span class="kind ${esc(b.kind)}">${esc(b.kind)}</span></div>
     <div class="a">${esc(b.author)}${b.date ? " · " + esc(b.date) : ""}${c ? ` · <a href="#/era/${c.id}/reading">${esc(c.title)}</a>` : ""}</div>
     <div class="desc">${esc(b.note)}</div><div>${chips(b.tracks)}</div></div></div>`;
 }
@@ -327,6 +355,145 @@ function library() {
   ${rows.map(r => bookRow(r.b, r.key, r.c)).join("")}`;
 }
 
+// ── Timeline of Everything, People & Book companions ──────────
+const ERA_IDX = Object.fromEntries(COURSES.map((c, i) => [c.id, i]));
+const CBYID = Object.fromEntries(COURSES.map(c => [c.id, c]));
+const PBYID = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
+const gotKey = id => `person|${id}`;
+function fmtYear(y, approx) {
+  if (y === null || y === undefined) return "";
+  const a = Math.abs(y), c = approx ? "c. " : "";
+  if (y <= -1e9) return `${(a / 1e9).toFixed(a % 1e9 ? 2 : 0).replace(/\.?0+$/, "")} billion years ago`;
+  if (y <= -1e6) return `${(a / 1e6).toFixed(a % 1e6 ? 1 : 0).replace(/\.0$/, "")} million years ago`;
+  if (y <= -20000) return `${Math.round(a / 1000).toLocaleString()},000 years ago`;
+  if (y < 0) return `${c}${a >= 10000 ? a.toLocaleString() : a} BC`;
+  if (y < 1000) return `${c}AD ${y}`;
+  return `${c}${y}`;
+}
+const lifespan = p => `${fmtYear(p.born, p.approx)} – ${p.died === null || p.died === undefined ? "present" : fmtYear(p.died, p.approx).replace(/^c\. /, "")}`;
+function bookYear(b) {
+  const co = COMPANIONS[b.title]; if (co && Number.isFinite(co.year)) return co.year;
+  const s = String(b.date || ""), bc = /\bBCE?\b/.test(s);
+  const cent = s.match(/(\d{1,2})(st|nd|rd|th)[–-]?(?:\d{1,2}(?:st|nd|rd|th))?\s*c\./);
+  if (cent) { const n = +cent[1], y = (n - 1) * 100 + 50; return bc ? -y : y; }
+  const m = s.match(/(\d{1,4})/); if (!m || /ed\./.test(s) && !/\d{4}/.test(s)) return null;
+  const n = +s.match(/\d{4}/)?.[0] || +m[1];
+  return bc ? -n : n;
+}
+let ALLBOOKS = null;
+function allBooks() {           // every book: curriculum books + companions not in the curriculum
+  if (ALLBOOKS) return ALLBOOKS;
+  const out = [], seen = new Set();
+  COURSES.forEach(c => c.books.forEach((b, i) => { if (seen.has(b.title)) return; seen.add(b.title); out.push({ title: b.title, author: b.author, y: bookYear(b), era: c.id, key: `${c.id}|b${i}`, kind: b.kind }); }));
+  Object.entries(COMPANIONS).forEach(([t, co]) => { if (!seen.has(t)) { seen.add(t); out.push({ title: t, author: co.author, y: co.year, era: co.era, key: null, kind: co.kind }); } });
+  return (ALLBOOKS = out);
+}
+const bookHref = t => `#/book/${enc(t)}`;
+const personLink = p => `<a href="#/person/${enc(p.id)}">${esc(p.name)}</a>`;
+
+let tl = { show: "all", q: "" };
+const TL_KINDS = [["all", "Everything"], ["people", "People"], ["president", "Presidents"], ["women", "Women"], ["writer", "Writers"], ["events", "Events"], ["books", "Books"], ["bible", "Bible"]];
+function tlItems() {
+  const items = [];
+  EVENTS.forEach(e => items.push({ y: e.y, era: e.era, type: e.kind === "bible" ? "bible" : "event", kind: e.kind, html: esc(e.label), sub: e.region || "", text: e.label + " " + (e.region || "") }));
+  PEOPLE.forEach(p => items.push({ y: p.born, era: p.era, type: "person", p, html: `${personLink(p)} <span class="muted">(${esc(lifespan(p))})</span>`, sub: p.office || p.role, text: [p.name, p.role, p.region, p.office, (p.tags || []).join(" ")].join(" ") }));
+  allBooks().forEach(b => b.y !== null && items.push({ y: b.y, era: b.era, type: "book", b, html: `<a href="${bookHref(b.title)}"><i>${esc(b.title)}</i></a> <span class="muted">by ${esc(b.author)}</span>`, sub: "", text: b.title + " " + b.author }));
+  return items;
+}
+function tlPass(it) {
+  const s = tl.show, tags = it.p ? it.p.tags || [] : [];
+  if (s === "people" && it.type !== "person") return false;
+  if (s === "president" && !tags.includes("president")) return false;
+  if (s === "women" && !tags.includes("women") && !tags.includes("first-lady")) return false;
+  if (s === "writer" && !(tags.includes("writer") || it.type === "book")) return false;
+  if (s === "events" && it.type !== "event") return false;
+  if (s === "books" && it.type !== "book") return false;
+  if (s === "bible" && !(it.type === "bible" || tags.includes("bible"))) return false;
+  if (tl.q && !it.text.toLowerCase().includes(tl.q.toLowerCase())) return false;
+  return true;
+}
+const TL_ICON = { person: "👤", event: "◆", bible: "✡︎", book: "📖" };
+function timelinePage() {
+  const all = tlItems(), items = all.filter(tlPass);
+  const byEra = {}; items.forEach(it => (byEra[it.era] = byEra[it.era] || []).push(it));
+  const body = COURSES.filter(c => byEra[c.id]).map(c => {
+    const rows = byEra[c.id].sort((a, b) => a.y - b.y || (a.type === "event" ? -1 : 1));
+    return `<section class="tl-era" id="tl-${c.id}"><h2><a href="#/era/${c.id}" style="text-decoration:none">${String(c.n).padStart(2, "0")} · ${esc(c.title)}</a> <span class="muted" style="font-size:14px">${esc(c.span)}</span></h2>
+      ${rows.map(it => `<div class="tl-row tl-${it.type}${it.p && done[gotKey(it.p.id)] ? " got" : ""}"><div class="tl-y">${esc(fmtYear(it.y, it.p?.approx))}</div><div class="tl-i">${TL_ICON[it.type]}</div><div class="tl-t">${it.html}${it.sub ? `<div class="desc">${esc(it.sub)}</div>` : ""}</div></div>`).join("")}</section>`;
+  }).join("");
+  const nP = PEOPLE.length, nG = PEOPLE.filter(p => done[gotKey(p.id)]).length;
+  return `<div class="kicker">${nP} people · ${EVENTS.length} events · ${allBooks().length} books · you've gotten to know ${nG}</div>
+  <h1 class="era">Timeline of Everything</h1>
+  <p class="lede muted">From the Big Bang to today in one line: every person, event and book in its place. Tap a name to get to know them. The ✡︎ Bible lane follows the traditional biblical chronology (e.g. Archbishop Ussher's 4004 BC for Adam and Eve), with notes on what historians and archaeologists know.</p>
+  <div class="filters">${TL_KINDS.map(([k, t]) => `<button data-tl="${k}" class="${tl.show === k ? "on" : ""}">${t}</button>`).join("")}</div>
+  <input class="search" id="tlq" type="search" placeholder="Filter the timeline (e.g. Cleopatra, Lincoln, Austen, plague)…" value="${esc(tl.q)}" style="width:100%;margin-bottom:10px">
+  <div class="filters tl-jump">${COURSES.filter(c => byEra[c.id]).map(c => `<a class="pill" href="javascript:void 0" data-jump="tl-${c.id}">${c.n}. ${esc(c.title)}</a>`).join("")}</div>
+  <p class="muted">${plural(items.length, "entry")} · <a href="#/print-timeline">printable version (PDF)</a></p>
+  ${body || `<p class="empty">Nothing matches.</p>`}`;
+}
+
+let ppl = { tag: "all" };
+const PPL_TAGS = [["all", "Everyone"], ["president", "Presidents"], ["women", "Women"], ["ruler", "Rulers"], ["writer", "Writers"], ["scientist", "Scientists"], ["philosopher", "Philosophers"], ["religious", "Religious"], ["bible", "Bible"], ["artist", "Artists"], ["musician", "Musicians"], ["activist", "Activists"], ["military", "Military"], ["explorer", "Explorers"], ["inventor", "Inventors"], ["entertainer", "Entertainers"]];
+function peoplePage() {
+  const list = PEOPLE.filter(p => ppl.tag === "all" || (p.tags || []).includes(ppl.tag) || ppl.tag === "women" && (p.tags || []).includes("first-lady"));
+  const byEra = {}; list.forEach(p => (byEra[p.era] = byEra[p.era] || []).push(p));
+  const nG = PEOPLE.filter(p => done[gotKey(p.id)]).length;
+  return `<div class="kicker">${nG} of ${PEOPLE.length} gotten to know</div><h1 class="era">People</h1>
+  <p class="lede muted">Get to know the people of history: who they were, the nitty-gritty details, and a project for each. Check them off as you go.</p>
+  <div class="filters">${PPL_TAGS.map(([k, t]) => `<button data-ppl="${k}" class="${ppl.tag === k ? "on" : ""}">${t}</button>`).join("")}</div>
+  ${COURSES.filter(c => byEra[c.id]).map(c => `<h2 style="font-size:20px">${esc(c.title)} <span class="muted" style="font-size:14px">${esc(c.span)}</span></h2>
+    <div class="ppl-grid">${byEra[c.id].sort((a, b) => a.born - b.born).map(p => `<div class="item ${done[gotKey(p.id)] ? "done" : ""}">${check(gotKey(p.id))}<div class="body"><a class="ttl" href="#/person/${enc(p.id)}">${esc(p.name)}</a> <span class="disc">${esc(lifespan(p))}</span><div class="desc">${esc(p.office || p.role)}</div></div></div>`).join("")}</div>`).join("") || `<p class="empty">No one with that tag yet.</p>`}`;
+}
+function personPage(id) {
+  const p = PBYID[id]; if (!p) return `<p class="empty">Person not found. <a href="#/people">All people</a></p>`;
+  const end = p.died === null || p.died === undefined ? new Date().getFullYear() : p.died;
+  const overlap = PEOPLE.filter(o => o !== p && o.born <= end && (o.died === null || o.died === undefined ? 9999 : o.died) >= p.born)
+    .sort((a, b) => Math.abs(a.born - p.born) - Math.abs(b.born - p.born)).slice(0, 18).sort((a, b) => a.born - b.born);
+  const evs = EVENTS.filter(e => e.y >= p.born && e.y <= end).sort((a, b) => a.y - b.y);
+  const books = allBooks().filter(b => b.y !== null && b.y >= p.born && b.y <= end && b.y > -1e5);
+  const byThem = allBooks().filter(b => b.author && p.name && b.author.toLowerCase().includes(p.name.split(" ").slice(-1)[0].toLowerCase()) && b.author.toLowerCase().includes(p.name.split(" ")[0].toLowerCase()));
+  const c = CBYID[p.era], key = gotKey(p.id);
+  return `<article class="reader">
+    <div class="kicker">${c ? `<a href="#/era/${c.id}" style="text-decoration:none">Era ${c.n} · ${esc(c.title)}</a> · ` : ""}${esc(p.region || "")}</div>
+    <h1 class="era" style="margin-bottom:4px">${esc(p.name)}</h1>
+    <p class="muted" style="margin-top:0">${esc(lifespan(p))} · ${esc(p.office || p.role)}</p>
+    <p>${(p.tags || []).map(t => `<span class="kind">${esc(t)}</span>`).join(" ")}</p>
+    <div class="item ${done[key] ? "done" : ""}" style="margin:8px 0 18px">${check(key)}<div class="body"><span class="ttl">I've gotten to know ${esc(p.name.split(" ")[0])}</span></div></div>
+    <p>${esc(p.bio)}</p>
+    ${(p.facts || []).length ? `<h2>The nitty-gritty</h2><ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+    ${p.project ? `<h2>Project</h2><div class="callout">${esc(p.project)}</div>` : ""}
+    ${p.read ? `<h2>Read</h2><p>${esc(p.read)}</p>` : ""}
+    ${byThem.length ? `<h2>Their books in the curriculum</h2><ul>${byThem.map(b => `<li><a href="${bookHref(b.title)}"><i>${esc(b.title)}</i></a> (${esc(fmtYear(b.y))})</li>`).join("")}</ul>` : ""}
+    ${overlap.length ? `<h2>Alive at the same time</h2><p class="muted">People whose lives overlapped with ${esc(p.name.split(" ")[0])}'s.</p><div class="ppl-grid">${overlap.map(o => `<div>${personLink(o)} <span class="disc">${esc(lifespan(o))}</span></div>`).join("")}</div>` : ""}
+    ${evs.length ? `<h2>What happened in their lifetime</h2>${evs.slice(0, 30).map(e => `<div class="tl-row tl-event"><div class="tl-y">${esc(fmtYear(e.y))}</div><div class="tl-i">${e.kind === "bible" ? "✡︎" : "◆"}</div><div class="tl-t">${esc(e.label)}</div></div>`).join("")}` : ""}
+    ${books.length ? `<h2>Books written in their lifetime</h2><p>${books.slice(0, 40).map(b => `<a href="${bookHref(b.title)}"><i>${esc(b.title)}</i></a> (${esc(fmtYear(b.y))})`).join(" · ")}</p>` : ""}
+    <div class="row" style="margin-top:30px"><a class="btn ghost" href="#/people">← All people</a><a class="btn ghost" href="#/timeline">Timeline →</a></div>
+  </article>`;
+}
+function bookPage(title) {
+  const co = COMPANIONS[title], b = allBooks().find(x => x.title === title);
+  if (!co && !b) return `<p class="empty">Book not found. <a href="#/library">Library</a></p>`;
+  const author = co?.author || b?.author || "", y = co?.year ?? b?.y, c = CBYID[co?.era || b?.era];
+  const auth = PEOPLE.find(p => author && author.toLowerCase().includes(p.name.split(" ").slice(-1)[0].toLowerCase()) && author.toLowerCase().includes(p.name.split(" ")[0].toLowerCase()));
+  const near = y !== null && y !== undefined && y > -1e5 ? EVENTS.filter(e => Math.abs(e.y - y) <= Math.max(10, Math.abs(y) > 1000 ? 10 : 50)).sort((a, b) => a.y - b.y).slice(0, 10) : [];
+  const L = (h, v) => v ? `<h2>${h}</h2><p>${esc(v)}</p>` : "";
+  return `<article class="reader">
+    <div class="kicker">${c ? `<a href="#/era/${c.id}/reading" style="text-decoration:none">Era ${c.n} · ${esc(c.title)}</a> · ` : ""}${esc(co?.kind || b?.kind || "")}</div>
+    <h1 class="era" style="margin-bottom:4px"><i>${esc(title)}</i></h1>
+    <p class="muted" style="margin-top:0">${auth ? personLink(auth) : esc(author)}${y !== null && y !== undefined ? " · " + esc(fmtYear(y)) : ""}${co?.setting ? " · Set in " + esc(co.setting) : ""}</p>
+    ${b?.key ? `<div class="item ${done[b.key] ? "done" : ""}" style="margin:8px 0 18px">${check(b.key)}<div class="body"><span class="ttl">I've read this</span></div></div>` : ""}
+    ${co ? `${L("What it's about", co.summary)}${L("When and why it was written", co.context)}
+      ${(co.themes || []).length ? `<h2>Themes</h2><p>${co.themes.map(t => `<span class="chip">${esc(t)}</span>`).join(" ")}</p>` : ""}
+      ${L("About the author", co.author_bio)}
+      ${(co.facts || []).length ? `<h2>The nitty-gritty</h2><ul>${co.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+      ${(co.discussion || []).length ? `<h2>Discussion questions</h2><ol>${co.discussion.map(f => `<li>${esc(f)}</li>`).join("")}</ol>` : ""}
+      ${co.project ? `<h2>Project</h2><div class="callout">${esc(co.project)}</div>` : ""}
+      ${L("Connects to", co.pairs_with)}` : `<p class="empty">No companion guide for this book yet.</p>`}
+    ${near.length ? `<h2>Meanwhile in the world</h2>${near.map(e => `<div class="tl-row tl-event"><div class="tl-y">${esc(fmtYear(e.y))}</div><div class="tl-i">◆</div><div class="tl-t">${esc(e.label)}</div></div>`).join("")}` : ""}
+    <div class="row" style="margin-top:30px"><a class="btn ghost" href="#/library">← Library</a><a class="btn ghost" href="#/timeline">Timeline →</a></div>
+  </article>`;
+}
+
 // ── Search ─────────────────────────────────────────────────
 function search(q) {
   const needle = q.toLowerCase().trim(); if (!needle) return home();
@@ -346,8 +513,14 @@ function search(q) {
     (g.concepts || []).forEach(x => test(x.term, x.meaning) && hits.push([c, "Concept", x.term, x.meaning, "study"]));
     (g.timeline || []).forEach(t => test(t.what, t.when) && hits.push([c, "Timeline", t.when, t.what, "study"]));
   });
-  return `<div class="kicker">${plural(hits.length, "result")}</div><h1 class="era">“${esc(q)}”</h1>
-  ${hits.slice(0, 300).map(([c, type, t, d, tab]) => `<div class="hit"><span class="disc">${esc(type)} · ${esc(c.title)}</span><br><a href="${tab.startsWith("__read/") ? `#/read/${c.id}/${tab.slice(7)}` : `#/era/${c.id}/${tab}`}" class="ttl">${hl(t)}</a><div class="desc">${hl(d || "")}</div></div>`).join("") || `<p class="empty">Nothing found.</p>`}`;
+  const extra = [];
+  PEOPLE.forEach(p => test(p.name, p.role, p.bio, p.office, (p.facts || []).join(" ")) && extra.push(["Person · " + lifespan(p), p.name, p.office || p.role, "#/person/" + enc(p.id)]));
+  Object.entries(COMPANIONS).forEach(([t, co]) => test(t, co.author, co.summary, (co.themes || []).join(" ")) && extra.push(["Book guide · " + fmtYear(co.year), t + " — " + co.author, co.summary, "#/book/" + enc(t)]));
+  EVENTS.forEach(e => test(e.label) && extra.push(["Timeline · " + fmtYear(e.y), e.label, e.region || "", "#/timeline"]));
+  const n = hits.length + extra.length;
+  return `<div class="kicker">${plural(n, "result")}</div><h1 class="era">“${esc(q)}”</h1>
+  ${extra.slice(0, 120).map(([type, t, d, h]) => `<div class="hit"><span class="disc">${esc(type)}</span><br><a href="${h}" class="ttl">${hl(t)}</a><div class="desc">${hl(d || "")}</div></div>`).join("")}
+  ${hits.slice(0, 300).map(([c, type, t, d, tab]) => `<div class="hit"><span class="disc">${esc(type)} · ${esc(c.title)}</span><br><a href="${tab.startsWith("__read/") ? `#/read/${c.id}/${tab.slice(7)}` : `#/era/${c.id}/${tab}`}" class="ttl">${hl(t)}</a><div class="desc">${hl(d || "")}</div></div>`).join("") || (extra.length ? "" : `<p class="empty">Nothing found.</p>`)}`;
 }
 
 // ── Progress & backup ──────────────────────────────────────
@@ -359,7 +532,7 @@ function progressPage() {
   <h2>Back up or move your progress</h2>
   <p class="muted">Your checkmarks and notes live in this browser. Download a backup now and then, or to move to another computer.</p>
   <div class="row"><button class="btn" id="export">Download backup</button><label class="btn ghost">Restore from backup<input type="file" id="import" accept=".json" hidden></label>
-  <a class="btn ghost" href="#/print">Printable curriculum (PDF)</a>${READ_ON ? `<a class="btn ghost" href="#/print-readings">Printable readings (PDF)</a>` : ""}</div>`;
+  <a class="btn ghost" href="#/print">Printable curriculum (PDF)</a>${READ_ON ? `<a class="btn ghost" href="#/print-readings">Printable readings (PDF)</a>` : ""}<a class="btn ghost" href="#/print-timeline">Printable Timeline of Everything (PDF)</a></div>`;
 }
 
 // ── Print layout (mirrors the Canva document structure) ───
@@ -617,12 +790,17 @@ function parse() {
   if (a === "track" && TR[b]) return { name: "track", track: b };
   if (a === "tracks") return { name: "tracks" };
   if (a === "library") return { name: "library" };
+  if (a === "timeline") return { name: "timeline" };
+  if (a === "people") return { name: "people" };
+  if (a === "person") return { name: "person", id: decodeURIComponent(b || "") };
+  if (a === "book") return { name: "book", title: decodeURIComponent(location.hash.slice(7)) };
   if (a === "testing") return { name: "testing" };
   if (a === "test" && TEST_KINDS[b]) { const p = location.hash.split("/"); return { name: "test", kind: b, a: p[3], b: p[4] }; }
   if (a === "progress") return { name: "progress" };
   if (a === "search") return { name: "search", q: decodeURIComponent(b || "") };
   if (a === "print") return { name: "print", only: b };
   if (a === "print-readings") return { name: "printReadings", only: b };
+  if (a === "print-timeline") return { name: "printTimeline" };
   if (a === "read" && COURSES.find(x => x.id === b)) { const p = location.hash.split("/"); return { name: "read", era: b, wi: +p[3], i: +p[4] }; }
   return { name: "home" };
 }
@@ -630,11 +808,13 @@ let lastRoute = "";
 function render(keepScroll) {
   const r = parse();
   if (r.name === "printReadings") { $app.innerHTML = printReadings(r.only); document.title = "Chronological Interdisciplinary Academy Readings"; return; }
+  if (r.name === "printTimeline") { $app.innerHTML = printTimeline(); document.title = "The Timeline of Everything"; return; }
   if (r.name === "print") { $app.innerHTML = printLayout(r.only); document.title = "Chronological Interdisciplinary Academy Curriculum"; return; }
   if (r.name === "test" && (!session || session.hash !== location.hash)) { startTest(r.kind, r.a, r.b); if (session) session.hash = location.hash; }
   const c = COURSES.find(x => x.id === r.era);
   const content = { home, tracks: tracksPage, library, progress: progressPage,
-    testing: testingPage, test: testPage,
+    testing: testingPage, test: testPage, timeline: timelinePage, people: peoplePage,
+    person: () => personPage(r.id), book: () => bookPage(r.title),
     era: () => era(c, r.tab), read: () => readerPage(c, r.wi, r.i), track: () => trackPage(TR[r.track]), search: () => search(r.q) }[r.name]();
   const y = scrollY;
   $app.innerHTML = shell(r, content);
@@ -659,11 +839,15 @@ $app.addEventListener("change", e => {
 let searchTimer;
 $app.addEventListener("input", e => {
   if (e.target.id === "search") { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => { location.hash = v.trim() ? "#/search/" + enc(v) : "#/"; }, 250); }
+  if (e.target.id === "tlq") { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => { tl.q = v; render(true); const el = document.getElementById("tlq"); el.focus(); el.setSelectionRange(v.length, v.length); }, 250); return; }
   if (e.target.id === "essay" && session) { session.essayText = e.target.value; return; }
   if (e.target.id === "notes") { notes[e.target.dataset.era] = e.target.value; saveNotes(); document.getElementById("saved").textContent = "Saved " + new Date().toLocaleTimeString(); }
 });
 $app.addEventListener("click", e => {
+  const j = e.target.closest("[data-jump]"); if (j) { document.getElementById(j.dataset.jump)?.scrollIntoView({ behavior: "smooth" }); return; }
   const t = e.target.closest("button, #menu, #flashcard"); if (!t) return;
+  if (t.dataset.tl) { tl.show = t.dataset.tl; return render(true); }
+  if (t.dataset.ppl) { ppl.tag = t.dataset.ppl; return render(true); }
   if (t.dataset.submit && session) {
     const left = session.qs.length - Object.keys(session.answers).length;
     if (left && !confirm(`${left} question${left > 1 ? "s are" : " is"} unanswered and will be marked wrong. Submit anyway?`)) return;

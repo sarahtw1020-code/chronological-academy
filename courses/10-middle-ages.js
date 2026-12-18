@@ -25,7 +25,9 @@ COURSES.push({
         L("Byzantium: the Roman Empire that didn't fall", "History", ["pj","ab"], "Constantinople, Justinian and Theodora, the Code of Justinian, and the Hagia Sophia (537)."),
         L("Monasteries and the preservation of books", "History / Religion", ["kn","tc"], "Benedict's Rule, scriptoria, and Irish monks copying classical texts. The Book of Kells (c. 800)."),
         L("Charlemagne and the Carolingian Renaissance", "History / Politics", ["pj","kn"], "Crowned emperor on Christmas Day 800; schools, Carolingian minuscule handwriting, and the idea of a Christian Europe."),
-        L("Vikings: raiders, traders, explorers", "History", ["wp","ec"], "Lindisfarne (793), Norse sagas, and Leif Erikson reaching North America around 1000.")
+        L("Vikings: raiders, traders, explorers", "History", ["wp","ec","gm"], "Lindisfarne (793), Norse sagas, and Leif Erikson reaching North America around 1000."),
+        L("The Norse gods: Odin, Thor, Loki, Freyja & Frigg", "Religion / Mythology", ["gm","wp","ff"], "One-eyed Odin who trades an eye for wisdom, Thor and his hammer, the trickster Loki, Freyja who claims half the battle-dead, and Frigg who knows every fate but tells none."),
+        L("Yggdrasil, Ragnarök & the Eddas", "Literature / Religion", ["gm","mm","ff"], "The world-tree, the nine worlds, and the doom of the gods. Our main sources, the Poetic and Prose Edda, were written down in 13th-century Christian Iceland, two centuries after conversion.")
       ],
       watch: [
         R("Byzantine Empire: Justinian and Theodora", "Crash Course World History"),
@@ -41,23 +43,25 @@ COURSES.push({
       read: [
         R("Byzantine Empire", "World History Encyclopedia", "https://www.worldhistory.org/Byzantine_Empire/"),
         R("Charlemagne", "World History Encyclopedia", "https://www.worldhistory.org/Charlemagne/"),
-        R("The Book of Kells", "Trinity College Dublin Library", "https://www.tcd.ie/visitors/book-of-kells/")
+        R("The Book of Kells", "Trinity College Dublin Library", "https://www.tcd.ie/visitors/book-of-kells/"),
+        R("Norse Mythology", "World History Encyclopedia", "https://www.worldhistory.org/Norse_Mythology/")
       ],
       homework: [
         "Make a map of Europe and the Mediterranean in 800 AD: Byzantium, the Carolingian Empire, the Abbasid Caliphate, al-Andalus.",
         "Write one paragraph: why is 'Dark Ages' a misleading name?",
-        "Read book of choice"
+        "Read book of choice",
+        "Read the Völuspá (The Seeress's Prophecy) from the Poetic Edda and list the events of Ragnarök in order."
       ]
     },
     {
       n: "2", title: "The Rise of Islam & the Islamic Golden Age",
       focus: "Muhammad → the caliphates → the House of Wisdom",
       lessons: [
-        L("Muhammad, the Quran and the Five Pillars", "Religion", ["ge","pj","mm"], "Revelation from 610, the Hijra to Medina (622), and the core practices of Islam."),
+        L("Muhammad, the Quran and the Five Pillars", "Religion", ["ge","pj","mm","gm"], "Revelation from 610, the Hijra to Medina (622), and the core practices of Islam."),
         L("The caliphates: Umayyad and Abbasid", "History", ["pj","ec"], "From Damascus to Baghdad (founded 762); Sunni and Shia division; al-Andalus in Spain."),
         L("The House of Wisdom", "History of Science / Math", ["kn","tc"], "Al-Khwarizmi (algebra, 'algorithm'), Ibn al-Haytham (optics and experiment), Ibn Sina's Canon of Medicine."),
         L("Falsafa: philosophy between faith and reason", "Philosophy", ["kn","ge"], "Al-Farabi, Ibn Sina, al-Ghazali's critique, and Ibn Rushd (Averroes), who brought Aristotle back to Europe."),
-        L("Sufism and the poetry of divine love", "Religion / Poetry", ["lv","mc"], "Rabia of Basra, Rumi and Hafez: love as the path to God.")
+        L("Sufism and the poetry of divine love", "Religion / Poetry", ["lv","mc","gm"], "Rabia of Basra, Rumi and Hafez: love as the path to God.")
       ],
       watch: [
         R("Islam, the Quran, and the Five Pillars", "Crash Course World History"),
@@ -89,7 +93,11 @@ COURSES.push({
         L("East and Southern Africa", "History / Architecture", ["ec","ab"], "Aksum's stelae, the rock churches of Lalibela, Swahili coast cities and Great Zimbabwe."),
         L("Tang and Song China", "History / Technology", ["tc","ec","ab"], "Woodblock and movable-type printing, paper money, the compass, gunpowder; landscape painting and Tang poetry (Li Bai, Du Fu)."),
         L("Heian Japan and the samurai", "History / Literature", ["lv","ab","wp"], "Court culture, Murasaki Shikibu and Sei Shonagon, then the rise of the samurai and the Kamakura shogunate (1185)."),
-        L("The Maya, Aztec and Inca", "History / Math", ["kn","pj","ab"], "Maya zero and calendars, Tenochtitlan's causeways and markets, Inca roads and quipu record-keeping.")
+        L("The Maya, Aztec and Inca", "History / Math", ["kn","pj","ab","gm"], "Maya zero and calendars, Tenochtitlan's causeways and markets, Inca roads and quipu record-keeping."),
+        L("Shinto: Amaterasu, Izanagi & Izanami, Susanoo", "Religion / Mythology", ["gm","nb","pj"], "The kami of Japan: a creator couple stirring the sea with a jeweled spear, the sun goddess hiding in a cave, her storm-god brother, and the Kojiki (712) that tied the imperial family to Amaterasu."),
+        L("The Yoruba orishas", "Religion / Mythology", ["gm","ab","lv"], "Olodumare, Obatala, Ogun, Shango, Oshun and Eshu; the sacred city of Ife and its bronze heads; and how the orishas survived the Atlantic slave trade in Santería and Candomblé."),
+        L("Maya gods: the Popol Vuh & the Hero Twins", "Religion / Literature", ["gm","mm","ab"], "Itzamna, the making of humans from maize, and the twins Hunahpu and Xbalanque who outwit the lords of the underworld at the ballgame."),
+        L("Aztec gods & the Templo Mayor", "Religion / Archaeology", ["gm","ge","kn"], "Quetzalcoatl, Tezcatlipoca, Huitzilopochtli and Tlaloc; the twin-shrined Great Temple of Tenochtitlan; and what archaeology now shows about human sacrifice, beyond both Spanish exaggeration and modern denial.")
       ],
       watch: [
         R("Mansa Musa and Islam in Africa", "Crash Course World History"),
@@ -107,12 +115,17 @@ COURSES.push({
         R("Mali Empire", "World History Encyclopedia", "https://www.worldhistory.org/Mali_Empire/"),
         R("Great Zimbabwe", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/364/"),
         R("Tenochtitlan", "World History Encyclopedia", "https://www.worldhistory.org/Tenochtitlan/"),
-        R("Song Dynasty Painting", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/northern-song-dynasty-960-1127")
+        R("Song Dynasty Painting", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/northern-song-dynasty-960-1127"),
+        R("Shinto", "World History Encyclopedia", "https://www.worldhistory.org/Shinto/"),
+        R("Orisha", "Encyclopaedia Britannica", "https://www.britannica.com/topic/orisha"),
+        R("Popol Vuh", "World History Encyclopedia", "https://www.worldhistory.org/Popol_Vuh/"),
+        R("Templo Mayor: The Aztecs' Greatest Temple", "World History Encyclopedia", "https://www.worldhistory.org/Templo_Mayor/")
       ],
       homework: [
         "Create a world map titled 'The World in 1300' showing at least eight civilizations.",
         "Write a letter from a traveler visiting Timbuktu, Kaifeng or Tenochtitlan.",
-        "Read book of choice"
+        "Read book of choice",
+        "Compare three creation stories (the Kojiki, the Yoruba story of Obatala at Ife, and the Popol Vuh): who makes the world, out of what, and why are humans made?"
       ]
     },
     {
@@ -215,7 +228,9 @@ COURSES.push({
         L("Plague and morality", "Ethics", ["ge","mm"], "Flagellants, the scapegoating and massacre of Jewish communities, and heroic caregivers. How crises reveal people."),
         L("Death in art: the Danse Macabre", "Art", ["ab","mm"], "Skeletons dancing with kings and peasants alike: memento mori."),
         L("Labor, revolt and the end of serfdom", "Economics", ["ec","pj"], "Labor shortages raise wages; the Peasants' Revolt of 1381."),
-        L("Joan of Arc and the Hundred Years' War", "History", ["wp","ff","pj"], "A peasant girl leads armies, is burned at 19, and becomes a saint.")
+        L("Joan of Arc and the Hundred Years' War", "History", ["wp","ff","pj"], "A peasant girl leads armies, is burned at 19, and becomes a saint."),
+        L("Vlad the Impaler: the real Dracula", "History", ["pj","wp","ge"], "Prince of Wallachia in 1448, 1456–1462 and 1476: a hostage at the Ottoman court who fought Mehmed II, the conqueror of Constantinople, and ruled through terror and impalement."),
+        L("Three Draculas: propaganda, hero and vampire", "Historiography / Literature", ["ge","pj","ab"], "German pamphlets made him a monster, Romanian memory made him a defender of the nation, and Bram Stoker's 1897 novel borrowed his name for a vampire. Why the death tolls are guesses.")
       ],
       watch: [
         R("The Black Death", "Crash Course World History / Kurzgesagt"),
@@ -230,19 +245,21 @@ COURSES.push({
       read: [
         R("Black Death", "World History Encyclopedia", "https://www.worldhistory.org/Black_Death/"),
         R("Boccaccio's description of the plague in Florence (Decameron, introduction)", "Fordham Internet History Sourcebooks", "https://sourcebooks.fordham.edu/source/boccacio2.asp"),
-        R("Fall of Constantinople", "World History Encyclopedia", "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/")
+        R("Fall of Constantinople", "World History Encyclopedia", "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/"),
+        R("Vlad the Impaler", "Encyclopaedia Britannica", "https://www.britannica.com/biography/Vlad-the-Impaler")
       ],
       homework: [
         "Compare the Black Death and COVID-19 in a two-column chart: spread, responses, scapegoats, aftermath.",
         "Design your own Danse Macabre panel with modern figures.",
-        "Read book of choice"
+        "Read book of choice",
+        "Write two short portraits of Vlad III: one as a 1480s German pamphleteer would describe him, one as a Romanian schoolbook might. Then list which facts both would accept."
       ]
     },
     {
       n: "8", title: "The Medieval Imagination: Literature Seminar",
       focus: "Beowulf → Dante → Chaucer → Genji → the Nights",
       lessons: [
-        L("Beowulf: monsters and mortality", "Literature", ["ge","mm","wp"], "A hero vs Grendel, his mother and a dragon. Read with Tolkien's lecture 'The Monsters and the Critics'."),
+        L("Beowulf: monsters and mortality", "Literature", ["ge","mm","wp","gm"], "A hero vs Grendel, his mother and a dragon. Read with Tolkien's lecture 'The Monsters and the Critics'."),
         L("Dante's map of evil", "Literature / Philosophy", ["ge","pj","mm"], "Inferno's nine circles: why Dante ranks fraud below violence and treachery lowest of all."),
         L("Chaucer's society in stories", "Literature", ["lv","ec","ge"], "Pilgrims of every class tell tales: a satire of corruption and a celebration of human variety."),
         L("Scheherazade: stories against cruelty", "Literature", ["lv","ge","ab"], "Storytelling as the cure for a murderous king in One Thousand and One Nights."),
@@ -271,7 +288,7 @@ COURSES.push({
     }
   ],
   books: [
-    B("Beowulf (Seamus Heaney translation)", "Anonymous (Old English)", "c. 700–1000", ["ge","mm","wp"], "A hero fights the monster Grendel, his mother, and a dragon.", "classic"),
+    B("Beowulf (Seamus Heaney translation)", "Anonymous (Old English)", "c. 700–1000", ["ge","mm","wp","gm"], "A hero fights the monster Grendel, his mother, and a dragon.", "classic"),
     B("The Inferno (Divine Comedy, Part 1)", "Dante Alighieri", "c. 1308–1320", ["ge","pj","mm"], "A guided tour of Hell, sin by sin. The most detailed map of evil ever written. Continue with Purgatorio and Paradiso.", "classic"),
     B("The Canterbury Tales", "Geoffrey Chaucer", "c. 1387–1400", ["lv","ge","ec"], "Pilgrims trade stories: funny, bawdy, and a portrait of a whole society.", "classic"),
     B("Sir Gawain and the Green Knight", "Anonymous", "c. 1375–1400", ["ge","mm"], "A test of honor, courage and honesty.", "classic"),
@@ -288,7 +305,27 @@ COURSES.push({
     B("The Pillars of the Earth", "Ken Follett", "1989", ["ab","pj","ge"], "Building a cathedral over decades of war, ambition and faith.", "novel"),
     B("The Crusades Through Arab Eyes", "Amin Maalouf", "1983", ["wp","pj"], "The Crusades told from Arab chronicles.", "core"),
     B("The House of Wisdom", "Jim Al-Khalili", "2011", ["kn","tc"], "How Arabic science saved ancient knowledge and gave us the Renaissance.", "core"),
-    B("The Bright Ages", "Matthew Gabriele & David M. Perry", "2021", ["kn","pj"], "A lively new history that challenges the 'Dark Ages' myth.", "core")
+    B("The Bright Ages", "Matthew Gabriele & David M. Perry", "2021", ["kn","pj"], "A lively new history that challenges the 'Dark Ages' myth.", "core"),
+    B("The Poetic Edda", "Anonymous (trans. Carolyne Larrington)", "c. 1270 (poems older)", ["gm","mm","ff"], "The Old Norse poems of the gods, from the creation of the world to Ragnarök; begin with the Völuspá and the Hávamál.", "classic"),
+    B("The Prose Edda", "Snorri Sturluson", "c. 1220", ["gm","ab"], "An Icelandic Christian's handbook of the old myths: Thor's fishing trip, Baldr's death and the end of the world.", "classic"),
+    B("The Norse Myths", "Kevin Crossley-Holland", "1980", ["gm"], "Clear, faithful retellings of the whole Norse mythology with helpful notes.", "core"),
+    B("The Kojiki: An Account of Ancient Matters", "Ō no Yasumaro (trans. Gustav Heldt)", "712", ["gm","pj"], "Japan's oldest book: the creation, Amaterasu and Susanoo, and the descent of the emperors.", "classic"),
+    B("Popol Vuh", "K'iche' Maya authors (trans. Dennis Tedlock)", "c. 1550s", ["gm","mm","ab"], "The Maya book of creation and the Hero Twins' journey into the underworld.", "classic"),
+    B("Fifth Sun: A New History of the Aztecs", "Camilla Townsend", "2019", ["gm","pj","wp"], "The Aztecs told from their own Nahuatl-language histories, not just Spanish accounts.", "core"),
+    B("Aztecs: An Interpretation", "Inga Clendinnen", "1991", ["gm","ge","mm"], "A searching attempt to understand Aztec religion and sacrifice from the inside.", "deep"),
+    B("Flash of the Spirit: African and Afro-American Art and Philosophy", "Robert Farris Thompson", "1983", ["gm","ab"], "How Yoruba and other African gods, art and ideas crossed the Atlantic to Cuba, Brazil and the United States.", "deep"),
+    B("Dracula: Prince of Many Faces", "Radu R. Florescu & Raymond T. McNally", "1989", ["pj","wp","ge"], "A full biography of Vlad III and the legends that grew around him.", "core"),
+    B("Dracula", "Bram Stoker", "1897", ["ge","mm"], "The vampire novel that borrowed Vlad's name; read it to see how little of the real prince is in it.", "novel"),
+    // ── Added classics (literature expansion) ──
+    B("Selected Poems of Li Bai and Du Fu", "Li Bai and Du Fu", "8th c.", ["ab","nb","wp"], "China's two greatest poets: moonlit freedom and wine versus the suffering of the An Lushan Rebellion.", "classic"),
+    B("Romance of the Three Kingdoms", "Attributed to Luo Guanzhong", "14th c.", ["pj","wp","lv"], "One of China's Four Great Classical Novels: loyalty, strategy and the fall of the Han dynasty.", "classic"),
+    B("The Shahnameh (Book of Kings)", "Ferdowsi", "1010", ["pj","ge","ff","gm"], "Iran's national epic, which preserved the Persian language and contains the tragedy of Rostam and Sohrab.", "classic"),
+    B("The Rubaiyat of Omar Khayyam", "Omar Khayyam (attributed); trans. Edward FitzGerald", "c. 1100s (FitzGerald 1859)", ["mm","ff","kn"], "Quatrains on fate, doubt and seizing the day attributed to a great medieval mathematician.", "classic"),
+    B("The Song of the Nibelungs (Nibelungenlied)", "Anonymous (Middle High German)", "c. 1200", ["ge","wp","lv"], "Germany's great epic of Siegfried, Kriemhild and a revenge that destroys a kingdom; a source for Wagner.", "classic"),
+    B("Njál's Saga", "Anonymous (Icelandic)", "c. 1280", ["pj","ff","wp"], "The greatest Icelandic saga, a gripping story of law, honor and blood feud in a society without kings.", "classic"),
+    B("The Book of Margery Kempe", "Margery Kempe", "c. 1436–38", ["mc","gm","lv"], "Often called the first autobiography in English: a medieval mother of 14 who became a pilgrim and mystic.", "classic"),
+    B("Le Morte d'Arthur", "Sir Thomas Malory", "1485 (finished 1469–70)", ["lv","ge","wp"], "The definitive gathering of the King Arthur legends, written by a knight in prison during the Wars of the Roses.", "classic"),
+    B("Everyman", "Anonymous (English)", "c. 1495", ["mm","ge"], "The great medieval morality play: when Death calls, who and what will go with you?", "classic")
   ],
   materials: {
     documentaries: [
@@ -325,7 +362,14 @@ COURSES.push({
       C("Gothic architecture", "Style of pointed arches, ribbed vaults, flying buttresses and stained glass, beginning c. 1140"),
       C("Trans-Saharan trade", "Caravan trade of gold, salt and books linking West Africa and the Mediterranean"),
       C("Mono no aware", "Japanese sense of the poignant beauty of impermanence"),
-      C("Memento mori", "'Remember you will die': art and practice reminding people of mortality")
+      C("Memento mori", "'Remember you will die': art and practice reminding people of mortality"),
+      C("Æsir and Vanir", "The two families of Norse gods: Odin's Æsir and the fertility gods of the Vanir, such as Freyja"),
+      C("Ragnarök", "Norse 'doom of the gods': a final battle in which gods and world perish, followed by a renewed earth"),
+      C("Kami", "Shinto sacred powers or spirits, found in gods, ancestors, mountains, rivers and other natural things"),
+      C("Orisha", "Yoruba divine beings who act in the world under the distant supreme god Olodumare"),
+      C("Syncretism", "Blending of religions, as when orishas were paired with Catholic saints in Santería and Candomblé"),
+      C("Sacrifice as debt", "Aztec idea that the gods sacrificed themselves to set the sun moving, so humans owed blood in return"),
+      C("Vlad's two reputations", "Monster in 15th-century German pamphlets, defender against the Ottomans in Romanian memory")
     ],
     timeline: [
       T("Early Middle Ages (500–1000)", "Post-Roman kingdoms, Byzantium, rise of Islam"),
@@ -333,22 +377,35 @@ COURSES.push({
       T("610", "Muhammad begins receiving revelations of the Quran"),
       T("622", "The Hijra: Muhammad moves to Medina (year 1 of the Islamic calendar)"),
       T("711", "Muslim armies enter Spain; al-Andalus begins"),
+      T("712", "Kojiki presented at the Japanese court"),
+      T("720", "Nihon Shoki (Chronicles of Japan) completed"),
       T("762", "Baghdad founded by the Abbasids; House of Wisdom follows"),
       T("800", "Charlemagne crowned emperor"),
       T("c. 1000", "Leif Erikson reaches North America; Tale of Genji written"),
       T("High Middle Ages (1000–1300)", "Castles, cathedrals, universities, Crusades"),
+      T("c. 1000", "Iceland adopts Christianity at its assembly, the Althing"),
       T("1066", "Norman conquest of England"),
       T("1096–1291", "Crusades"),
+      T("c. 1100–1400", "Ife's classic age: copper-alloy and terracotta heads"),
       T("1187", "Saladin retakes Jerusalem"),
       T("1215", "Magna Carta"),
+      T("c. 1220", "Snorri Sturluson writes the Prose Edda"),
       T("1258", "Mongols sack Baghdad"),
-      T("1324", "Mansa Musa's pilgrimage to Mecca"),
+      T("c. 1270", "Codex Regius of the Poetic Edda copied in Iceland"),
       T("Late Middle Ages (1300–1500)", "Plague, war, and the dawn of the Renaissance"),
+      T("1324", "Mansa Musa's pilgrimage to Mecca"),
       T("1337–1453", "Hundred Years' War"),
       T("1347–1351", "Black Death"),
+      T("1408", "Sigismund of Hungary founds the Order of the Dragon"),
       T("1428", "Aztec Triple Alliance formed"),
       T("1438", "Inca Empire begins expanding under Pachacuti"),
-      T("1453", "Fall of Constantinople to the Ottomans")
+      T("1448", "Vlad III's first brief reign in Wallachia"),
+      T("1453", "Fall of Constantinople to the Ottomans"),
+      T("1456–1462", "Vlad III's main reign and war with Mehmed II"),
+      T("1462", "Night Attack at Târgoviște; Vlad flees to Hungary and is imprisoned"),
+      T("1476", "Vlad III's third reign and death (late 1476 or early 1477)"),
+      T("1487", "Great expansion of the Templo Mayor dedicated under Ahuitzotl"),
+      T("c. 1554–1558", "Popol Vuh written down in K'iche' using the Latin alphabet"),
     ],
     people: [
       P("Justinian & Theodora", "Byzantine rulers; codified Roman law and built the Hagia Sophia"),
@@ -360,7 +417,23 @@ COURSES.push({
       P("Thomas Aquinas", "Theologian; synthesized Aristotle and Christian faith"),
       P("Mansa Musa", "Emperor of Mali; legendary wealth and patron of Timbuktu"),
       P("Murasaki Shikibu", "Author of The Tale of Genji"),
-      P("Joan of Arc", "French peasant girl who led armies in the Hundred Years' War")
+      P("Joan of Arc", "French peasant girl who led armies in the Hundred Years' War"),
+      P("Odin", "Chief Norse god of wisdom, poetry, war and the dead"),
+      P("Thor", "Norse thunder god, defender of gods and humans with his hammer Mjölnir"),
+      P("Loki", "Norse trickster who helps the gods and then helps destroy them"),
+      P("Freyja", "Norse goddess of love, magic and war, who receives half the battle-dead"),
+      P("Snorri Sturluson", "Icelandic chieftain and author of the Prose Edda (c. 1220)"),
+      P("Amaterasu", "Shinto sun goddess, claimed ancestor of Japan's imperial family"),
+      P("Izanagi & Izanami", "Shinto creator couple who formed the islands of Japan"),
+      P("Olodumare", "Supreme god of the Yoruba"),
+      P("Shango", "Yoruba orisha of thunder, remembered as an early king of Oyo"),
+      P("Oshun", "Yoruba orisha of rivers, love, fertility and wealth"),
+      P("Hunahpu & Xbalanque", "Maya Hero Twins of the Popol Vuh who defeat the lords of Xibalba"),
+      P("Huitzilopochtli", "Aztec sun and war god, patron of the Mexica"),
+      P("Quetzalcoatl", "The Feathered Serpent, Mesoamerican god of wind, learning and priests"),
+      P("Vlad III Dracula", "Prince of Wallachia (1448, 1456–1462, 1476), known as the Impaler"),
+      P("Mehmed II", "Ottoman sultan who took Constantinople (1453) and invaded Wallachia (1462)"),
+      P("Bram Stoker", "Irish author of Dracula (1897)")
     ],
     vocab: [
       C("Middle Ages", "Period in European history from roughly 500 to 1500"),
@@ -414,7 +487,23 @@ COURSES.push({
       C("Timbuktu", "Mali city famous for scholarship and manuscripts"),
       C("Quipu", "Inca knotted-cord recording device"),
       C("Chinampa", "Aztec floating garden farmland"),
-      C("Movable type", "Printing with individual reusable characters, invented in Song China c. 1040")
+      C("Movable type", "Printing with individual reusable characters, invented in Song China c. 1040"),
+      C("Yggdrasil", "The giant ash tree linking the nine worlds of Norse myth"),
+      C("Valhalla", "Odin's hall where chosen warriors feast until Ragnarök"),
+      C("Mjölnir", "Thor's hammer"),
+      C("Edda", "Name for the two Icelandic collections of Norse myth (Poetic and Prose)"),
+      C("Torii", "Gate marking the entrance to a Shinto shrine"),
+      C("Kojiki", "'Record of Ancient Matters' (712), Japan's oldest surviving book"),
+      C("Àṣẹ", "Yoruba idea of the divine power that makes things happen"),
+      C("Ifá", "Yoruba system of divination linked to the orisha Orunmila"),
+      C("Santería", "Afro-Cuban religion (also Regla de Ocha or Lucumí) rooted in orisha worship"),
+      C("Candomblé", "Afro-Brazilian religion honoring the orishas"),
+      C("Xibalba", "The Maya underworld in the Popol Vuh"),
+      C("Tzompantli", "Aztec rack displaying the skulls of sacrificed people"),
+      C("Voivode", "Title of a ruling prince or military governor in Wallachia and other lands"),
+      C("Boyar", "Member of the landed nobility in Wallachia"),
+      C("Dracula", "'Son of Dracul' (the Dragon); Vlad III's own family name"),
+      C("Țepeș", "'The Impaler': Vlad's later Romanian nickname")
     ]
   },
   finalExam: {

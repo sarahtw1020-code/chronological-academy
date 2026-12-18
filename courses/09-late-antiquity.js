@@ -25,15 +25,18 @@ COURSES.push({
       n: "1", title: "Augustus & the Roman Empire", focus: "From republic to empire; the Pax Romana (27 BC – AD 180)",
       lessons: [
         L("Augustus: the first emperor", "History / Politics", ["pj"], "How Octavian kept republican forms while holding all real power."),
-        L("The Aeneid: duty over love", "Literature", ["wp","pj","ff","lv"], "Aeneas abandons Dido to found Rome. Virgil's epic of empire, fate and its human cost."),
+        L("The Aeneid: duty over love", "Literature", ["wp","pj","ff","lv","gm"], "Aeneas abandons Dido to found Rome. Virgil's epic of empire, fate and its human cost."),
         L("Roman engineering & daily life", "Technology", ["tc","ec"], "Aqueducts, roads, concrete, the Pantheon, Pompeii's buried streets."),
         L("Gladiators & the arena", "Culture / Ethics", ["ge","ab"], "Bread and circuses: why did Romans enjoy watching people die?"),
-        L("Ovid's Metamorphoses", "Literature / Art", ["ab","lv","mc"], "Myths of transformation that inspired Bernini, Titian and Shakespeare.")
+        L("Ovid's Metamorphoses", "Literature / Art", ["ab","lv","mc","gm"], "Myths of transformation that inspired Bernini, Titian and Shakespeare."),
+        L("Roman state religion & the imperial cult", "Religion / Politics", ["gm","pj"], "Jupiter, Vesta and the pax deorum (peace with the gods); Augustus as chief priest; dead emperors declared divi (gods) and temples to Roma and Augustus across the provinces."),
+        L("Celtic gods: Lugh, the Morrígan, Brigid & Cernunnos", "Religion / Mythology", ["gm","ab","wp"], "The gods of Gaul, Britain and Ireland, with a big catch: the Celts wrote down almost none of their myths, so we depend on Roman writers, inscriptions, objects like the Gundestrup cauldron, and later Irish Christian scribes."),
+        L("The druids through Roman eyes", "History / Historiography", ["gm","pj","kn"], "Caesar, Pliny and Tacitus describe oak groves, mistletoe and sacrifice, and Rome suppresses the druids (Anglesey, AD 60). How much is report and how much is conqueror's propaganda?")
       ],
       watch: [R("The Roman Empire. Or Republic. Or...Which Was It?", "Crash Course World History #10"), R("Augustus: First Emperor of Rome", "Kings and Generals"), R("Roman Concrete", "TED-Ed"), R("Pompeii", "Smarthistory")],
       listen: [R("The History of Rome (Episodes 46–100)", "Mike Duncan"), R("Virgil's Aeneid", "In Our Time (BBC)"), R("Augustus", "The Rest Is History")],
-      read: [R("Roman Empire", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Empire/"), R("Augustus", "World History Encyclopedia", "https://www.worldhistory.org/augustus/"), R("Pompeii", "World History Encyclopedia", "https://www.worldhistory.org/pompeii/")],
-      homework: ["Read the Aeneid, Books 1, 2, 4 and 6", "Begin book of choice under course material", "Read book of choice"]
+      read: [R("Roman Empire", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Empire/"), R("Augustus", "World History Encyclopedia", "https://www.worldhistory.org/augustus/"), R("Pompeii", "World History Encyclopedia", "https://www.worldhistory.org/pompeii/"), R("Roman Religion", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Religion/"), R("Druid", "World History Encyclopedia", "https://www.worldhistory.org/Druid/"), R("Tuatha Dé Danann", "Encyclopaedia Britannica", "https://www.britannica.com/topic/Tuatha-De-Danann")],
+      homework: ["Read the Aeneid, Books 1, 2, 4 and 6", "Begin book of choice under course material", "Read book of choice", "Read Caesar's Gallic War, Book 6, chapters 13–18, on the druids and the gods of Gaul. List which claims Caesar could have seen himself and which he probably heard secondhand"]
     },
     {
       n: "2", title: "Stoicism: Freedom Within", focus: "Seneca, Epictetus and Marcus Aurelius (AD 1 – 180)",
@@ -65,15 +68,16 @@ COURSES.push({
     {
       n: "4", title: "Persecution, Constantine & a Christian Empire", focus: "From martyrs to state religion (64 – 400)",
       lessons: [
-        L("Martyrs & persecution", "History / Religion", ["ge","mm","pj"], "Nero, Perpetua's diary, the Great Persecution under Diocletian."),
+        L("Martyrs & persecution", "History / Religion", ["ge","mm","pj","gm"], "Nero, Perpetua's diary, the Great Persecution under Diocletian."),
         L("Constantine & the Edict of Milan", "History / Politics", ["pj"], "313: Christianity legalized; Nicaea (325) defines doctrine."),
-        L("Theodosius & official Christianity", "History", ["pj","ge"], "380: Christianity becomes the state religion. When the persecuted gain power."),
+        L("Theodosius & official Christianity", "History", ["pj","ge","gm"], "380: Christianity becomes the state religion. When the persecuted gain power."),
         L("Hypatia & the end of the ancient world", "History of Science", ["kn","pj"], "Mathematician of Alexandria, killed by a mob in 415."),
-        L("Early Christian art", "Art History", ["ab"], "Catacomb paintings, the Good Shepherd, and the first basilicas.")
+        L("Early Christian art", "Art History", ["ab"], "Catacomb paintings, the Good Shepherd, and the first basilicas."),
+        L("Rivals of Christianity: Mithras & Isis", "Religion", ["gm","mc","wp"], "Mystery cults with secret initiations: soldiers feasting in Mithras's cave-like temples beneath a bull-slaying scene, and the Egyptian goddess Isis worshipped from Alexandria to Britain.")
       ],
       watch: [R("Constantine the Great", "Kings and Generals"), R("Hypatia", "TED-Ed"), R("Early Christian Art", "Smarthistory")],
       listen: [R("The Council of Nicaea", "In Our Time (BBC)"), R("Constantine", "The History of Rome (Mike Duncan)"), R("Hypatia", "In Our Time (BBC)")],
-      read: [R("Constantine I", "World History Encyclopedia", "https://www.worldhistory.org/Constantine_I/"), R("Edict of Milan", "Fordham Internet History Sourcebooks", "https://sourcebooks.fordham.edu/source/edict-milan.asp"), R("Hypatia of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Hypatia_of_Alexandria/")],
+      read: [R("Constantine I", "World History Encyclopedia", "https://www.worldhistory.org/Constantine_I/"), R("Edict of Milan", "Fordham Internet History Sourcebooks", "https://sourcebooks.fordham.edu/source/edict-milan.asp"), R("Hypatia of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Hypatia_of_Alexandria/"), R("Mithraism", "Encyclopaedia Britannica", "https://www.britannica.com/topic/Mithraism")],
       homework: ["Read The Passion of Perpetua and Felicity (a 3rd-century prison diary)", "Read book of choice"]
     },
     {
@@ -83,7 +87,7 @@ COURSES.push({
         L("Evil as privation", "Philosophy", ["ge"], "Augustine's answer to the Manichaeans: evil is not a thing but an absence of good (privatio boni)."),
         L("Original sin & free will", "Theology / Philosophy", ["ff","ge"], "Augustine vs Pelagius: can humans choose good on their own?"),
         L("The City of God", "Political Philosophy", ["pj","mm"], "Written after Rome was sacked in 410: the earthly city vs the heavenly city."),
-        L("Manichaeism", "Religion", ["ge"], "A dualist religion of light vs darkness, heir to Zoroastrian ideas.")
+        L("Manichaeism", "Religion", ["ge","gm"], "A dualist religion of light vs darkness, heir to Zoroastrian ideas.")
       ],
       watch: [R("Augustine", "The School of Life"), R("The Problem of Evil", "Crash Course Philosophy #13"), R("Manichaeism", "Let's Talk Religion")],
       listen: [R("Augustine's Confessions", "In Our Time (BBC)"), R("Augustine", "Philosophize This!"), R("Augustine on Evil", "The Partially Examined Life")],
@@ -120,8 +124,8 @@ COURSES.push({
     }
   ],
   books: [
-    B("The Aeneid", "Virgil", "19 BC", ["wp","pj","ff","lv"], "Rome's founding epic: duty over love, and the cost of empire.", "classic"),
-    B("Metamorphoses", "Ovid", "AD 8", ["ab","lv","mc"], "250 myths of transformation; the source of countless later artworks.", "classic"),
+    B("The Aeneid", "Virgil", "19 BC", ["wp","pj","ff","lv","gm"], "Rome's founding epic: duty over love, and the cost of empire.", "classic"),
+    B("Metamorphoses", "Ovid", "AD 8", ["ab","lv","mc","gm"], "250 myths of transformation; the source of countless later artworks.", "classic"),
     B("Meditations", "Marcus Aurelius", "c. 170–180", ["mm","ge","mc"], "An emperor's private notes to himself on being a good person.", "classic"),
     B("Enchiridion (Handbook)", "Epictetus", "c. 125", ["ff","mm"], "The shortest guide to Stoic life.", "classic"),
     B("Letters from a Stoic", "Seneca", "c. 65", ["mm","lv"], "On the shortness of life, friendship and anger.", "classic"),
@@ -138,7 +142,12 @@ COURSES.push({
     B("Augustine of Hippo: A Biography", "Peter Brown", "1967", ["mc","ge"], "The classic life of Augustine by the historian who defined 'Late Antiquity'.", "deep"),
     B("I, Claudius", "Robert Graves", "1934", ["pj","ge","ff"], "The scheming, poisonous Julio-Claudian court seen by a stammering survivor.", "novel"),
     B("Memoirs of Hadrian", "Marguerite Yourcenar", "1951", ["mm","pj","lv"], "A dying emperor reflects on power, love and death.", "novel"),
-    B("Quo Vadis", "Henryk Sienkiewicz", "1896", ["ge","lv","pj"], "Nobel-winning novel of love and persecution under Nero.", "novel")
+    B("Quo Vadis", "Henryk Sienkiewicz", "1896", ["ge","lv","pj"], "Nobel-winning novel of love and persecution under Nero.", "novel"),
+    B("The Gallic War", "Julius Caesar", "c. 50s BC", ["gm","wp","pj"], "Book 6 holds the most famous ancient description of the druids and the gods of Gaul, written by the general conquering them.", "classic"),
+    B("The Táin (Táin Bó Cúailnge)", "Anonymous Irish (trans. Thomas Kinsella)", "c. 8th c., written down c. 1100s", ["gm","wp","lv"], "Ireland's great cattle-raid epic: Cú Chulainn, Queen Medb, and the shape-shifting war goddess the Morrígan.", "classic"),
+    B("Celtic Myths", "Miranda Jane Green", "1993", ["gm","ab"], "A short British Museum guide to the gods of Gaul, Britain and Ireland, built from archaeology as well as texts.", "core"),
+    B("Blood and Mistletoe: The History of the Druids in Britain", "Ronald Hutton", "2009", ["gm","kn"], "How little we really know about the ancient druids, and how every later age reinvented them.", "deep"),
+    B("Religions of Rome, Volume 1: A History", "Mary Beard, John North & Simon Price", "1998", ["gm","pj"], "The standard scholarly history of Roman religion, from the early city to Christianity.", "deep")
   ],
   materials: {
     documentaries: [R("Ancient Rome: The Rise and Fall of an Empire", "BBC"), R("Meet the Romans with Mary Beard", "BBC"), R("From Jesus to Christ: The First Christians", "PBS Frontline"), R("The Story of India (Episode 3)", "BBC (Michael Wood)")],
@@ -160,31 +169,42 @@ COURSES.push({
       C("Two cities", "Augustine's contrast between the earthly city (self-love) and the city of God (love of God)."),
       C("Silk Road", "Overland trade routes linking China, India, Persia and Rome."),
       C("Decimal system & zero", "Gupta-era Indian mathematics, later spread by Arab scholars."),
-      C("Decline and fall vs transformation", "Gibbon's narrative of collapse vs modern views of gradual change.")
+      C("Decline and fall vs transformation", "Gibbon's narrative of collapse vs modern views of gradual change."),
+      C("Pax deorum", "'Peace of the gods': the Roman belief that correct ritual kept the gods' favor and the state safe."),
+      C("Imperial cult", "Worship of deified emperors (and the living emperor's spirit), which also worked as a public test of loyalty."),
+      C("Interpretatio Romana", "Romans identifying foreign gods with their own, as when Caesar called the chief god of the Gauls 'Mercury'."),
+      C("Mystery cult", "A religion with secret initiation rites promising personal salvation, such as the cults of Mithras and Isis."),
+      C("Outsider sources", "Most of what we know of Celtic religion comes from Roman enemies and later Christian monks, not from the Celts themselves.")
     ],
     timeline: [
+      T("42 BC", "Julius Caesar officially declared a god (Divus Julius)"),
       T("27 BC", "Roman Empire begins under Augustus"),
       T("19 BC", "Virgil dies leaving the Aeneid"),
+      T("12 BC", "Augustus becomes pontifex maximus, Rome's chief priest"),
       T("4 BC – 30 AD", "Life of Jesus Christ (approximate)"),
+      T("AD 14", "Augustus deified by the Senate after his death"),
       T("c. 50–60", "Paul writes his letters"),
+      T("AD 60–61", "Roman army attacks the druid stronghold on Anglesey (Mona)"),
       T("64", "Great Fire of Rome; Nero persecutes Christians"),
       T("70", "Romans destroy the Temple in Jerusalem"),
       T("79", "Vesuvius buries Pompeii"),
+      T("c. 100–300", "Cult of Mithras spreads among Roman soldiers, officials and traders"),
       T("c. 105", "Cai Lun refines papermaking in Han China"),
       T("117", "Roman Empire at its greatest extent under Trajan"),
       T("161–180", "Reign of Marcus Aurelius"),
       T("220", "Han Dynasty ends"),
       T("235–284", "Crisis of the Third Century"),
-      T("c. 320", "Gupta Empire founded in India"),
       T("313 AD", "Edict of Milan: Christianity legalized in Rome"),
+      T("c. 320", "Gupta Empire founded in India"),
       T("325", "Council of Nicaea"),
       T("330", "Constantinople becomes the new capital"),
       T("380", "Christianity becomes Rome's official religion"),
+      T("391–392", "Theodosius bans pagan sacrifice and closes temples"),
       T("397–400", "Augustine writes the Confessions"),
       T("410", "Visigoths sack Rome"),
       T("415", "Hypatia murdered in Alexandria"),
       T("476 AD", "Fall of the Western Roman Empire"),
-      T("524", "Boethius writes The Consolation of Philosophy in prison")
+      T("524", "Boethius writes The Consolation of Philosophy in prison"),
     ],
     people: [
       P("Augustus", "First Roman emperor"),
@@ -197,7 +217,12 @@ COURSES.push({
       P("Constantine", "First Christian emperor; legalized Christianity"),
       P("Augustine of Hippo", "Theologian of sin, grace and evil"),
       P("Hypatia", "Mathematician and philosopher of Alexandria"),
-      P("Aryabhata", "Gupta-era Indian mathematician and astronomer")
+      P("Aryabhata", "Gupta-era Indian mathematician and astronomer"),
+      P("Lugh", "Irish god of many skills (Gaulish Lugus), linked to the harvest festival Lughnasadh"),
+      P("The Morrígan", "Irish goddess of war, prophecy and fate, often appearing as a crow"),
+      P("Brigid", "Irish goddess of poetry, healing and smithcraft; her feast Imbolc later became Saint Brigid's Day"),
+      P("Cernunnos", "Antlered Gaulish god, named on the Pillar of the Boatmen in Paris"),
+      P("Pliny the Elder", "Roman naturalist who described druids cutting mistletoe from sacred oaks")
     ],
     vocab: [
       C("Emperor", "Supreme ruler of an empire"),
@@ -246,7 +271,17 @@ COURSES.push({
       C("Mahayana", "'Great Vehicle' branch of Buddhism"),
       C("Civil service exam", "Chinese test for government officials"),
       C("Zero", "Number and placeholder developed in India"),
-      C("Fortuna", "Roman goddess of fortune; Boethius's 'wheel of fortune'")
+      C("Fortuna", "Roman goddess of fortune; Boethius's 'wheel of fortune'"),
+      C("Druid", "Member of the priestly and learned class of Gaul and Britain"),
+      C("Pontifex maximus", "Chief priest of Roman state religion"),
+      C("Vestal Virgins", "Priestesses who kept Rome's sacred fire burning"),
+      C("Divus", "'Divine one': title of an emperor declared a god after death"),
+      C("Lares and penates", "Roman household gods"),
+      C("Mithraeum", "Cave-like temple of Mithras"),
+      C("Tauroctony", "Image of Mithras slaying a bull"),
+      C("Tuatha Dé Danann", "The divine race of Irish mythology"),
+      C("Imbolc", "Irish festival of 1 February linked to Brigid"),
+      C("Lughnasadh", "Irish harvest festival of 1 August named for Lugh")
     ]
   },
   finalExam: {

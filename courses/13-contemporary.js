@@ -25,12 +25,14 @@ COURSES.push({
         L("September 11 and its aftermath", "History", ["wp","pj","ge"], "The attacks of 2001, the wars in Afghanistan and Iraq, and debates over security vs liberty."),
         L("Globalization", "Economics", ["ec","pj"], "Global supply chains, China's rise, outsourcing, winners and losers."),
         L("Terrorism and radicalization", "Psychology / Politics", ["ge","mc"], "How ordinary people come to commit political violence; parallels to Arendt and Milgram."),
-        L("Torture and the ticking bomb", "Ethics", ["ge","pj"], "Utilitarian vs Kantian arguments applied to a real 21st-century debate.")
+        L("Torture and the ticking bomb", "Ethics", ["ge","pj"], "Utilitarian vs Kantian arguments applied to a real 21st-century debate."),
+        L("Profile: Vladimir Putin (born 1952)", "History / Politics / Biography", ["pj","wp","ge"], "A KGB officer in Dresden who rose from Saint Petersburg city hall to the Kremlin in 1999–2000; the Second Chechen War; the steady dismantling of free media, elections and opposition; the 2020 constitutional changes letting him rule potentially until 2036; Georgia (2008), Crimea (2014) and the full-scale invasion of Ukraine (2022). The war and the stalled peace talks as of December 2026, and how scholars explain his regime.")
       ],
       watch: [
         R("9/11: Inside the President's War Room", "BBC / Apple TV+ documentary"),
         R("Globalization I & II", "Crash Course World History"),
-        R("The War on Terror explained", "Vox")
+        R("The War on Terror explained", "Vox"),
+        R("Putin's Road to War", "PBS FRONTLINE")
       ],
       listen: [
         R("9/11", "The Rest Is History"),
@@ -40,12 +42,14 @@ COURSES.push({
       read: [
         R("The 9/11 Commission Report (executive summary)", "National Commission on Terrorist Attacks (UNT archive)", "https://govinfo.library.unt.edu/911/report/911Report_Exec.htm"),
         R("Globalization", "Our World in Data", "https://ourworldindata.org/trade-and-globalization"),
-        R("Torture", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/torture/")
+        R("Torture", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/torture/"),
+        R("Vladimir Putin", "Encyclopaedia Britannica", "https://www.britannica.com/biography/Vladimir-Putin")
       ],
       homework: [
         "Interview someone about where they were on September 11, 2001.",
         "Use Our World in Data to chart one global trend since 2000 (poverty, life expectancy, internet use).",
-        "Read book of choice"
+        "Read book of choice",
+        "Compare how Putin, Stalin and Hitler each used elections, media and fear. Note the similarities and the important differences."
       ]
     },
     {
@@ -117,12 +121,14 @@ COURSES.push({
         L("The Human Genome Project (2003)", "Biology", ["kn","nb"], "Reading the 3 billion letters of human DNA."),
         L("CRISPR and designer babies", "Biology / Ethics", ["ge","ff","tc"], "Doudna and Charpentier (Nobel 2020); the 2018 gene-edited babies scandal. Should we edit human genes?"),
         L("COVID-19", "Medicine / History", ["mm","kn","pj"], "The 2019–2020 pandemic, lockdowns, mRNA vaccines, and comparisons to the Black Death and 1918 flu."),
-        L("Neuroscience and free will", "Neuroscience / Philosophy", ["ff","mc"], "Libet's experiments and the debate: if the brain decides, are we free?")
+        L("Neuroscience and free will", "Neuroscience / Philosophy", ["ff","mc"], "Libet's experiments and the debate: if the brain decides, are we free?"),
+        L("HIV/AIDS: from death sentence to manageable illness", "Medicine / History / Activism", ["mm","kn","pj","lv"], "The first reports in 1981; fear, stigma and government silence; ACT UP and patient activism; AZT (1987) and combination therapy (1996); PEPFAR (2003); 'undetectable = untransmittable'; and the twice-yearly lenacapavir injection rolling out in 2025–2026 as funding cuts threaten progress.")
       ],
       watch: [
         R("CRISPR: Gene editing and beyond", "Kurzgesagt"),
         R("How mRNA Vaccines Work", "TED-Ed / Vox"),
-        R("Free Will", "Crash Course Philosophy")
+        R("Free Will", "Crash Course Philosophy"),
+        R("How to Survive a Plague (2012)", "Documentary (David France)")
       ],
       listen: [
         R("Radiolab – CRISPR episodes", "Radiolab"),
@@ -132,12 +138,14 @@ COURSES.push({
       read: [
         R("Human Genome Project fact sheet", "National Human Genome Research Institute", "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"),
         R("CRISPR", "Broad Institute", "https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr"),
-        R("COVID-19 data explorer", "Our World in Data", "https://ourworldindata.org/grapher/covid")
+        R("COVID-19 data explorer", "Our World in Data", "https://ourworldindata.org/grapher/covid"),
+        R("A Timeline of HIV and AIDS", "HIV.gov (US Department of Health and Human Services)", "https://www.hiv.gov/hiv-basics/overview/history/hiv-and-aids-timeline")
       ],
       homework: [
         "Write a pro and con letter about using CRISPR to prevent a genetic disease, then about enhancing intelligence.",
         "Write a personal history of your own COVID-19 experience for future historians.",
-        "Read book of choice"
+        "Read book of choice",
+        "Visit the AIDS Memorial Quilt online and write about one panel and the life it remembers."
       ]
     },
     {
@@ -286,7 +294,36 @@ COURSES.push({
     B("Foundation", "Isaac Asimov", "1951", ["kn","pj","ff"], "Can math predict and steer the fall of a galactic empire?", "classic"),
     B("Project Hail Mary", "Andy Weir", "2021", ["kn","lv","nb"], "Science, problem-solving and friendship in deep space.", "novel"),
     B("Station Eleven", "Emily St. John Mandel", "2014", ["ab","mm","lv"], "After a pandemic, a traveling troupe performs Shakespeare: 'Survival is insufficient.'", "novel"),
-    B("Pale Blue Dot", "Carl Sagan", "1994", ["nb","mm"], "The capstone reading: our tiny, precious home seen from 6 billion km.", "classic")
+    B("Pale Blue Dot", "Carl Sagan", "1994", ["nb","mm"], "The capstone reading: our tiny, precious home seen from 6 billion km.", "classic"),
+    B("The Man Without a Face: The Unlikely Rise of Vladimir Putin", "Masha Gessen", "2012", ["pj","ge"], "A Russian-American journalist's sharp account of how an obscure KGB officer took and kept power.", "core"),
+    B("Putin: His Life and Times", "Philip Short", "2022", ["pj","wp"], "A long, balanced biography based on years of research and interviews.", "deep"),
+    B("And the Band Played On", "Randy Shilts", "1987", ["mm","pj","lv"], "Landmark journalism on the first years of the AIDS epidemic and the failures to respond.", "core"),
+    B("The Great Believers", "Rebecca Makkai", "2018", ["lv","mm"], "A novel about friends lost to AIDS in 1980s Chicago and the grief that follows decades later.", "novel"),
+    // ── Added classics (literature expansion) ──
+    B("Life of Pi", "Yann Martel", "2001", ["gm","mm","nb"], "A boy, a tiger and a lifeboat: a Booker-winning fable about faith and which story we choose to believe.", "classic"),
+    B("The Kite Runner", "Khaled Hosseini", "2003", ["ge","lv","pj"], "Betrayal and redemption across forty years of Afghan history, from the monarchy to the Taliban.", "classic"),
+    B("The Curious Incident of the Dog in the Night-Time", "Mark Haddon", "2003", ["mc","kn","lv"], "A logical, literal fifteen-year-old investigates a dog's death and uncovers his family's secrets.", "novel"),
+    B("The Book Thief", "Markus Zusak", "2005", ["wp","mm","ge"], "Nazi Germany narrated by Death: a girl discovers that words can destroy and save.", "classic"),
+    B("A Thousand Splendid Suns", "Khaled Hosseini", "2007", ["pj","lv","wp"], "Two Afghan women endure war, a cruel marriage and Taliban rule through an unbreakable bond.", "novel"),
+    B("The Hunger Games", "Suzanne Collins", "2008", ["pj","wp","tc"], "Bread and circuses for the reality-TV age: a girl volunteers for a televised fight to the death.", "classic"),
+    B("The Help", "Kathryn Stockett", "2009", ["pj","lv"], "A bestselling story of Black maids in 1960s Mississippi, read alongside the serious criticism of who tells their story.", "novel"),
+    B("Wonder", "R. J. Palacio", "2012", ["lv","mc","ge"], "A boy with a facial difference starts fifth grade, and a whole school learns to 'choose kind'.", "novel"),
+    B("The Fault in Our Stars", "John Green", "2012", ["mm","lv"], "Two teenagers with cancer fall in love and ask what makes a short life meaningful.", "novel"),
+    B("The Underground Railroad", "Colson Whitehead", "2016", ["pj","ff","ge"], "Pulitzer and National Book Award winner that makes the Underground Railroad a literal train to expose the many faces of American racism.", "classic"),
+    B("The Hate U Give", "Angie Thomas", "2017", ["pj","ge","mc"], "A teenager witnesses a police shooting and finds her voice in the era of Black Lives Matter.", "novel"),
+    B("Educated", "Tara Westover", "2018", ["kn","mc","ff"], "A memoir of a girl who never went to school and earned a Cambridge PhD, and what education cost her.", "core"),
+    B("Becoming", "Michelle Obama", "2018", ["mc","lv","pj"], "The first Black first lady's memoir, from Chicago's South Side to the White House.", "core"),
+    B("Where the Crawdads Sing", "Delia Owens", "2018", ["nb","lv","pj"], "A girl raised alone by a North Carolina marsh becomes a murder suspect; nature writing meets mystery.", "novel"),
+    B("Hamnet", "Maggie O'Farrell", "2020", ["mm","lv","ab"], "The imagined story of Shakespeare's wife and the son whose death haunts Hamlet.", "classic"),
+    B("The Midnight Library", "Matt Haig", "2020", ["mm","mc","ff"], "A library of alternate lives asks what makes a life worth living.", "novel"),
+    B("Lessons in Chemistry", "Bonnie Garmus", "2022", ["kn","pj","lv"], "A 1960s chemist turns a TV cooking show into a science lesson and a revolt against sexism.", "novel"),
+    B("Demon Copperhead", "Barbara Kingsolver", "2022", ["ec","pj","mc"], "David Copperfield reborn in opioid-era Appalachia; co-winner of the 2023 Pulitzer Prize for Fiction.", "classic"),
+    B("Tomorrow, and Tomorrow, and Tomorrow", "Gabrielle Zevin", "2022", ["ab","lv","tc"], "Thirty years of friendship and creative partnership between two video-game designers.", "novel"),
+    B("James", "Percival Everett", "2024", ["pj","ff","mc"], "Huckleberry Finn retold by Jim; winner of the 2024 National Book Award and 2025 Pulitzer Prize.", "classic"),
+    B("Jane Austen's Bookshelf: A Rare Book Collector's Quest to Find the Women Writers Who Shaped a Legend", "Rebecca Romney", "2025", ["ab","lv","kn"], "A rare-book dealer's quest to read and collect the eight forgotten women novelists Austen read; use it as a guide to this whole reading list.", "core"),
+    B("Flesh", "David Szalay", "2025", ["ec","mc","ff"], "Winner of the 2025 Booker Prize: one silent man's life from a Hungarian housing estate to London's super-rich.", "novel"),
+    B("Angel Down", "Daniel Kraus", "2025", ["wp","gm","ge"], "Winner of the 2026 Pulitzer Prize for Fiction: World War I soldiers find an angel caught in barbed wire.", "novel"),
+    B("The End of Everything", "M. John Harrison", "2026", ["nb","mm","tc"], "Winner of the 2026 Booker Prize, the first science-fiction novel to win it: a strange coastal England after an unexplained catastrophe.", "novel")
   ],
   materials: {
     documentaries: [
@@ -322,24 +359,36 @@ COURSES.push({
       C("Moral foundations theory", "Haidt's theory that morality rests on several intuitive foundations"),
       C("Cognitive bias", "Systematic error in thinking"),
       C("Longtermism", "View that positively influencing the long-term future is a key moral priority"),
-      C("Anthropocene", "Proposed name for the era in which humans dominate Earth's systems")
+      C("Anthropocene", "Proposed name for the era in which humans dominate Earth's systems"),
+      C("Managed democracy", "Regime that keeps elections and parliaments but controls their outcomes, as in Putin's Russia"),
+      C("Antiretroviral therapy (ART)", "Combination of drugs that suppresses HIV and lets people live near-normal lifespans"),
+      C("Undetectable = Untransmittable (U=U)", "Scientific finding that people with HIV whose viral load is suppressed do not transmit it sexually")
     ],
     timeline: [
+      T("1981", "First reports of the illness later named AIDS"),
+      T("1996", "Combination antiretroviral therapy transforms HIV treatment"),
+      T("1999–2000", "Putin becomes prime minister, then president of Russia"),
       T("2000", "Y2K passes; dot-com bubble bursts"),
       T("2001", "September 11 attacks"),
       T("2003", "Human Genome Project completed; Iraq War begins"),
+      T("2003", "PEPFAR launched by the United States"),
       T("2004", "Facebook founded"),
       T("2007", "iPhone released"),
       T("2008", "Global financial crisis"),
+      T("2008", "Russia-Georgia war"),
       T("2010–2012", "Arab Spring"),
       T("2012", "CRISPR gene editing described (Doudna & Charpentier)"),
+      T("2014", "Russia annexes Crimea; war begins in eastern Ukraine"),
       T("2015", "Paris Climate Agreement"),
       T("2016", "AlphaGo defeats Go champion Lee Sedol"),
       T("2019", "Beginning of COVID-19"),
       T("2020", "Global pandemic; first mRNA vaccines authorized"),
+      T("2020", "Russian constitutional changes let Putin run again in 2024 and 2030"),
       T("2021", "James Webb Space Telescope launched"),
       T("2022", "Russia's full-scale invasion of Ukraine; ChatGPT released"),
-      T("Present Day (2026)", "Rapid advancement of AI, biotechnology, and space exploration.")
+      T("2025", "Twice-yearly lenacapavir injection approved for HIV prevention"),
+      T("Present Day (2026)", "Rapid advancement of AI, biotechnology, and space exploration."),
+      T("December 2026", "Russia-Ukraine war continues; short holiday truces agreed but no peace deal"),
     ],
     people: [
       P("Tim Berners-Lee", "Invented the World Wide Web"),
@@ -350,7 +399,12 @@ COURSES.push({
       P("Katalin Karikó & Drew Weissman", "mRNA research behind COVID-19 vaccines; Nobel Prize 2023"),
       P("Geoffrey Hinton", "Pioneer of deep learning; Nobel Prize in Physics 2024"),
       P("Robin Wall Kimmerer", "Botanist and author bridging Indigenous and scientific knowledge"),
-      P("You", "The final chapter of the story")
+      P("You", "The final chapter of the story"),
+      P("Vladimir Putin", "Former KGB officer; Russia's leader since 1999 (president or prime minister); launched the 2022 invasion of Ukraine"),
+      P("Volodymyr Zelensky", "President of Ukraine since 2019; wartime leader since Russia's 2022 invasion"),
+      P("Alexei Navalny", "Russian anti-corruption opposition leader; died in an Arctic prison in February 2024"),
+      P("Larry Kramer", "Writer and activist; co-founded ACT UP (1987)"),
+      P("Françoise Barré-Sinoussi & Luc Montagnier", "Identified HIV in 1983; Nobel Prize 2008")
     ],
     vocab: [
       C("Internet", "Global network of connected computers"),
@@ -396,7 +450,14 @@ COURSES.push({
       C("Utopia", "Imagined perfect society"),
       C("Dystopia", "Imagined society of suffering and oppression"),
       C("Heat death", "Possible far-future state of the universe with no usable energy"),
-      C("Anthropocene", "Proposed epoch defined by human impact on Earth")
+      C("Anthropocene", "Proposed epoch defined by human impact on Earth"),
+      C("Siloviki", "Russian officials from the security services and military, Putin's inner power base"),
+      C("Oligarch", "Super-rich business figure with political influence"),
+      C("Annexation", "One state's forcible incorporation of another's territory"),
+      C("HIV", "Human immunodeficiency virus, which attacks the immune system"),
+      C("AIDS", "Acquired immunodeficiency syndrome, the advanced stage of untreated HIV infection"),
+      C("PrEP", "Pre-exposure prophylaxis: medicine taken to prevent HIV infection"),
+      C("ACT UP", "AIDS Coalition to Unleash Power, direct-action activist group founded 1987")
     ]
   },
   finalExam: {

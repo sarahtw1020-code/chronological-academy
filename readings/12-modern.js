@@ -1005,3 +1005,301 @@ The Cold War left behind nuclear arsenals, divided Korea, the institutions of NA
 }
 
 });
+
+// ── Added: leader profiles and the history of medicine ──
+addReadings("modern", {
+
+"Germ theory": {
+  minutes: 6,
+  body: `For most of human history, people did not know what caused infectious disease. Many blamed divine punishment, an imbalance of the body's "humors," or **miasma**: foul-smelling "bad air" rising from swamps, sewage and rotting matter. Miasma theory was not foolish. Filth and disease really did go together, and cleaning up cities often helped. But it pointed people at smells rather than at the real culprits, living organisms too small to see. **Germ theory**, the idea that specific microorganisms cause specific diseases, was proven in the second half of the 1800s and is one of the most life-saving ideas in history.
+
+## Early clues
+
+Antonie van Leeuwenhoek had seen "animalcules" through his microscopes in the 1670s, but no one connected them to illness. In 1847 the Hungarian doctor **Ignaz Semmelweis**, working in a Vienna maternity hospital, noticed that women delivered by doctors died of childbed fever far more often than those delivered by midwives. The doctors often came straight from dissecting corpses. When Semmelweis made staff wash their hands in a chlorinated lime solution, deaths fell dramatically, from around one in ten in bad months to roughly one or two in a hundred. Yet many colleagues were offended at the idea that gentlemen's hands carried death, and Semmelweis, who could not explain *why* washing worked, was largely ignored. He died in an asylum in 1865.
+
+## John Snow and the Broad Street pump
+
+In 1854 cholera struck London's Soho district, killing around 600 people in a few weeks. The physician **John Snow** suspected that cholera spread through contaminated water, not air. He went door to door, recording where victims lived, and marked each death on a street map. The deaths clustered around a public water pump on Broad Street. Snow persuaded local officials to remove the pump's handle, and although the outbreak was already waning, his map became a founding image of **epidemiology**, the study of how disease spreads through populations. A local curate, Henry Whitehead, at first doubtful, helped trace the likely source: a baby's soiled nappies washed into a cesspool beside the well.
+
+## Pasteur, Lister and Koch
+
+- **Louis Pasteur** (France) showed in the early 1860s, using flasks with long curved "swan necks," that broth stayed sterile unless microbes from the air could reach it. This undermined the old belief in spontaneous generation. He developed **pasteurization**, heating liquids to kill microbes, and later vaccines against anthrax in animals and rabies in humans; in 1885 he treated a boy named Joseph Meister after a rabid dog bit him.
+- **Joseph Lister** (Britain), inspired by Pasteur, began cleaning wounds and instruments with carbolic acid. His 1867 papers on **antiseptic surgery** described patients surviving operations that had often killed through infection.
+- **Robert Koch** (Germany) identified the bacteria behind anthrax (1876), tuberculosis (1882) and cholera (1883–84). His rules for proving that a particular microbe causes a particular disease, known as **Koch's postulates**, gave medicine a method.
+
+## What changed
+
+Germ theory transformed surgery, hospitals, food safety and city planning. Clean water and sewer systems, such as Joseph Bazalgette's London sewers built after the "Great Stink" of 1858, together with better nutrition and housing, help explain why life expectancy in industrial countries began rising decades before antibiotics arrived in the 1940s. Germ theory also laid the foundations for vaccines, the 1918 flu research, the polio vaccine and modern responses to pandemics such as COVID-19.
+
+## A lesson about knowledge
+
+The story is also about how science changes. Semmelweis had the right practice but no theory and poor persuasion; Snow had strong evidence but faced entrenched experts. New ideas usually win not through one dramatic experiment but through accumulating evidence, better tools (microscopes, staining techniques), and a new generation willing to accept them.`,
+  keyPoints: [
+    "Miasma theory blamed 'bad air'; germ theory showed specific microbes cause specific diseases.",
+    "Semmelweis cut childbed-fever deaths with handwashing in 1847 but was ignored.",
+    "John Snow mapped the 1854 Broad Street cholera outbreak and linked it to a water pump.",
+    "Pasteur disproved spontaneous generation and made vaccines; Lister pioneered antiseptic surgery (1867).",
+    "Koch identified the germs of anthrax, tuberculosis and cholera and set out his postulates."
+  ],
+  questions: [
+    "Why do you think Semmelweis's colleagues resisted his findings, and does that still happen in science today?",
+    "What made John Snow's map such powerful evidence?",
+    "How did germ theory change everyday life, from kitchens to hospitals to city streets?"
+  ]
+},
+
+"Vladimir Lenin": {
+  minutes: 6,
+  body: `Vladimir Ilyich Ulyanov, who took the revolutionary name **Lenin**, led the world's first successful communist revolution and founded the Soviet state. He remains one of the most consequential and most debated figures of the twentieth century.
+
+## Early life and exile
+
+Lenin was born in 1870 in Simbirsk, a town on the Volga, into an educated, comfortable family. In 1887 his older brother Alexander was hanged for taking part in a plot to kill Tsar Alexander III. The execution radicalized the seventeen-year-old. Expelled from university for student protests, he studied law on his own and became a committed Marxist. Arrested in 1895, he spent over a year in prison and then three years in exile in Siberia.
+
+From 1900 he lived mostly abroad, in Munich, London, Geneva, Zurich and elsewhere, writing and organizing. In *What Is to Be Done?* (1902) he argued that workers would not become revolutionaries on their own; they needed a small, disciplined **vanguard party** of professional revolutionaries. This idea split Russia's Marxists in 1903 into Lenin's **Bolsheviks** ("majority") and the more moderate **Mensheviks**.
+
+## 1917
+
+World War I shattered the tsarist state. In February 1917 (by the old Russian calendar) strikes and mutinies in Petrograd forced Tsar Nicholas II to abdicate, and a Provisional Government took over. Lenin was in Zurich. The German government, hoping to knock Russia out of the war, allowed him to travel home through Germany in a sealed train. In his **April Theses** he demanded "all power to the soviets" (workers' councils), an end to the war and land for the peasants, with the slogan "Peace, Land and Bread."
+
+On October 25, 1917 (November 7 in the modern calendar), the Bolsheviks, with Leon Trotsky organizing the Petrograd garrison, seized power in a largely bloodless coup. When elections to a Constituent Assembly gave the Bolsheviks only about a quarter of the vote, Lenin had the assembly dispersed after a single session in January 1918.
+
+## Civil war and terror
+
+Lenin's government signed the harsh **Treaty of Brest-Litovsk** with Germany in March 1918, giving up vast territories to end the war. A brutal **civil war** followed (1918–1921) between the Bolshevik Reds and an assortment of anti-Bolshevik Whites, nationalists and peasant armies. In December 1917 Lenin had created the **Cheka**, a secret police. After an assassination attempt on him in August 1918, the regime declared the **Red Terror**: hostage-taking, mass arrests and executions of "class enemies." The former tsar and his family were shot in July 1918. Under "War Communism," grain was seized from peasants, contributing to a catastrophic famine in 1921–22 that killed millions.
+
+## Retreat and death
+
+After the sailors of Kronstadt, once Bolshevik heroes, revolted in March 1921 and were crushed, Lenin introduced the **New Economic Policy (NEP)**, allowing small private trade and farming while the state kept banks, heavy industry and foreign trade. The same year he banned organized factions inside the Communist Party. The Union of Soviet Socialist Republics was formally created in December 1922.
+
+A series of strokes from 1922 left Lenin increasingly incapacitated. In notes known as his "Testament," he warned that Stalin was "too rude" and should be removed as General Secretary, but the advice was not followed. Lenin died on January 21, 1924. Against his widow's wishes, his body was embalmed and displayed in a mausoleum on Red Square, where it remains; Petrograd was renamed Leningrad. A quasi-religious **cult of Lenin** became the foundation of Soviet legitimacy.
+
+## How historians judge him
+
+Soviet histories presented Lenin as a near-saint whose work Stalin betrayed. Many Western and post-Soviet historians argue instead that the key tools of Stalinism, one-party rule, secret police, terror against "enemies," and camps, were created under Lenin. Others stress the chaos of war and civil war, or point out differences in scale and personality between the two men. Few dispute that Lenin believed violence was justified to build a future he considered inevitable, and that this belief had terrible consequences.`,
+  keyPoints: [
+    "His brother's execution in 1887 helped radicalize him; he spent years in Siberian exile and abroad.",
+    "His 'vanguard party' idea split Russian Marxists into Bolsheviks and Mensheviks (1903).",
+    "The Bolsheviks seized power in October 1917 and closed the elected Constituent Assembly in 1918.",
+    "The Cheka, the Red Terror and War Communism marked the Civil War years; the NEP (1921) was a partial retreat.",
+    "He died in 1924; his embalmed body and cult became pillars of Soviet legitimacy, and historians still debate how far he paved the way for Stalin."
+  ],
+  questions: [
+    "Was Stalinism a betrayal of Lenin's revolution or its logical continuation? What evidence supports each view?",
+    "Why might an idea like the 'vanguard party' lead toward dictatorship?",
+    "What does the preservation of Lenin's body suggest about the role of quasi-religious devotion in an officially atheist state?"
+  ]
+},
+
+"1918 Pandemic (H1N1 virus)": {
+  minutes: 6,
+  body: `In 1918, as World War I was ending, an influenza virus swept the globe and killed more people than the war itself. Estimates suggest that around **500 million people**, about a third of the world's population, were infected, and that **at least 50 million** died, though figures range widely (from about 17 million to as many as 100 million) because many countries kept poor records. In the United States roughly **675,000** people died.
+
+## Three waves
+
+The pandemic came in waves. A first, relatively mild wave appeared in spring 1918; one of the earliest documented outbreaks was at Camp Funston, an army camp in Kansas, though historians still debate where the virus first emerged (proposals include the American Midwest, a British army camp at Étaples in France, and China). A far deadlier second wave struck from September to November 1918, and a third wave followed in winter and spring 1919, with outbreaks continuing in places into 1920.
+
+Today we know the cause was an **H1N1 influenza A virus** with genes of bird origin. Scientists reconstructed it in 2005 from preserved tissue samples, including a victim buried in Alaskan permafrost, to understand why it was so lethal.
+
+## Why it was so deadly
+
+Most flu strains kill mainly the very young and the very old. The 1918 flu also killed huge numbers of healthy adults aged roughly 20 to 40, creating a "W-shaped" death curve. Explanations include an overreaction of young immune systems, lack of immunity among people born after an earlier flu era, and above all **secondary bacterial pneumonia**, which in a world without antibiotics killed many of those weakened by the virus. Some victims turned blue from lack of oxygen and died within days.
+
+## The war's role
+
+World War I helped the virus spread and kill. Troops were packed into camps, trenches and ships; soldiers carried it across oceans; and civilians were already malnourished and exhausted. Governments at war censored news to protect morale. **Spain**, neutral in the war, had a free press that reported openly, including on the illness of King Alfonso XIII, so it looked as if Spain had been hit hardest. The name **"Spanish flu"** stuck, even though the disease did not start there. Health organizations today avoid naming diseases after places partly because of such misleading labels.
+
+## How cities responded
+
+There were no flu vaccines or antiviral drugs. Cities relied on what we now call **non-pharmaceutical interventions**: closing schools, theaters and churches, banning gatherings, requiring masks in some places, and quarantine. A famous comparison: Philadelphia held a huge Liberty Loan parade on September 28, 1918, and soon suffered a devastating surge, while St. Louis closed public places early and had a lower peak death rate. Later studies found that cities that acted early and kept measures in place longer generally fared better, although the comparison is debated in its details. Masks and closures also met resistance; San Francisco had an "Anti-Mask League."
+
+## Memory and lessons
+
+Strangely, the pandemic was quickly overshadowed by the war and largely forgotten in public memory for decades, which is why historian Alfred Crosby called it "America's forgotten pandemic." It returned to attention with bird-flu scares and especially with **COVID-19** in 2020, when the same debates resurfaced: how to balance closures against economic harm, the importance of honest public communication, the dangers of misinformation, and the unequal toll on the poor and crowded. The deepest lesson John Barry draws in *The Great Influenza* is that in a crisis, leaders must tell the truth.`,
+  keyPoints: [
+    "About 500 million infected and at least 50 million dead worldwide (estimates vary widely); about 675,000 US deaths.",
+    "Caused by an H1N1 influenza A virus; the deadliest wave came in autumn 1918.",
+    "It unusually killed many young, healthy adults, often through secondary bacterial pneumonia.",
+    "War conditions spread the virus; wartime censorship and Spain's free press produced the misleading name 'Spanish flu'.",
+    "Early closures and distancing (St. Louis vs Philadelphia) offered lessons revisited during COVID-19."
+  ],
+  questions: [
+    "Why do you think the 1918 pandemic was 'forgotten' so quickly compared with the war?",
+    "What does the 'Spanish flu' misnomer show about the link between censorship and public health?",
+    "Which lessons from 1918 were applied in 2020, and which were ignored?"
+  ]
+},
+
+"Joseph Stalin": {
+  minutes: 7,
+  body: `Joseph Stalin ruled the Soviet Union from the late 1920s until his death in 1953. Under him the USSR was transformed into an industrial and military superpower that played the largest part in defeating Nazi Germany, at a cost in human lives, through famine, terror and forced labor, that places him among history's deadliest dictators.
+
+## From Gori to the Kremlin
+
+He was born Ioseb Jughashvili in 1878 in Gori, Georgia, then part of the Russian Empire, the son of a poor shoemaker and a devout mother who hoped he would become a priest. At the Tiflis seminary he discovered Marxism instead. As a young Bolshevik he organized strikes, robbed banks to fund the party, and was repeatedly arrested and exiled to Siberia. He adopted the name **Stalin**, "man of steel."
+
+After 1917 he held unglamorous posts that gave him real power. As **General Secretary** of the Communist Party from 1922, he controlled appointments and built networks of loyal officials. Lenin's "Testament" urged that he be removed, but after Lenin's death in 1924 Stalin outmaneuvered his rivals one by one: first allying against **Leon Trotsky** (later exiled and, in 1940, murdered in Mexico on Stalin's orders), then turning on his former allies Zinoviev, Kamenev and Bukharin. By about 1929 he was supreme.
+
+## Revolution from above
+
+Stalin abandoned Lenin's NEP and launched **Five-Year Plans** for crash industrialization: steel mills, dams, new cities, achieved through enormous sacrifice and forced labor. In the countryside he imposed **collectivization** (1929–33), forcing peasants into state-run collective farms. Those labeled **kulaks** ("rich" peasants) were shot, imprisoned or deported; around 1.8 million were sent to "special settlements" in 1930–31 alone.
+
+Collectivization and ruthless grain requisitioning caused a famine in 1932–33 that killed roughly 5.5 to 8.7 million people across the USSR, including about 1.5 million in Kazakhstan, a far higher share of that population than anywhere else. In Ukraine, roughly 3.5 to 5 million died in what Ukrainians call the **Holodomor** ("killing by hunger"). Stalin's regime sealed the borders of starving regions, kept exporting grain, and targeted Ukrainian institutions. Ukraine and many other countries recognize the Holodomor as genocide; some historians agree, while others describe it as a man-made famine aimed at peasants generally but made especially lethal in Ukraine by political decisions.
+
+## The Great Terror and the Gulag
+
+In 1936–38 Stalin unleashed the **Great Terror**. Old Bolsheviks confessed to absurd crimes in **show trials** in Moscow. The Red Army officer corps was devastated. Secret police quotas led to mass arrests across society; Soviet records show about 680,000 executions in 1937–38 alone, and historians generally estimate around 750,000. Millions passed through the **Gulag**, the network of forced-labor camps; around 18 million people were sent there between 1930 and 1953, and at least 1.5 million died in the camps, with higher estimates from many historians. Entire nationalities, such as Chechens, Crimean Tatars and Volga Germans, were deported during and after the war.
+
+## War and Cold War
+
+In August 1939 Stalin signed the **Nazi-Soviet Pact** with Hitler, dividing Eastern Europe between them; Soviet forces occupied eastern Poland and the Baltic states, and the NKVD murdered some 22,000 Polish officers and elites at Katyn and other sites in 1940. When Germany invaded on June 22, 1941, Stalin had ignored repeated warnings, and the early defeats were catastrophic. The USSR then bore the heaviest burden of the war in Europe, winning at Stalingrad and pushing to Berlin, but lost around **27 million** people. After 1945 Stalin imposed communist regimes across Eastern Europe, helping to begin the **Cold War**, and the USSR tested its first atomic bomb in 1949.
+
+## Death and legacy
+
+Stalin died on March 5, 1953, at the height of a new antisemitic campaign, the "Doctors' Plot." In 1956 Nikita Khrushchev denounced his crimes and "cult of personality" in the **Secret Speech**, and millions of prisoners were released. Historians debate whether Stalin's terror flowed mainly from Marxist-Leninist ideology, from his personal paranoia, or from the system's insecurity; Stephen Kotkin emphasizes ideology and Stalin's conviction. In today's Russia, his reputation has been partly rehabilitated as a wartime leader, while groups that documented his victims, such as the human-rights organization Memorial, were forcibly closed in 2021–22.`,
+  keyPoints: [
+    "Born in Georgia in 1878; used the post of General Secretary to defeat Trotsky and other rivals after Lenin's death.",
+    "Five-Year Plans and forced collectivization transformed the USSR at enormous human cost.",
+    "The 1932–33 famine killed millions, including the Holodomor in Ukraine; whether it was genocide is debated but widely recognized.",
+    "The Great Terror (1936–38) brought show trials and about 750,000 executions; millions passed through the Gulag.",
+    "He signed the Nazi-Soviet Pact, then led the USSR to victory in WWII at a cost of about 27 million lives; died in 1953."
+  ],
+  questions: [
+    "How did control of a seemingly boring administrative job help Stalin win absolute power?",
+    "Why do historians disagree about whether the Holodomor was genocide, and why does the label matter to Ukrainians today?",
+    "Can a leader's role in winning a war ever balance crimes against his own people? Why or why not?"
+  ]
+},
+
+"Adolf Hitler: Key Dates": {
+  minutes: 7,
+  body: `Adolf Hitler led Nazi Germany from 1933 to 1945. He started the Second World War in Europe and was the driving force behind the Holocaust, the murder of six million Jews. Understanding how he rose and ruled is not about fascination with one man; it is about how ordinary people, institutions and choices made catastrophe possible.
+
+## Early life
+
+Hitler was born on April 20, 1889, in Braunau am Inn, Austria, the son of a customs official. He did poorly in secondary school and moved to Vienna, where the Academy of Fine Arts rejected him twice (1907 and 1908). He lived on an orphan's pension and by selling paintings, at times in men's hostels. Vienna's politics, including the openly antisemitic mayor Karl Lueger and German nationalist movements, shaped his views, though historians debate how fully formed his hatred of Jews was before 1918.
+
+## World War I and its aftermath
+
+In 1913 he moved to Munich and in 1914 volunteered for the Bavarian army. He served as a regimental message runner, was wounded, and received the Iron Cross First Class in 1918. He was recovering from a gas attack when Germany surrendered. Like many Germans, he embraced the false "stab-in-the-back" myth that the army had not been defeated but betrayed by Jews, socialists and politicians at home.
+
+In 1919, working as an army informant, he joined the small German Workers' Party, soon renamed the **National Socialist German Workers' Party (Nazi Party)**. His talent as a speaker made him its leader by 1921. In November 1923 he tried to seize power in the **Beer Hall Putsch** in Munich; it failed, and he served about nine months of a five-year sentence in Landsberg prison, where he dictated *Mein Kampf*, which set out his antisemitism, his belief in racial struggle, and his goal of conquering "living space" (*Lebensraum*) in the East.
+
+## The road to power
+
+Hitler concluded he must win power legally, through elections. The Nazis were a fringe party (2.6% in 1928) until the **Great Depression** brought mass unemployment. In 1930 they won 18%; in July 1932, 37%, making them the largest party in the Reichstag. They never won a majority in a free election. On **January 30, 1933**, President Hindenburg appointed Hitler chancellor after conservative politicians, led by Franz von Papen, believed they could control him.
+
+## Dictatorship
+
+Within months, democracy was destroyed. After the Reichstag fire (February 27, 1933), an emergency decree suspended civil liberties. The **Enabling Act** (March 23, 1933) let the government make laws without parliament. Trade unions were abolished, other parties banned, and the first concentration camp opened at Dachau. In the **Night of the Long Knives** (June–July 1934) Hitler had rivals in the SA and others murdered. When Hindenburg died in August 1934, Hitler combined the offices of president and chancellor as **Führer**, and soldiers swore an oath to him personally.
+
+## Ideology, war and genocide
+
+Nazi ideology held that humanity was divided into races locked in struggle, that "Aryan" Germans were superior, and that Jews were a mortal enemy. Jews were stripped of rights by the **Nuremberg Laws** (1935) and attacked in **Kristallnacht** (1938). Hitler annexed Austria and the Sudetenland in 1938 and invaded Poland on September 1, 1939, starting the war in Europe. The regime murdered people with disabilities in the "T4" program, and after the invasion of the Soviet Union in June 1941 mobile killing units shot Jews en masse. Death camps such as Treblinka and Auschwitz-Birkenau followed. Roma, Poles, Soviet prisoners of war and others were also murdered in vast numbers. No written order from Hitler for the "Final Solution" has been found, but historians agree he authorized and drove it.
+
+## The end
+
+As defeat neared, German officers tried to kill him on July 20, 1944, and failed. Hitler refused to surrender, ordering Germany's own infrastructure destroyed. On **April 30, 1945**, with Soviet troops in Berlin, he died by suicide in his bunker. Germany surrendered on May 8.
+
+## Interpretations
+
+Historians long debated whether the Holocaust followed a plan Hitler held from the start (the "intentionalist" view) or emerged step by step from a chaotic system competing to please him (the "functionalist" view). Ian Kershaw's synthesis is that officials "worked towards the Führer," radicalizing policy to fit his known goals. Either way, Hitler's power depended on millions of people who voted, obeyed, profited, informed or looked away, as well as on the few who resisted.`,
+  keyPoints: [
+    "Born in Austria in 1889; a failed art student and WWI soldier who embraced antisemitism and the 'stab-in-the-back' myth.",
+    "Led the Nazi Party from 1921; failed in the 1923 Beer Hall Putsch and wrote Mein Kampf in prison.",
+    "The Depression made the Nazis the largest party (37% in July 1932), but they never won a free-election majority.",
+    "Appointed chancellor on January 30, 1933, he destroyed democracy within months and became Führer in 1934.",
+    "He started WWII in Europe and drove the Holocaust; he died by suicide on April 30, 1945."
+  ],
+  questions: [
+    "Which conditions in Germany after 1918 made Hitler's message attractive to millions?",
+    "What is the difference between the intentionalist and functionalist explanations of the Holocaust, and why does Kershaw's 'working towards the Führer' bridge them?",
+    "Why is it important to study the people who enabled Hitler, not just Hitler himself?"
+  ]
+},
+
+"Hitler Comes to Power": {
+  minutes: 5,
+  body: `One of the most important and unsettling facts about Adolf Hitler is that he did not seize power in a coup. He was appointed head of government by constitutional means, and then used the powers of that office to destroy the constitution. Studying how this happened is a lesson in how fragile democracies can be.
+
+## A democracy under strain
+
+Germany's Weimar Republic, founded in 1919, was born in defeat. Many Germans associated it with the humiliating Treaty of Versailles. It survived attempted coups and political assassinations, and hyperinflation in 1923 wiped out savings. It stabilized in the mid-1920s, but the **Great Depression** that began in 1929 brought around six million registered unemployed by 1932. From 1930 the parliament (Reichstag) could not form stable majorities, and chancellors governed by **presidential emergency decree** under Article 48 of the constitution. Democracy was hollowed out before Hitler took office.
+
+## Votes and backroom deals
+
+The Nazi vote rose from 2.6% (1928) to 18.3% (1930) and 37.3% in July 1932, making them the largest party. The Communists also grew, and street battles between the Nazi SA and Communist fighters made many middle-class voters fear revolution. In the November 1932 election the Nazi share actually fell to about 33%, and the party was short of money. Hitler's moment came not from a final electoral triumph but from conservative elites. Former chancellor **Franz von Papen**, business figures and others persuaded the aging President **Paul von Hindenburg** to appoint Hitler chancellor on **January 30, 1933**, in a cabinet with only three Nazis. Papen reportedly believed they had "hired" Hitler and would box him in. They were wrong.
+
+## Dismantling democracy, step by step
+
+- **February 27–28, 1933:** after a fire at the Reichstag, blamed on a Dutch Communist, the **Reichstag Fire Decree** suspended freedom of speech, press and assembly and allowed arrest without charge. Thousands of Communists and Social Democrats were detained.
+- **March 5, 1933:** in an election marked by intimidation, the Nazis won 43.9%, still short of a majority.
+- **March 1933:** the first concentration camp opened at Dachau, initially for political prisoners.
+- **March 23, 1933:** the **Enabling Act** let the cabinet make laws, even unconstitutional ones, without the Reichstag. It passed with the votes of the Catholic Centre Party and others, with SA men lining the hall; Communist deputies were already arrested or in hiding, and only the Social Democrats voted against.
+- **April 1, 1933:** a national boycott of Jewish businesses; days later, Jews began to be expelled from the civil service.
+- **May 1933:** trade unions dissolved; books burned in university towns.
+- **July 14, 1933:** the Nazi Party declared the only legal party.
+- **June 30–July 2, 1934:** the **Night of the Long Knives**, the murder of SA leader Ernst Röhm and other rivals, approved by the army.
+- **August 2, 1934:** Hindenburg died; Hitler merged the presidency and chancellorship and the army swore a personal oath to him.
+
+This process was called *Gleichschaltung*, "coordination": bringing every institution, from state governments to clubs and professions, into line with Nazi control. Much of it was carried out by people who joined willingly, opportunistically, or out of fear.
+
+## Why it matters
+
+The USHMM and historians emphasize several lessons: that emergency powers can become permanent; that elites who think they can use an extremist often underestimate him; that legal forms can mask lawless purposes; and that democracy depends on institutions and citizens willing to defend it.`,
+  keyPoints: [
+    "Weimar democracy was already weakened by defeat, hyperinflation, the Depression and rule by emergency decree.",
+    "The Nazis peaked at 37.3% in a free election (July 1932) and never won a majority.",
+    "Conservative elites persuaded Hindenburg to appoint Hitler chancellor on January 30, 1933, thinking they could control him.",
+    "The Reichstag Fire Decree and the Enabling Act (March 1933) gave Hitler dictatorial powers by legal means.",
+    "By August 1934 parties, unions and rivals were gone and Hitler was Führer."
+  ],
+  questions: [
+    "At which step could Hitler's path to dictatorship most realistically have been stopped, and by whom?",
+    "Why were emergency powers so dangerous in Weimar Germany?",
+    "What does 'Gleichschaltung' suggest about the role of ordinary institutions in enabling dictatorship?"
+  ]
+},
+
+"Poliomyelitis (fact sheet)": {
+  minutes: 6,
+  body: `Polio (poliomyelitis) is a disease caused by the poliovirus, which spreads mainly through contact with contaminated feces and, less often, through droplets. Most infected people have no symptoms or a mild illness. But in a small fraction of cases, roughly 1 in 200, the virus attacks the nerves of the spinal cord and causes irreversible paralysis, usually in the legs. Among those paralyzed, 5–10% die when their breathing muscles stop working. There is no cure, but vaccines can prevent it.
+
+## The age of fear
+
+Polio had existed for thousands of years, but in the late 1800s and early 1900s large epidemics began to strike wealthy countries. Ironically, better sanitation played a part: babies who once caught the virus in infancy, while still protected by their mothers' antibodies, now met it later in childhood, when it was more dangerous. A 1916 epidemic in New York City paralyzed thousands. Each summer parents closed swimming pools and kept children indoors. In 1952 the United States recorded about 58,000 cases.
+
+Patients whose chest muscles were paralyzed were placed in the **iron lung**, a metal tank invented in 1928 that pushed air in and out of the lungs by changing the pressure around the body. Hospital wards filled with rows of them.
+
+The most famous polio survivor was **Franklin D. Roosevelt**, paralyzed in 1921 at age 39. As president he helped create the National Foundation for Infantile Paralysis (1938), whose **March of Dimes** campaign asked ordinary Americans to mail in dimes. Millions did, funding care and research on an unprecedented scale.
+
+## Two vaccines
+
+**Jonas Salk** of the University of Pittsburgh developed an **inactivated (killed-virus) polio vaccine** given by injection. In 1954 it was tested in one of the largest medical trials in history, involving around 1.8 million American children, the "Polio Pioneers." On **April 12, 1955**, researchers announced the vaccine was safe and effective, and church bells rang across the country. Asked who owned the patent, Salk famously replied that there was none: "Could you patent the sun?" Weeks later, the **Cutter incident**, in which faulty batches containing live virus caused thousands of infections and paralyzed some children, led to much stricter federal vaccine regulation.
+
+**Albert Sabin** developed an **oral polio vaccine (OPV)** using weakened live virus, given as drops or on a sugar cube. Tested on millions in the Soviet Union and elsewhere during the Cold War, it was licensed in the US in the early 1960s. OPV is cheap, easy to give and blocks spread in the gut, making it ideal for mass campaigns. US cases fell to near zero; the last cases of wild polio originating in the US occurred in 1979.
+
+## The global eradication campaign
+
+In 1988 the World Health Assembly launched the **Global Polio Eradication Initiative (GPEI)**, led by WHO, Rotary International, UNICEF, the US CDC and others, later joined by the Gates Foundation. At the time, polio paralyzed an estimated 350,000 children a year in more than 125 countries. Since then, cases of wild polio have fallen by more than 99%. Of the three wild types, type 2 was declared eradicated in 2015 and type 3 in 2019. The Americas were certified free of wild polio in 1994 and Africa in 2020.
+
+## Where things stand (late 2026)
+
+As of late 2026, wild poliovirus type 1 still circulates only in **Pakistan and Afghanistan**, which together reported several dozen cases in 2026, with the virus also repeatedly detected in sewage samples. Conflict, insecurity, attacks on vaccinators, mistrust and the difficulty of reaching mobile populations have stalled the final push. A second challenge is **circulating vaccine-derived poliovirus**: in places with low vaccination rates, the weakened virus in the oral vaccine can, very rarely, spread from person to person and mutate back into a paralyzing form. Such outbreaks have appeared in parts of Africa, Asia and the Middle East, and even in New York State in 2022. Health agencies are responding with a newer, more genetically stable oral vaccine and with injected vaccine. Polio remains a WHO "public health emergency of international concern," a status it has held since 2014.
+
+If polio is eradicated, it will be only the second human disease ever wiped out, after smallpox in 1980.`,
+  keyPoints: [
+    "Polio paralyzes about 1 in 200 infected people; there is no cure, only prevention by vaccine.",
+    "Summer epidemics, iron lungs and FDR's March of Dimes defined the American polio era.",
+    "Salk's injected vaccine was declared safe and effective on April 12, 1955; Sabin's oral vaccine followed in the early 1960s.",
+    "The Global Polio Eradication Initiative (1988) has cut wild polio cases by more than 99%.",
+    "As of late 2026, wild polio survives only in Pakistan and Afghanistan; vaccine-derived outbreaks remain a challenge."
+  ],
+  questions: [
+    "Why did better sanitation paradoxically make polio epidemics worse in the early 1900s?",
+    "What are the advantages and risks of the oral vaccine compared with the injected one?",
+    "Why is the 'last mile' of eradicating a disease often the hardest?"
+  ]
+}
+
+});
