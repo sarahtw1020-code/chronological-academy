@@ -504,7 +504,7 @@ const ABYID = Object.fromEntries(AUTHORS.map(a => [a.id, a]));
 const authorKey = id => `author|${id}`;
 const shelfKey = (id, t) => `shelf|${id}|${t}`;
 const planKey = (id, n) => `astudy|${id}|w${n}`;
-const authorOf = person => AUTHORS.find(a => a.person === person);
+const authorOf = person => AUTHORS.find(a => a.person === person || (a.also || []).includes(person));
 const studiesFor = title => AUTHORS.filter(a => (a.works || []).some(w => w.title === title) || (a.bookshelf?.items || []).some(b => b.title === title));
 const paras = s => String(s || "").split(/\n\s*\n/).map(x => `<p>${esc(x.trim())}</p>`).join("");
 const bookLink = t => (COMPANIONS[t] || allBooks().some(b => b.title === t)) ? `<a href="${bookHref(t)}"><i>${esc(t)}</i></a>` : `<i>${esc(t)}</i>`;
@@ -518,7 +518,7 @@ function authorsPage() {
   return `<div class="kicker">${AUTHORS.length} author studies · ${nD} completed</div><h1 class="era">Author Studies</h1>
   <p class="lede muted">Get to know the great writers the way Rebecca Romney gets to know Jane Austen in <i>Jane Austen's Bookshelf</i>: what they read and loved, their life, every major book with a guide, the places to visit, and projects to get into the nitty-gritty.</p>
   <div class="auth-grid">${list.map(a => { const p = PBYID[a.person]; return `<a class="auth-card ${done[authorKey(a.id)] ? "done" : ""}" href="#/author/${enc(a.id)}">
-    <div class="auth-name">${esc(a.name)}</div><div class="muted">${p ? esc(lifespan(p)) : ""}${p?.region ? " · " + esc(p.region) : ""}</div>
+    <div class="auth-name">${esc(a.name)}</div><div class="muted">${(a.also || []).length ? esc(fmtYear(p?.born)) + "–" + esc(fmtYear(Math.max(...[a.person, ...a.also].map(x => PBYID[x]?.died || 0)))) : p ? esc(lifespan(p)) : ""}${p?.region ? " · " + esc(p.region) : ""}</div>
     <div class="desc">${esc(a.tagline || "")}</div><div class="mini" style="margin-top:8px"><i style="width:${authorPct(a)}%"></i></div>
     <div class="muted" style="font-size:12px">${(a.works || []).length} works · ${(a.bookshelf?.items || []).length} on their bookshelf${done[authorKey(a.id)] ? " · ✓ completed" : ""}</div></a>`; }).join("")}</div>`;
 }
@@ -530,7 +530,7 @@ function authorPage(id) {
   return `<article class="reader">
     <div class="kicker"><a href="#/authors" style="text-decoration:none">Author Study</a>${c ? ` · <a href="#/era/${c.id}" style="text-decoration:none">Era ${c.n} · ${esc(c.title)}</a>` : ""}</div>
     <h1 class="era" style="margin-bottom:4px">${esc(a.name)}</h1>
-    <p class="muted" style="margin-top:0">${p ? `${esc(lifespan(p))} · ${personLink(p)}'s profile` : ""}</p>
+    <p class="muted" style="margin-top:0">${(a.also || []).length ? [a.person, ...a.also].map(x => PBYID[x]).filter(Boolean).map(q => `${personLink(q)} (${esc(lifespan(q))})`).join(" · ") : p ? `${esc(lifespan(p))} · ${personLink(p)}'s profile` : ""}</p>
     <p class="lede">${esc(a.tagline || "")}</p>
     <div class="item ${done[key] ? "done" : ""}" style="margin:8px 0 18px">${check(key)}<div class="body"><span class="ttl">I've completed the ${esc(a.name)} author study</span> <span class="disc">${authorPct(a)}% of works and study weeks done</span></div></div>
     ${L("Why read " + esc(a.name.split(" ").slice(-1)[0]), a.why)}

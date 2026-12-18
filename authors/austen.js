@@ -104,7 +104,7 @@ addAuthors([{
     { author: "frances-burney", text: "The novelist Austen read most closely: she subscribed to Camilla, praised Cecilia and Camilla by name, and probably took the phrase 'pride and prejudice' from Cecilia." },
     { author: "samuel-johnson", text: "Her favourite prose moralist, according to her brother Henry; she called him 'my dear Dr Johnson'." },
     { author: "lord-byron", text: "She read The Corsair in 1814 and mentions Byron in Persuasion, where Captain Benwick and Anne discuss his poems." },
-    { author: "charlotte-bronte", text: "Brontë told G. H. Lewes in 1848 that Pride and Prejudice was like a carefully fenced, cultivated garden with no open country, the most famous dissent from Austen worship." },
+    { author: "brontes", text: "Brontë told G. H. Lewes in 1848 that Pride and Prejudice was like a carefully fenced, cultivated garden with no open country, the most famous dissent from Austen worship." },
     { author: "twain", text: "Mark Twain loudly claimed to detest Austen, joking in a letter that every time he read Pride and Prejudice he wanted to dig her up." }
   ],
   read_about: [
