@@ -69,5 +69,5 @@ addQuestions("classical", [
   { week: "8", q: "In the Roman Republic, the two chief magistrates elected each year were called:", a: "Consuls", wrong: ["Tribunes", "Censors", "Emperors"], explain: "Two consuls shared executive power for one year, a check against any single ruler." },
   { week: "8", q: "Spartacus, who led a great slave revolt from 73 to 71 BC, had been a:", a: "Gladiator", wrong: ["Senator", "Priest", "Merchant"], explain: "A Thracian gladiator, Spartacus escaped a training school at Capua and raised an army of the enslaved." },
   { week: "8", q: "In 49 BC Julius Caesar started a civil war by crossing which river with his army?", a: "The Rubicon", wrong: ["The Tiber", "The Euphrates", "The Danube"], explain: "Leading troops across the Rubicon into Italy was an act of rebellion against the Senate." },
-  { week: "8", q: "True or false: The Roman Republic formally ended when Octavian received the title Augustus in 27 BC.", a: "True", wrong: ["False"], explain: "Octavian kept republican forms but held supreme power; 27 BC is the traditional start of the Empire." }
+  { week: "8", q: "True or false: 27 BC, when Octavian received the title Augustus, is the traditional start date of the Roman Empire.", a: "True", wrong: ["False"], explain: "Octavian kept republican forms but held supreme power; 27 BC is the traditional start of the Empire." }
 ]);

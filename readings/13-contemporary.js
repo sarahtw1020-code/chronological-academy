@@ -800,7 +800,7 @@ Artemis is designed to land astronauts near the Moon's south pole, a region no h
 ## The missions
 
 - **Artemis I** (November–December 2022): an uncrewed test flight. Orion traveled around the Moon and returned safely, splashing down in the Pacific after about 25 days.
-- **Artemis II:** the first crewed flight, a journey around the Moon and back without landing. The crew are NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, the first non-American to travel toward the Moon. It was scheduled for 2026.
+- **Artemis II:** the first crewed flight, a journey around the Moon and back without landing. The crew are NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, the first non-American to travel toward the Moon. It launched on April 1, 2026, looped around the far side of the Moon, set a new record for the farthest humans have traveled from Earth, and splashed down in the Pacific on April 10.
 - **Artemis III:** the planned first crewed landing since Apollo 17, near the south pole.
 
 Schedules have slipped repeatedly because of technical challenges and cost, as is common with ambitious spaceflight. Check NASA's Artemis pages for the latest status of each mission.
@@ -816,7 +816,7 @@ Space exploration raises questions across the course's seminars. Is spending bil
 Artemis connects the beginning of this curriculum to its end: from the cosmological era, when the Moon formed from a giant impact, to a time when humans may live on it.`,
     keyPoints: [
       "Artemis aims to return humans to the Moon, near the south pole, as a step toward Mars.",
-      "Artemis I flew uncrewed around the Moon in 2022; Artemis II is the first crewed flight around the Moon.",
+      "Artemis I flew uncrewed around the Moon in 2022; Artemis II carried four astronauts around the Moon in April 2026.",
       "Key hardware: the SLS rocket, the Orion capsule, and commercial landers such as SpaceX's Starship.",
       "The program is international (Artemis Accords) and unfolds alongside Chinese and private lunar efforts."
     ],

@@ -156,7 +156,7 @@ In the late 1960s and 1970s, Cambridge paleontologist **Harry Whittington** and 
 ## A cast of characters
 
 - **Opabinia**: about the size of a finger, with five stalked eyes on its head and a long, flexible nozzle tipped with a grasping claw. When Whittington first presented it, the audience reportedly laughed.
-- **Anomalocaris**: a top predator up to about half a meter or more, with two spiny grasping appendages and a circular mouth. Its parts were originally described as three different animals: its appendages as a shrimp, its mouth as a jellyfish, and its body as a sponge.
+- **Anomalocaris**: a top predator with a body roughly 35–40 centimeters long (older estimates said a meter), with two spiny grasping appendages and a circular mouth. Its parts were originally described as three different animals: its appendages as a shrimp, its mouth as a jellyfish, and its body as a sponge.
 - **Hallucigenia**: a worm-like creature with spines and legs. At first it was reconstructed upside down, walking on its spines, with its head and tail confused. Later finds showed which way was up. It is now linked to velvet worms.
 - **Wiwaxia**: a slug-like animal covered in scales and spines.
 - **Marrella**: a small, lacy arthropod, the most common animal at the site.
