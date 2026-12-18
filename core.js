@@ -33,6 +33,8 @@ const EVENTS = [];
 function addEvents(list) { EVENTS.push(...list); }
 const COMPANIONS = {};
 function addCompanions(byTitle) { Object.assign(COMPANIONS, byTitle); }
+const AUTHORS = [];
+function addAuthors(list) { AUTHORS.push(...list); }
 
 // ── Interdisciplinary seminar classes ("tracks") ──────────────
 // Every lesson and book is tagged with tracks, so each track

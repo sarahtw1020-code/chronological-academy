@@ -349,7 +349,14 @@ COURSES.push({
     B("Anecdotes of the Late Samuel Johnson", "Hester Lynch Piozzi", "1786", ["lv","mm","ab"], "An intimate portrait of Samuel Johnson by his closest woman friend, five years before Boswell.", "deep"),
     B("Emmeline, the Orphan of the Castle", "Charlotte Smith", "1788", ["lv","ec","nb"], "Charlotte Smith's first novel of an independent heroine, mentioned in Austen's teenage writing.", "novel"),
     B("A Simple Story", "Elizabeth Inchbald", "1791", ["lv","mc","ff"], "A tense two-generation novel of passion and pride by the author of Lovers' Vows (the play in Mansfield Park).", "novel"),
-    B("The Mysteries of Udolpho", "Ann Radcliffe", "1794", ["ge","nb","mc"], "The bestselling Gothic novel that Catherine Morland devours in Northanger Abbey.", "novel")
+    B("The Mysteries of Udolpho", "Ann Radcliffe", "1794", ["ge","nb","mc"], "The bestselling Gothic novel that Catherine Morland devours in Northanger Abbey.", "novel"),
+    // ── Added works (author studies) ──
+    B("Richard III", "William Shakespeare", "c. 1593", ["ge","pj"], "A gleefully wicked usurper confides in the audience as he murders his way to the throne; Tudor history as thrilling propaganda.", "classic"),
+    B("The Merchant of Venice", "William Shakespeare", "c. 1597", ["ec","pj"], "A loan, a pound of flesh and Shylock: comedy, money and prejudice in Shakespeare's most uncomfortable play.", "classic"),
+    B("Much Ado About Nothing", "William Shakespeare", "c. 1599", ["lv","kn"], "Beatrice and Benedick's war of wit and a slander plot exposed by a bumbling constable; a comedy about eavesdropping and truth.", "classic"),
+    B("Henry V", "William Shakespeare", "1599", ["wp","pj"], "Agincourt, the band of brothers and the costs of war, with a Chorus that asks us to imagine it all on a wooden stage.", "classic"),
+    B("Julius Caesar", "William Shakespeare", "1599", ["pj","ff"], "Brutus, Cassius and Antony: political murder and the power of rhetoric, adapted closely from North's Plutarch.", "classic"),
+    B("Twelfth Night", "William Shakespeare", "c. 1601", ["lv","mc"], "Shipwrecked twins, a heroine in disguise and a mocked steward; Shakespeare's most bittersweet comedy.", "classic")
   ],
   materials: {
     documentaries: [

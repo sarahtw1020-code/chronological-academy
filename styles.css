@@ -236,3 +236,15 @@ ol.quiz { padding-left: 0; list-style: none; counter-reset: q; }
 .print-root .ptl-bible { color: #6b5a2e; }
 .print-root .pperson p { margin: 3pt 0; }
 .print-root .pperson h4 { margin-top: 4pt; }
+
+/* Author Studies */
+.auth-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 18px; }
+.auth-card { display: block; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; text-decoration: none; color: inherit; }
+.auth-card:hover { border-color: var(--ink); }
+.auth-card.done { border-color: var(--done); }
+.auth-name { font-size: 20px; font-weight: 600; }
+.auth-card .mini { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.auth-card .mini i { display: block; height: 100%; background: var(--done); }
+.print-root .pauthor { font-size: 8.6pt; line-height: 1.4; }
+.print-root .pauthor h3 { break-after: avoid; margin: 8pt 0 3pt; }
+.print-root .pauthor li, .print-root .pauthor p { margin: 2pt 0; }

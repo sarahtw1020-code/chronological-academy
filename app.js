@@ -59,6 +59,7 @@ function shell(route, content) {
         ${link("#/", "Home & Timeline", route.name === "home")}
         ${link("#/timeline", "Timeline of Everything", route.name === "timeline")}
         ${link("#/people", "People", route.name === "people" || route.name === "person")}
+        ${link("#/authors", "Author Studies", route.name === "authors" || route.name === "author")}
         ${link("#/tracks", "Seminar Classes", route.name === "tracks" || route.name === "track")}
         ${link("#/library", "Library", route.name === "library")}
         ${link("#/testing", "Testing", route.name === "testing" || route.name === "test")}
@@ -459,6 +460,7 @@ function personPage(id) {
     <p class="muted" style="margin-top:0">${esc(lifespan(p))} · ${esc(p.office || p.role)}</p>
     <p>${(p.tags || []).map(t => `<span class="kind">${esc(t)}</span>`).join(" ")}</p>
     <div class="item ${done[key] ? "done" : ""}" style="margin:8px 0 18px">${check(key)}<div class="body"><span class="ttl">I've gotten to know ${esc(p.name.split(" ")[0])}</span></div></div>
+    ${authorOf(p.id) ? `<div class="callout" style="margin-bottom:14px">📚 There's a full <a href="#/author/${enc(authorOf(p.id).id)}"><b>${esc(p.name)} Author Study</b></a>: their bookshelf, every major work, a study plan and projects.</div>` : ""}
     <p>${esc(p.bio)}</p>
     ${(p.facts || []).length ? `<h2>The nitty-gritty</h2><ul>${p.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
     ${p.project ? `<h2>Project</h2><div class="callout">${esc(p.project)}</div>` : ""}
@@ -482,6 +484,9 @@ function bookPage(title) {
     <h1 class="era" style="margin-bottom:4px"><i>${esc(title)}</i></h1>
     <p class="muted" style="margin-top:0">${auth ? personLink(auth) : esc(author)}${y !== null && y !== undefined ? " · " + esc(fmtYear(y)) : ""}${co?.setting ? " · Set in " + esc(co.setting) : ""}</p>
     ${b?.key ? `<div class="item ${done[b.key] ? "done" : ""}" style="margin:8px 0 18px">${check(b.key)}<div class="body"><span class="ttl">I've read this</span></div></div>` : ""}
+    ${(() => { const st = studiesFor(title), al = a => `<a href="#/author/${enc(a.id)}">${esc(a.name)}</a>`, and = xs => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1];
+      const own = st.filter(a => (a.works || []).some(w => w.title === title)), shelf = st.filter(a => !own.includes(a));
+      return (own.length ? `<p>📚 Part of the ${and(own.map(al))} Author Study.</p>` : "") + (shelf.length ? `<p>📖 On the bookshelf of ${and(shelf.map(al))}: a book they read and loved.</p>` : ""); })()}
     ${co ? `${L("What it's about", co.summary)}${L("When and why it was written", co.context)}
       ${(co.themes || []).length ? `<h2>Themes</h2><p>${co.themes.map(t => `<span class="chip">${esc(t)}</span>`).join(" ")}</p>` : ""}
       ${L("About the author", co.author_bio)}
@@ -492,6 +497,79 @@ function bookPage(title) {
     ${near.length ? `<h2>Meanwhile in the world</h2>${near.map(e => `<div class="tl-row tl-event"><div class="tl-y">${esc(fmtYear(e.y))}</div><div class="tl-i">◆</div><div class="tl-t">${esc(e.label)}</div></div>`).join("")}` : ""}
     <div class="row" style="margin-top:30px"><a class="btn ghost" href="#/library">← Library</a><a class="btn ghost" href="#/timeline">Timeline →</a></div>
   </article>`;
+}
+
+// ── Author Studies ────────────────────────────────────────
+const ABYID = Object.fromEntries(AUTHORS.map(a => [a.id, a]));
+const authorKey = id => `author|${id}`;
+const shelfKey = (id, t) => `shelf|${id}|${t}`;
+const planKey = (id, n) => `astudy|${id}|w${n}`;
+const authorOf = person => AUTHORS.find(a => a.person === person);
+const studiesFor = title => AUTHORS.filter(a => (a.works || []).some(w => w.title === title) || (a.bookshelf?.items || []).some(b => b.title === title));
+const paras = s => String(s || "").split(/\n\s*\n/).map(x => `<p>${esc(x.trim())}</p>`).join("");
+const bookLink = t => (COMPANIONS[t] || allBooks().some(b => b.title === t)) ? `<a href="${bookHref(t)}"><i>${esc(t)}</i></a>` : `<i>${esc(t)}</i>`;
+function authorPct(a) {
+  const keys = [...(a.works || []).map(w => allBooks().find(b => b.title === w.title)?.key).filter(Boolean), ...(a.study_plan || []).map(w => planKey(a.id, w.week))];
+  return keys.length ? Math.round(100 * keys.filter(k => done[k]).length / keys.length) : 0;
+}
+function authorsPage() {
+  const list = [...AUTHORS].sort((a, b) => (PBYID[a.person]?.born ?? 0) - (PBYID[b.person]?.born ?? 0));
+  const nD = AUTHORS.filter(a => done[authorKey(a.id)]).length;
+  return `<div class="kicker">${AUTHORS.length} author studies · ${nD} completed</div><h1 class="era">Author Studies</h1>
+  <p class="lede muted">Get to know the great writers the way Rebecca Romney gets to know Jane Austen in <i>Jane Austen's Bookshelf</i>: what they read and loved, their life, every major book with a guide, the places to visit, and projects to get into the nitty-gritty.</p>
+  <div class="auth-grid">${list.map(a => { const p = PBYID[a.person]; return `<a class="auth-card ${done[authorKey(a.id)] ? "done" : ""}" href="#/author/${enc(a.id)}">
+    <div class="auth-name">${esc(a.name)}</div><div class="muted">${p ? esc(lifespan(p)) : ""}${p?.region ? " · " + esc(p.region) : ""}</div>
+    <div class="desc">${esc(a.tagline || "")}</div><div class="mini" style="margin-top:8px"><i style="width:${authorPct(a)}%"></i></div>
+    <div class="muted" style="font-size:12px">${(a.works || []).length} works · ${(a.bookshelf?.items || []).length} on their bookshelf${done[authorKey(a.id)] ? " · ✓ completed" : ""}</div></a>`; }).join("")}</div>`;
+}
+function authorPage(id) {
+  const a = ABYID[id]; if (!a) return `<p class="empty">Author study not found. <a href="#/authors">All author studies</a></p>`;
+  const p = PBYID[a.person], c = CBYID[a.era], key = authorKey(a.id), sh = a.bookshelf || {};
+  const L = (h, v) => v ? `<h2>${h}</h2>${paras(v)}` : "";
+  const link = x => ABYID[x] ? `<a href="#/author/${enc(x)}">${esc(ABYID[x].name)}</a>` : PBYID[x] ? personLink(PBYID[x]) : esc(x);
+  return `<article class="reader">
+    <div class="kicker"><a href="#/authors" style="text-decoration:none">Author Study</a>${c ? ` · <a href="#/era/${c.id}" style="text-decoration:none">Era ${c.n} · ${esc(c.title)}</a>` : ""}</div>
+    <h1 class="era" style="margin-bottom:4px">${esc(a.name)}</h1>
+    <p class="muted" style="margin-top:0">${p ? `${esc(lifespan(p))} · ${personLink(p)}'s profile` : ""}</p>
+    <p class="lede">${esc(a.tagline || "")}</p>
+    <div class="item ${done[key] ? "done" : ""}" style="margin:8px 0 18px">${check(key)}<div class="body"><span class="ttl">I've completed the ${esc(a.name)} author study</span> <span class="disc">${authorPct(a)}% of works and study weeks done</span></div></div>
+    ${L("Why read " + esc(a.name.split(" ").slice(-1)[0]), a.why)}
+    ${a.start_here ? `<h2>Start here</h2><div class="callout">${paras(a.start_here)}</div>` : ""}
+    ${(a.study_plan || []).length ? `<h2>Study plan</h2>${a.study_plan.map(w => { const k = planKey(a.id, w.week); return `<div class="item ${done[k] ? "done" : ""}">${check(k)}<div class="body"><span class="ttl">Week ${esc(w.week)}: ${esc(w.read)}</span><div class="desc">${esc(w.do)}</div></div></div>`; }).join("")}` : ""}
+    ${(a.works || []).length ? `<h2>The works</h2>${a.works.map(w => { const b = allBooks().find(x => x.title === w.title); return `<div class="item ${b?.key && done[b.key] ? "done" : ""}">${b?.key ? check(b.key) : `<span style="width:18px;display:inline-block"></span>`}<div class="body">${bookLink(w.title)} <span class="disc">${esc(fmtYear(w.year))}</span>${COMPANIONS[w.title] ? ` <a class="chip" href="${bookHref(w.title)}">guide</a>` : ""}<div class="desc">${esc(w.note || "")}</div></div></div>`; }).join("")}` : ""}
+    ${(sh.items || []).length ? `<h2>${esc(a.name.split(" ").slice(-1)[0])}'s Bookshelf</h2>${paras(sh.intro)}${sh.source ? `<p class="muted"><b>Go deeper:</b> ${esc(sh.source)}</p>` : ""}
+      ${sh.items.map(b => { const k = shelfKey(a.id, b.title); return `<div class="item ${done[k] ? "done" : ""}">${check(k)}<div class="body">${bookLink(b.title)} <span class="disc">${esc(b.author || "")}${b.year !== undefined && b.year !== null ? " · " + esc(fmtYear(b.year)) : ""}</span><div class="desc">${esc(b.why || "")}</div>${b.evidence ? `<div class="desc muted" style="font-size:12px">How we know: ${esc(b.evidence)}</div>` : ""}</div></div>`; }).join("")}` : ""}
+    ${(a.life || []).length ? `<h2>Life, year by year</h2>${a.life.map(e => `<div class="tl-row tl-event"><div class="tl-y">${esc(fmtYear(e.y))}</div><div class="tl-i">◆</div><div class="tl-t">${esc(e.text)}</div></div>`).join("")}` : ""}
+    ${(a.nitty_gritty || []).length ? `<h2>The nitty-gritty</h2><ul>${a.nitty_gritty.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+    ${(a.myths || []).length ? `<h2>Myth check</h2>${a.myths.map(m => `<p><b>Myth:</b> ${esc(m.myth)}<br><b>Truth:</b> ${esc(m.truth)}</p>`).join("")}` : ""}
+    ${(a.projects || []).length ? `<h2>Projects</h2>${a.projects.map(x => `<div class="callout" style="margin-bottom:10px"><b>${esc(x.title)}</b><br>${esc(x.how)}</div>`).join("")}` : ""}
+    ${(a.places || []).length ? `<h2>Places to visit</h2><ul>${a.places.map(x => `<li><b>${esc(x.name)}</b>${x.where ? `, ${esc(x.where)}` : ""}: ${esc(x.why)}</li>`).join("")}</ul>` : ""}
+    ${(a.connections || []).length ? `<h2>In conversation with</h2><ul>${a.connections.map(x => `<li>${link(x.author)}: ${esc(x.text)}</li>`).join("")}</ul>` : ""}
+    ${(a.read_about || []).length ? `<h2>Read about them</h2><ul>${a.read_about.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${(a.watch || []).length ? `<h2>Watch and listen</h2><ul>${a.watch.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    <div class="row" style="margin-top:30px"><a class="btn ghost" href="#/authors">← All author studies</a>${p ? `<a class="btn ghost" href="#/person/${enc(p.id)}">${esc(p.name)}'s profile →</a>` : ""}</div>
+  </article>`;
+}
+function printAuthors() {
+  const list = [...AUTHORS].sort((a, b) => (PBYID[a.person]?.born ?? 0) - (PBYID[b.person]?.born ?? 0));
+  const P = v => paras(v);
+  return `<div class="print-root"><div class="no-print row" style="margin-bottom:20px"><button class="btn" onclick="print()">Print / Save as PDF</button><a class="btn ghost" href="#/authors">← Back to app</a></div>
+    <section class="pg cover"><div class="display">Author<br>Studies</div><p class="muted">Chronological Interdisciplinary Academy</p><p class="muted">${list.map(a => esc(a.name)).join(" · ")}</p></section>
+    ${list.map(a => { const p = PBYID[a.person], sh = a.bookshelf || {}; return `
+    <section class="pg divider"><div><h1>${esc(a.name)}</h1><p class="muted">${p ? esc(lifespan(p)) : ""}</p><p class="muted">${esc(a.tagline || "")}</p></div></section>
+    <section class="pg"><div class="pcols2 pauthor">
+      <h3>Why read them</h3>${P(a.why)}${a.start_here ? `<h3>Start here</h3>${P(a.start_here)}` : ""}
+      ${(a.study_plan || []).length ? `<h3>Study plan</h3><ol>${a.study_plan.map(w => `<li><b>${esc(w.read)}</b>: ${esc(w.do)}</li>`).join("")}</ol>` : ""}
+      <h3>The works</h3><ul>${(a.works || []).map(w => `<li><i>${esc(w.title)}</i> (${esc(fmtYear(w.year))}): ${esc(w.note || "")}</li>`).join("")}</ul>
+      <h3>Their bookshelf</h3>${P(sh.intro)}${sh.source ? `<p><b>Go deeper:</b> ${esc(sh.source)}</p>` : ""}<ul>${(sh.items || []).map(b => `<li><i>${esc(b.title)}</i>${b.author ? `, ${esc(b.author)}` : ""}: ${esc(b.why || "")}${b.evidence ? ` <span class="muted">(${esc(b.evidence)})</span>` : ""}</li>`).join("")}</ul>
+      <h3>Life, year by year</h3><ul>${(a.life || []).map(e => `<li><b>${esc(fmtYear(e.y))}</b> ${esc(e.text)}</li>`).join("")}</ul>
+      ${(a.nitty_gritty || []).length ? `<h3>The nitty-gritty</h3><ul>${a.nitty_gritty.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
+      ${(a.myths || []).length ? `<h3>Myth check</h3>${a.myths.map(m => `<p><b>Myth:</b> ${esc(m.myth)} <b>Truth:</b> ${esc(m.truth)}</p>`).join("")}` : ""}
+      ${(a.projects || []).length ? `<h3>Projects</h3>${a.projects.map(x => `<p><b>${esc(x.title)}.</b> ${esc(x.how)}</p>`).join("")}` : ""}
+      ${(a.places || []).length ? `<h3>Places to visit</h3><ul>${a.places.map(x => `<li><b>${esc(x.name)}</b>${x.where ? `, ${esc(x.where)}` : ""}: ${esc(x.why)}</li>`).join("")}</ul>` : ""}
+      ${(a.connections || []).length ? `<h3>In conversation with</h3><ul>${a.connections.map(x => `<li><b>${esc(ABYID[x.author]?.name || PBYID[x.author]?.name || x.author)}</b>: ${esc(x.text)}</li>`).join("")}</ul>` : ""}
+      ${(a.read_about || []).length ? `<h3>Read about them</h3><ul>${a.read_about.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    </div></section>`; }).join("")}</div>`;
 }
 
 // ── Search ─────────────────────────────────────────────────
@@ -514,6 +592,7 @@ function search(q) {
     (g.timeline || []).forEach(t => test(t.what, t.when) && hits.push([c, "Timeline", t.when, t.what, "study"]));
   });
   const extra = [];
+  AUTHORS.forEach(a => test(a.name, a.tagline, a.why) && extra.push(["Author Study", a.name, a.tagline, "#/author/" + enc(a.id)]));
   PEOPLE.forEach(p => test(p.name, p.role, p.bio, p.office, (p.facts || []).join(" ")) && extra.push(["Person · " + lifespan(p), p.name, p.office || p.role, "#/person/" + enc(p.id)]));
   Object.entries(COMPANIONS).forEach(([t, co]) => test(t, co.author, co.summary, (co.themes || []).join(" ")) && extra.push(["Book guide · " + fmtYear(co.year), t + " — " + co.author, co.summary, "#/book/" + enc(t)]));
   EVENTS.forEach(e => test(e.label) && extra.push(["Timeline · " + fmtYear(e.y), e.label, e.region || "", "#/timeline"]));
@@ -532,7 +611,7 @@ function progressPage() {
   <h2>Back up or move your progress</h2>
   <p class="muted">Your checkmarks and notes live in this browser. Download a backup now and then, or to move to another computer.</p>
   <div class="row"><button class="btn" id="export">Download backup</button><label class="btn ghost">Restore from backup<input type="file" id="import" accept=".json" hidden></label>
-  <a class="btn ghost" href="#/print">Printable curriculum (PDF)</a>${READ_ON ? `<a class="btn ghost" href="#/print-readings">Printable readings (PDF)</a>` : ""}<a class="btn ghost" href="#/print-timeline">Printable Timeline of Everything (PDF)</a></div>`;
+  <a class="btn ghost" href="#/print">Printable curriculum (PDF)</a>${READ_ON ? `<a class="btn ghost" href="#/print-readings">Printable readings (PDF)</a>` : ""}<a class="btn ghost" href="#/print-timeline">Printable Timeline of Everything (PDF)</a><a class="btn ghost" href="#/print-authors">Printable Author Studies (PDF)</a></div>`;
 }
 
 // ── Print layout (mirrors the Canva document structure) ───
@@ -792,6 +871,9 @@ function parse() {
   if (a === "library") return { name: "library" };
   if (a === "timeline") return { name: "timeline" };
   if (a === "people") return { name: "people" };
+  if (a === "authors") return { name: "authors" };
+  if (a === "author") return { name: "author", id: decodeURIComponent(b || "") };
+  if (a === "print-authors") return { name: "printAuthors" };
   if (a === "person") return { name: "person", id: decodeURIComponent(b || "") };
   if (a === "book") return { name: "book", title: decodeURIComponent(location.hash.slice(7)) };
   if (a === "testing") return { name: "testing" };
@@ -808,6 +890,7 @@ let lastRoute = "";
 function render(keepScroll) {
   const r = parse();
   if (r.name === "printReadings") { $app.innerHTML = printReadings(r.only); document.title = "Chronological Interdisciplinary Academy Readings"; return; }
+  if (r.name === "printAuthors") { $app.innerHTML = printAuthors(); document.title = "Author Studies"; return; }
   if (r.name === "printTimeline") { $app.innerHTML = printTimeline(); document.title = "The Timeline of Everything"; return; }
   if (r.name === "print") { $app.innerHTML = printLayout(r.only); document.title = "Chronological Interdisciplinary Academy Curriculum"; return; }
   if (r.name === "test" && (!session || session.hash !== location.hash)) { startTest(r.kind, r.a, r.b); if (session) session.hash = location.hash; }
@@ -815,6 +898,7 @@ function render(keepScroll) {
   const content = { home, tracks: tracksPage, library, progress: progressPage,
     testing: testingPage, test: testPage, timeline: timelinePage, people: peoplePage,
     person: () => personPage(r.id), book: () => bookPage(r.title),
+    authors: authorsPage, author: () => authorPage(r.id),
     era: () => era(c, r.tab), read: () => readerPage(c, r.wi, r.i), track: () => trackPage(TR[r.track]), search: () => search(r.q) }[r.name]();
   const y = scrollY;
   $app.innerHTML = shell(r, content);
