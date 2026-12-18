@@ -42,9 +42,9 @@ COURSES.push({
         R("Whale evolution", "BBC Earth Podcast")
       ],
       read: [
-        R("The Paleogene Period", "UCMP"),
-        R("The Evolution of Whales", "Smithsonian Ocean"),
-        R("The PETM", "NOAA Climate.gov")
+        R("The Paleogene Period", "UCMP (Paleocene Epoch)", "https://ucmp.berkeley.edu/tertiary/pal.html"),
+        R("The Evolution of Whales", "Smithsonian Ocean", "https://ocean.si.edu/through-time/evolution/whales-returned-sea"),
+        R("The PETM", "NOAA Climate.gov", "https://www.climate.gov/news-features/features/models-and-fossils-face-over-one-hottest-periods-earths-history")
       ],
       homework: [
         "Draw the whale evolution sequence and label what changed at each step.",
@@ -72,9 +72,9 @@ COURSES.push({
         R("Megafauna episodes", "Palaeocast")
       ],
       read: [
-        R("Ice Age Floods National Geologic Trail", "National Park Service"),
-        R("Milankovitch Cycles", "NASA Science"),
-        R("Columbian Mammoth: Washington's State Fossil", "Burke Museum")
+        R("Ice Age Floods National Geologic Trail", "National Park Service", "https://www.nps.gov/iafl/index.htm"),
+        R("Milankovitch Cycles", "NASA Science", "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/"),
+        R("Columbian Mammoth: Washington's State Fossil", "Burke Museum", "https://www.burkemuseum.org/news/diggin-south-lake-union-mammoth")
       ],
       homework: [
         "Map the path of the Missoula Floods across Washington.",
@@ -102,9 +102,9 @@ COURSES.push({
         R("Primate intelligence", "Big Picture Science")
       ],
       read: [
-        R("Chimpanzees", "Jane Goodall Institute"),
-        R("Primate Behavior", "Smithsonian National Museum of Natural History"),
-        R("Bonobos", "World Wildlife Fund")
+        R("Chimpanzees", "Jane Goodall Institute", "https://janegoodall.org/chimpanzees/fast-facts"),
+        R("Primate Behavior", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/behavior/primate-behavior"),
+        R("Bonobos", "World Wildlife Fund", "https://www.worldwildlife.org/species/bonobo/")
       ],
       homework: [
         "Observe an animal (pet, bird, squirrel, or zoo primate) for 30 minutes and keep a field journal like Goodall.",
@@ -132,9 +132,9 @@ COURSES.push({
         R("Lucy and Donald Johanson", "Big Picture Science")
       ],
       read: [
-        R("What Does It Mean to Be Human?", "Smithsonian Human Origins Program"),
-        R("Lucy's Story", "Institute of Human Origins, Arizona State University"),
-        R("Laetoli Footprints", "Smithsonian Human Origins Program")
+        R("What Does It Mean to Be Human?", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/"),
+        R("Lucy's Story", "Institute of Human Origins, Arizona State University", "https://iho.asu.edu/node/15"),
+        R("Laetoli Footprints", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails")
       ],
       homework: [
         "Make a footprint trail in sand or wet paint and analyze stride length like the Laetoli team.",
@@ -162,9 +162,9 @@ COURSES.push({
         R("Richard Wrangham on cooking", "Big Picture Science")
       ],
       read: [
-        R("Homo erectus", "Smithsonian Human Origins Program"),
-        R("Early Fire Use", "Smithsonian Human Origins Program"),
-        R("Hobbes and Rousseau on Human Nature", "Stanford Encyclopedia of Philosophy (social contract entries)")
+        R("Homo erectus", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus"),
+        R("Early Fire Use", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/behavior/hearths-shelters"),
+        R("Hobbes and Rousseau on Human Nature", "Stanford Encyclopedia of Philosophy (social contract entries)", "https://plato.stanford.edu/entries/contractarianism/")
       ],
       homework: [
         "Hold a debate with yourself: Hobbes vs Rousseau on human nature. Write both opening statements.",
@@ -192,9 +192,9 @@ COURSES.push({
         R("Ancient DNA", "Science Vs / Big Picture Science")
       ],
       read: [
-        R("Homo sapiens", "Smithsonian Human Origins Program"),
-        R("Neanderthals", "Natural History Museum, London"),
-        R("The Nobel Prize in Physiology or Medicine 2022 (popular summary)", "NobelPrize.org")
+        R("Homo sapiens", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"),
+        R("Neanderthals", "Natural History Museum, London", "https://www.nhm.ac.uk/discover/who-were-the-neanderthals.html"),
+        R("The Nobel Prize in Physiology or Medicine 2022 (popular summary)", "NobelPrize.org", "https://www.nobelprize.org/prizes/medicine/2022/press-release/")
       ],
       homework: [
         "Create a human family 'bush' chart showing which species overlapped in time.",

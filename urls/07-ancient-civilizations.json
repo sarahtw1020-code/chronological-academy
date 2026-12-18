@@ -1,0 +1,92 @@
+{
+  "Sumer": {
+    "url": "https://www.worldhistory.org/sumer/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Cuneiform": {
+    "url": "https://www.worldhistory.org/cuneiform/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Mesopotamia": {
+    "url": "https://www.khanacademy.org/humanities/world-history/ancient-medieval/early-civilizations/a/mesopotamia-article",
+    "src": "Khan Academy",
+    "status": 200
+  },
+  "The Epic of Gilgamesh": {
+    "url": "https://www.worldhistory.org/gilgamesh/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Enuma Elish": {
+    "url": "https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Code of Hammurabi": {
+    "url": "https://www.worldhistory.org/Code_of_Hammurabi/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Code of Hammurabi (translation)": {
+    "url": "https://avalon.law.yale.edu/ancient/hamframe.asp",
+    "src": "Avalon Project, Yale Law School",
+    "status": 200
+  },
+  "Ancient Egypt": {
+    "url": "https://www.worldhistory.org/egypt/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Ma'at": {
+    "url": "https://www.worldhistory.org/Ma'at/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Ancient Egyptian Art": {
+    "url": "https://www.metmuseum.org/toah/ht/02/afe.html",
+    "src": "Metropolitan Museum Heilbrunn Timeline (Egypt, 8000–2000 B.C.)",
+    "status": "403-bot-block"
+  },
+  "Indus Valley Civilization": {
+    "url": "https://www.worldhistory.org/Indus_Valley_Civilization/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Shang Dynasty": {
+    "url": "https://www.worldhistory.org/Shang_Dynasty/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Mandate of Heaven": {
+    "url": "https://www.worldhistory.org/Mandate_of_Heaven/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Zoroastrianism": {
+    "url": "https://www.worldhistory.org/zoroastrianism/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Vedic Period": {
+    "url": "https://www.worldhistory.org/The_Vedas/",
+    "src": "World History Encyclopedia (The Vedas)",
+    "status": "403-bot-block"
+  },
+  "Ancient Israel": {
+    "url": "https://www.worldhistory.org/Kingdom_of_Israel/",
+    "src": "World History Encyclopedia (Kingdom of Israel)",
+    "status": "403-bot-block"
+  },
+  "Bronze Age Collapse": {
+    "url": "https://www.worldhistory.org/Bronze_Age_Collapse/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Sea Peoples": {
+    "url": "https://www.worldhistory.org/Sea_Peoples/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  }
+}

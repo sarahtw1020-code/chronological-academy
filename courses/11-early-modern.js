@@ -40,9 +40,9 @@ COURSES.push({
         R("The Printing Revolution", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Renaissance", "World History Encyclopedia"),
-        R("Pico della Mirandola, Oration on the Dignity of Man (excerpt)", "Primary source"),
-        R("Italian Renaissance Learning Resources", "National Gallery of Art")
+        R("Renaissance", "World History Encyclopedia", "https://www.worldhistory.org/Renaissance_Humanism/"),
+        R("Pico della Mirandola, Oration on the Dignity of Man (excerpt)", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/pico-della-mirandola/"),
+        R("Italian Renaissance Learning Resources", "National Gallery of Art", "https://www.nga.gov/educational-resources/italian-renaissance-learning-resources")
       ],
       homework: [
         "Draw a room using one-point perspective, as Brunelleschi taught.",
@@ -70,8 +70,8 @@ COURSES.push({
         R("Elizabeth I", "The Rest Is History")
       ],
       read: [
-        R("Niccolò Machiavelli", "Stanford Encyclopedia of Philosophy"),
-        R("Thomas More", "Encyclopaedia Britannica")
+        R("Niccolò Machiavelli", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/machiavelli/"),
+        R("Thomas More", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/thomas-more/")
       ],
       homework: [
         "Write a memo of advice from Machiavelli to a modern leader, then a rebuttal from Erasmus.",
@@ -100,9 +100,9 @@ COURSES.push({
         R("Witch Trials", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Protestant Reformation", "World History Encyclopedia"),
-        R("Martin Luther's 95 Theses (text)", "Primary source"),
-        R("Baroque Art", "The Met Heilbrunn Timeline of Art History")
+        R("Protestant Reformation", "World History Encyclopedia", "https://www.worldhistory.org/Protestant_Reformation/"),
+        R("Martin Luther's 95 Theses (text)", "Project Gutenberg", "https://www.gutenberg.org/ebooks/274"),
+        R("Baroque Art", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/baroque-rome")
       ],
       homework: [
         "Write your own 'theses' (five of them) against something you think is wrong today.",
@@ -132,9 +132,9 @@ COURSES.push({
         R("1619", "The New York Times (podcast)")
       ],
       read: [
-        R("Slave Voyages database (Trans-Atlantic Slave Trade Database)", "Emory University"),
-        R("Columbian Exchange", "World History Encyclopedia"),
-        R("Bartolomé de las Casas", "Encyclopaedia Britannica")
+        R("Slave Voyages database (Trans-Atlantic Slave Trade Database)", "Emory University", "https://www.slavevoyages.org/"),
+        R("Columbian Exchange", "World History Encyclopedia", "https://www.worldhistory.org/Columbian_Exchange/"),
+        R("Bartolomé de las Casas", "World History Encyclopedia", "https://www.worldhistory.org/Bartolome_de_las_Casas/")
       ],
       homework: [
         "Make a Columbian Exchange map with 10 arrows each way across the Atlantic.",
@@ -164,8 +164,8 @@ COURSES.push({
         R("Shakespeare Unlimited", "Folger Shakespeare Library (podcast)")
       ],
       read: [
-        R("Folger Shakespeare (free texts)", "Folger Shakespeare Library"),
-        R("John Milton's Paradise Lost (Dartmouth Milton Reading Room)", "Dartmouth College")
+        R("Folger Shakespeare (free texts)", "Folger Shakespeare Library", "https://www.folger.edu/explore/shakespeares-works/"),
+        R("John Milton's Paradise Lost (Dartmouth Milton Reading Room)", "Dartmouth College", "https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml")
       ],
       homework: [
         "Memorize and perform one soliloquy ('To be or not to be' or 'Is this a dagger').",
@@ -195,9 +195,9 @@ COURSES.push({
         R("Newton's Principia", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Galileo Galilei", "Stanford Encyclopedia of Philosophy"),
-        R("Scientific Revolution", "Encyclopaedia Britannica"),
-        R("Isaac Newton", "Stanford Encyclopedia of Philosophy")
+        R("Galileo Galilei", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/galileo/"),
+        R("Scientific Revolution", "World History Encyclopedia", "https://www.worldhistory.org/Scientific_Revolution/"),
+        R("Isaac Newton", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/newton/")
       ],
       homework: [
         "Repeat Galileo's ramp experiment: roll balls of different weights and time them.",
@@ -228,9 +228,9 @@ COURSES.push({
         R("The Scottish Enlightenment", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Immanuel Kant, 'What Is Enlightenment?' (1784)", "Primary source"),
-        R("John Locke", "Stanford Encyclopedia of Philosophy"),
-        R("Enlightenment", "Stanford Encyclopedia of Philosophy")
+        R("Immanuel Kant, 'What Is Enlightenment?' (1784)", "Marxists Internet Archive (full text)", "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm"),
+        R("John Locke", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/locke/"),
+        R("Enlightenment", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/enlightenment/")
       ],
       homework: [
         "Stage a debate in writing: Hobbes vs Locke vs Rousseau on human nature.",
@@ -260,9 +260,9 @@ COURSES.push({
         R("Toussaint Louverture", "The Rest Is History")
       ],
       read: [
-        R("Declaration of Independence (text)", "National Archives"),
-        R("Declaration of the Rights of Man and of the Citizen", "Avalon Project (Yale Law School)"),
-        R("Federalist No. 10 and No. 51", "Library of Congress / Avalon Project")
+        R("Declaration of Independence (text)", "National Archives", "https://www.archives.gov/founding-docs/declaration-transcript"),
+        R("Declaration of the Rights of Man and of the Citizen", "Avalon Project (Yale Law School)", "https://avalon.law.yale.edu/18th_century/rightsof.asp"),
+        R("Federalist No. 10 and No. 51", "Library of Congress", "https://guides.loc.gov/federalist-papers/full-text")
       ],
       homework: [
         "Write your own Declaration of Rights (10 articles), then list who your version might leave out.",

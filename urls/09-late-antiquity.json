@@ -1,0 +1,107 @@
+{
+  "Roman Empire": {
+    "url": "https://www.worldhistory.org/Roman_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Augustus": {
+    "url": "https://www.worldhistory.org/augustus/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Pompeii": {
+    "url": "https://www.worldhistory.org/pompeii/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Stoicism": {
+    "url": "https://plato.stanford.edu/entries/stoicism/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Marcus Aurelius": {
+    "url": "https://www.worldhistory.org/Marcus_Aurelius/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Epictetus": {
+    "url": "https://iep.utm.edu/epictetu/",
+    "src": "Internet Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Jesus Christ": {
+    "url": "https://www.worldhistory.org/Jesus_Christ/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Early Christianity": {
+    "url": "https://www.worldhistory.org/article/1205/early-christianity/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Dead Sea Scrolls": {
+    "url": "https://www.deadseascrolls.org.il/",
+    "src": "Israel Antiquities Authority Digital Library",
+    "status": 200
+  },
+  "Constantine I": {
+    "url": "https://www.worldhistory.org/Constantine_I/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Edict of Milan": {
+    "url": "https://sourcebooks.fordham.edu/source/edict-milan.asp",
+    "src": "Fordham Internet History Sourcebooks",
+    "status": 200
+  },
+  "Hypatia of Alexandria": {
+    "url": "https://www.worldhistory.org/Hypatia_of_Alexandria/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Saint Augustine": {
+    "url": "https://plato.stanford.edu/entries/augustine/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "The Problem of Evil": {
+    "url": "https://iep.utm.edu/evil-log/",
+    "src": "Internet Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Manichaeism": {
+    "url": "https://www.iranicaonline.org/articles/manicheism-1-general-survey/",
+    "src": "Encyclopaedia Iranica",
+    "status": 200
+  },
+  "Han Dynasty": {
+    "url": "https://www.worldhistory.org/Han_Dynasty/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Gupta Empire": {
+    "url": "https://www.worldhistory.org/Gupta_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Silk Road": {
+    "url": "https://www.worldhistory.org/Silk_Road/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Fall of the Western Roman Empire": {
+    "url": "https://www.worldhistory.org/article/835/fall-of-the-western-roman-empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Byzantine Empire": {
+    "url": "https://www.worldhistory.org/Byzantine_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Boethius": {
+    "url": "https://plato.stanford.edu/entries/boethius/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  }
+}

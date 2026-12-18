@@ -1,0 +1,92 @@
+{
+  "The Paleogene Period": {
+    "url": "https://ucmp.berkeley.edu/tertiary/pal.html",
+    "src": "UCMP (Paleocene Epoch)",
+    "status": 200
+  },
+  "The Evolution of Whales": {
+    "url": "https://ocean.si.edu/through-time/evolution/whales-returned-sea",
+    "src": "Smithsonian Ocean",
+    "status": "403-bot-block"
+  },
+  "The PETM": {
+    "url": "https://www.climate.gov/news-features/features/models-and-fossils-face-over-one-hottest-periods-earths-history",
+    "src": "NOAA Climate.gov",
+    "status": 200
+  },
+  "Ice Age Floods National Geologic Trail": {
+    "url": "https://www.nps.gov/iafl/index.htm",
+    "src": "National Park Service",
+    "status": 200
+  },
+  "Milankovitch Cycles": {
+    "url": "https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/",
+    "src": "NASA Science",
+    "status": 200
+  },
+  "Columbian Mammoth: Washington's State Fossil": {
+    "url": "https://www.burkemuseum.org/news/diggin-south-lake-union-mammoth",
+    "src": "Burke Museum",
+    "status": 200
+  },
+  "Chimpanzees": {
+    "url": "https://janegoodall.org/chimpanzees/fast-facts",
+    "src": "Jane Goodall Institute",
+    "status": "403-bot-block"
+  },
+  "Primate Behavior": {
+    "url": "https://humanorigins.si.edu/evidence/behavior/primate-behavior",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Bonobos": {
+    "url": "https://www.worldwildlife.org/species/bonobo/",
+    "src": "World Wildlife Fund",
+    "status": "403-bot-block"
+  },
+  "What Does It Mean to Be Human?": {
+    "url": "https://humanorigins.si.edu/",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Lucy's Story": {
+    "url": "https://iho.asu.edu/node/15",
+    "src": "Institute of Human Origins, Arizona State University",
+    "status": 200
+  },
+  "Laetoli Footprints": {
+    "url": "https://humanorigins.si.edu/evidence/behavior/footprints/laetoli-footprint-trails",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Homo erectus": {
+    "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Early Fire Use": {
+    "url": "https://humanorigins.si.edu/evidence/behavior/hearths-shelters",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Hobbes and Rousseau on Human Nature": {
+    "url": "https://plato.stanford.edu/entries/contractarianism/",
+    "src": "Stanford Encyclopedia of Philosophy (social contract entries)",
+    "status": 200
+  },
+  "Homo sapiens": {
+    "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Neanderthals": {
+    "url": "https://www.nhm.ac.uk/discover/who-were-the-neanderthals.html",
+    "src": "Natural History Museum, London",
+    "status": 200
+  },
+  "The Nobel Prize in Physiology or Medicine 2022 (popular summary)": {
+    "url": "https://www.nobelprize.org/prizes/medicine/2022/press-release/",
+    "src": "NobelPrize.org",
+    "status": 200
+  }
+}

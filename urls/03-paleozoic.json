@@ -1,0 +1,92 @@
+{
+ "Understanding Evolution": {
+  "url": "https://evolution.berkeley.edu/",
+  "src": "University of California Museum of Paleontology (UCMP)",
+  "status": 200
+ },
+ "How Do Fossils Form?": {
+  "url": "https://naturalhistory.si.edu/education/teaching-resources/paleontology/fossilization-how-fossils-form",
+  "src": "Smithsonian National Museum of Natural History",
+  "status": "403-bot-block"
+ },
+ "The Geologic Time Scale": {
+  "url": "https://pubs.usgs.gov/fs/2010/3059/",
+  "src": "USGS",
+  "status": 200
+ },
+ "The Burgess Shale": {
+  "url": "https://burgess-shale.rom.on.ca/",
+  "src": "Royal Ontario Museum",
+  "status": 200
+ },
+ "The Cambrian Explosion": {
+  "url": "https://naturalhistory.si.edu/education/teaching-resources/paleontology/cambrian-explosion-life-paleontologist-karma-nanglu",
+  "src": "Smithsonian National Museum of Natural History",
+  "status": "403-bot-block"
+ },
+ "Trilobites": {
+  "url": "https://www.amnh.org/research/paleontology/collections/fossil-invertebrate-collection/trilobite-website/introduction-to-trilobites",
+  "src": "American Museum of Natural History",
+  "status": "403-bot-block"
+ },
+ "The Ordovician Period": {
+  "url": "https://ucmp.berkeley.edu/ordovician/ordovician.php",
+  "src": "UCMP",
+  "status": 200
+ },
+ "The Silurian Period": {
+  "url": "https://ucmp.berkeley.edu/silurian/silurian.php",
+  "src": "UCMP",
+  "status": 200
+ },
+ "How Plants Colonized Land": {
+  "url": "https://www.bbg.org/article/great_moments_in_plant_evolution_plants_invade_the_land",
+  "src": "Brooklyn Botanic Garden",
+  "status": 200
+ },
+ "Tiktaalik roseae": {
+  "url": "https://shubinlab.uchicago.edu/research-2-2/",
+  "src": "University of Chicago",
+  "status": 200
+ },
+ "The Devonian Period": {
+  "url": "https://ucmp.berkeley.edu/devonian/devonian.php",
+  "src": "UCMP",
+  "status": 200
+ },
+ "What Was the First Tree?": {
+  "url": "https://www.smithsonianmag.com/science-nature/385-million-year-old-fossils-reveal-worlds-oldest-forest-had-modern-tree-roots-180973810/",
+  "src": "Smithsonian Magazine",
+  "status": 200
+ },
+ "The Carboniferous Period": {
+  "url": "https://ucmp.berkeley.edu/carboniferous/carboniferous.php",
+  "src": "UCMP",
+  "status": 200
+ },
+ "How Coal Is Formed": {
+  "url": "https://www.usgs.gov/faqs/what-coal",
+  "src": "USGS",
+  "status": 200
+ },
+ "Why Were Prehistoric Insects So Big?": {
+  "url": "https://www.smithsonianmag.com/science-nature/the-history-of-air-21082166/",
+  "src": "Smithsonian Magazine",
+  "status": 200
+ },
+ "The Great Dying": {
+  "url": "https://science.nasa.gov/science-research/earth-science/the-great-dying/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "The Permian Period": {
+  "url": "https://ucmp.berkeley.edu/permian/permian.php",
+  "src": "UCMP",
+  "status": 200
+ },
+ "Mass Extinctions": {
+  "url": "https://www.nationalgeographic.com/science/article/mass-extinction",
+  "src": "National Geographic",
+  "status": 200
+ }
+}

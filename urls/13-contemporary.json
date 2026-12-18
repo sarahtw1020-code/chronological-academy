@@ -1,0 +1,117 @@
+{
+  "The 9/11 Commission Report (executive summary)": {
+    "url": "https://govinfo.library.unt.edu/911/report/911Report_Exec.htm",
+    "src": "National Commission on Terrorist Attacks (UNT archive)",
+    "status": 200
+  },
+  "Globalization": {
+    "url": "https://ourworldindata.org/trade-and-globalization",
+    "src": "Our World in Data",
+    "status": 200
+  },
+  "Torture": {
+    "url": "https://plato.stanford.edu/entries/torture/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Tim Berners-Lee's original WWW proposal (1989)": {
+    "url": "https://www.w3.org/History/1989/proposal.html",
+    "src": "W3C",
+    "status": 200
+  },
+  "Internet use statistics": {
+    "url": "https://www.pewresearch.org/internet/fact-sheet/internet-broadband/",
+    "src": "Pew Research Center",
+    "status": 200
+  },
+  "Neil Postman, Amusing Ourselves to Death (foreword)": {
+    "url": "https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death",
+    "src": "Wikipedia",
+    "status": 200
+  },
+  "Climate Change: How Do We Know?": {
+    "url": "https://science.nasa.gov/climate-change/evidence/",
+    "src": "NASA Science",
+    "status": 200
+  },
+  "IPCC Sixth Assessment Report: Summary for Policymakers": {
+    "url": "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf",
+    "src": "IPCC",
+    "status": 200
+  },
+  "CO2 and Greenhouse Gas Emissions": {
+    "url": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions",
+    "src": "Our World in Data",
+    "status": 200
+  },
+  "Human Genome Project fact sheet": {
+    "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project",
+    "src": "National Human Genome Research Institute",
+    "status": 200
+  },
+  "CRISPR": {
+    "url": "https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr",
+    "src": "Broad Institute",
+    "status": "403-bot-block"
+  },
+  "COVID-19 data explorer": {
+    "url": "https://ourworldindata.org/grapher/covid",
+    "src": "Our World in Data",
+    "status": 200
+  },
+  "Alan Turing, 'Computing Machinery and Intelligence' (1950)": {
+    "url": "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Mind-1950-TURING-433-60.pdf",
+    "src": "Mind (1950), scan of original article",
+    "status": 200
+  },
+  "The Chinese Room Argument": {
+    "url": "https://plato.stanford.edu/entries/chinese-room/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Ethics of Artificial Intelligence and Robotics": {
+    "url": "https://plato.stanford.edu/entries/ethics-ai/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Moral Foundations questionnaire": {
+    "url": "https://moralfoundations.org/questionnaires/",
+    "src": "MoralFoundations.org",
+    "status": "403-bot-block"
+  },
+  "Global inequality": {
+    "url": "https://ourworldindata.org/economic-inequality",
+    "src": "Our World in Data",
+    "status": 200
+  },
+  "Cognitive biases overview": {
+    "url": "https://www.simplypsychology.org/cognitive-bias.html",
+    "src": "Simply Psychology",
+    "status": 200
+  },
+  "Ursula K. Le Guin, 'The Ones Who Walk Away from Omelas'": {
+    "url": "https://www.ursulakleguin.com/biography",
+    "src": "Ursula K. Le Guin official site",
+    "status": 200
+  },
+  "Artemis program": {
+    "url": "https://www.nasa.gov/humans-in-space/artemis/",
+    "src": "NASA",
+    "status": 200
+  },
+  "Existential Risk": {
+    "url": "https://futureoflife.org/",
+    "src": "Future of Life Institute",
+    "status": 200
+  },
+  "Carl Sagan, 'Pale Blue Dot' passage (1994)": {
+    "url": "https://www.planetary.org/worlds/pale-blue-dot",
+    "src": "The Planetary Society",
+    "status": 200
+  },
+  "Your own notes and journal from all 13 eras": {
+    "url": null,
+    "src": "Your Academy notebook",
+    "status": null
+  }
+}

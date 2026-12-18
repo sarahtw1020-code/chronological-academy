@@ -15,6 +15,14 @@ const SHOW_READINGS = true;
 const READINGS = {};               // READINGS[courseId][articleTitle] = { minutes, body, keyPoints, questions }
 function addReadings(courseId, byTitle) { READINGS[courseId] = Object.assign(READINGS[courseId] || {}, byTitle); }
 
+// ── Quiz question banks (/quizzes, one file per era) ─────────
+// addQuestions(courseId, [{ week, q, a, wrong: [..], explain }])
+// The Testing tab mixes these with questions generated from each
+// era's vocabulary, concepts, people, books and timelines, so every
+// quiz and exam is a fresh random set.
+const QUESTIONS = {};
+function addQuestions(courseId, list) { QUESTIONS[courseId] = (QUESTIONS[courseId] || []).concat(list); }
+
 // ── Interdisciplinary seminar classes ("tracks") ──────────────
 // Every lesson and book is tagged with tracks, so each track
 // becomes its own class you can follow straight through history.

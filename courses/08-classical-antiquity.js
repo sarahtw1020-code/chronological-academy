@@ -32,7 +32,7 @@ COURSES.push({
       ],
       watch: [R("The Iliad", "Overly Sarcastic Productions"), R("The Odyssey", "Crash Course Literature"), R("The Ancient Olympics", "TED-Ed"), R("Why Should You Read the Iliad?", "TED-Ed")],
       listen: [R("The Iliad", "In Our Time (BBC)"), R("Homer's Odyssey", "In Our Time (BBC)"), R("The Trojan War", "The Ancients (History Hit)")],
-      read: [R("Homer", "World History Encyclopedia"), R("Ancient Olympic Games", "World History Encyclopedia"), R("Greek Mythology", "Theoi Project")],
+      read: [R("Homer", "World History Encyclopedia", "https://www.worldhistory.org/homer/"), R("Ancient Olympic Games", "World History Encyclopedia", "https://www.worldhistory.org/Olympic_Games/"), R("Greek Mythology", "Theoi Project", "https://www.theoi.com/greek-mythology/greek-gods.html")],
       homework: ["Read the Iliad, Books 1, 6, 9, 22 and 24 (Fagles, Lombardo or Emily Wilson translation)", "Begin book of choice under course material", "Read book of choice"]
     },
     {
@@ -46,7 +46,7 @@ COURSES.push({
       ],
       watch: [R("The Persians & Greeks", "Crash Course World History #5"), R("Wars of the Ancient Greeks", "Crash Course"), R("Battle of Thermopylae", "Kings and Generals"), R("Athenian Democracy", "TED-Ed")],
       listen: [R("Herodotus", "In Our Time (BBC)"), R("The History of Ancient Greece Podcast", "Ryan Stitt"), R("Thermopylae", "The Rest Is History")],
-      read: [R("Achaemenid Empire", "World History Encyclopedia"), R("Athenian Democracy", "World History Encyclopedia"), R("The Melian Dialogue (Book 5)", "Thucydides, History of the Peloponnesian War")],
+      read: [R("Achaemenid Empire", "World History Encyclopedia", "https://www.worldhistory.org/Achaemenid_Empire/"), R("Athenian Democracy", "World History Encyclopedia", "https://www.worldhistory.org/Athenian_Democracy/"), R("The Melian Dialogue (Book 5)", "Thucydides, History of the Peloponnesian War (Internet Classics Archive)", "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html")],
       homework: ["Read Pericles' Funeral Oration and the Melian Dialogue", "Read book of choice"]
     },
     {
@@ -60,7 +60,7 @@ COURSES.push({
       ],
       watch: [R("Greek Tragedy", "Crash Course Theater #2"), R("Oedipus", "Crash Course Theater"), R("Antigone", "Overly Sarcastic Productions"), R("The Oresteia", "Crash Course Theater")],
       listen: [R("Greek Tragedy", "In Our Time (BBC)"), R("Sophocles' Oedipus", "The Partially Examined Life")],
-      read: [R("Greek Tragedy", "World History Encyclopedia"), R("Poetics (selections)", "Aristotle")],
+      read: [R("Greek Tragedy", "World History Encyclopedia", "https://www.worldhistory.org/Greek_Tragedy/"), R("Poetics (selections)", "Aristotle (Internet Classics Archive)", "https://classics.mit.edu/Aristotle/poetics.html")],
       homework: ["Read Oedipus Rex and Antigone", "Write: is Antigone a hero or a fanatic? Is Creon a villain?", "Read book of choice"]
     },
     {
@@ -74,7 +74,7 @@ COURSES.push({
       ],
       watch: [R("Plato & Aristotle", "Crash Course Philosophy / History"), R("Plato's Allegory of the Cave", "TED-Ed"), R("Socrates", "The School of Life"), R("Aristotle's Ethics", "The School of Life")],
       listen: [R("Socrates (Episodes 2–4)", "Philosophize This!"), R("Plato's Republic", "In Our Time (BBC)"), R("Aristotle's Ethics", "The Partially Examined Life")],
-      read: [R("Socrates", "Stanford Encyclopedia of Philosophy"), R("Plato", "World History Encyclopedia"), R("Aristotle's Ethics", "Stanford Encyclopedia of Philosophy")],
+      read: [R("Socrates", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/socrates/"), R("Plato", "World History Encyclopedia", "https://www.worldhistory.org/plato/"), R("Aristotle's Ethics", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/aristotle-ethics/")],
       homework: ["Read Plato's Apology and the Ring of Gyges passage (Republic Book 2)", "Write your honest answer: what would you do with invisibility?", "Read book of choice"]
     },
     {
@@ -88,7 +88,7 @@ COURSES.push({
       ],
       watch: [R("Alexander the Great", "Crash Course World History #8"), R("Eratosthenes Measures the Earth", "Carl Sagan, Cosmos"), R("Archimedes", "TED-Ed"), R("The Antikythera Mechanism", "Smithsonian / Nature video")],
       listen: [R("Pythagoras", "In Our Time (BBC)"), R("Epicureanism", "Philosophize This!"), R("Alexander the Great", "The Rest Is History")],
-      read: [R("Hellenistic Period", "World History Encyclopedia"), R("Library of Alexandria", "World History Encyclopedia"), R("Epicurus", "Stanford Encyclopedia of Philosophy")],
+      read: [R("Hellenistic Period", "World History Encyclopedia", "https://www.worldhistory.org/Hellenistic_Period/"), R("Library of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Library_of_Alexandria/"), R("Epicurus", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/epicurus/")],
       homework: ["Repeat Eratosthenes' experiment with a stick and shadow on the equinox (or use online data)", "Read book of choice"]
     },
     {
@@ -102,7 +102,7 @@ COURSES.push({
       ],
       watch: [R("Buddha and Ashoka", "Crash Course World History #6"), R("The Bhagavad Gita", "Let's Talk Religion"), R("Hinduism & Buddhism", "Crash Course World Religions"), R("Who Was the Buddha?", "The School of Life")],
       listen: [R("The Buddha", "Philosophize This!"), R("The Bhagavad Gita", "In Our Time (BBC)"), R("Ashoka the Great", "In Our Time (BBC)")],
-      read: [R("Buddhism", "World History Encyclopedia"), R("Edicts of Ashoka", "World History Encyclopedia"), R("Mauryan Empire", "World History Encyclopedia")],
+      read: [R("Buddhism", "World History Encyclopedia", "https://www.worldhistory.org/buddhism/"), R("Edicts of Ashoka", "World History Encyclopedia", "https://www.worldhistory.org/Edicts_of_Ashoka/"), R("Mauryan Empire", "World History Encyclopedia", "https://www.worldhistory.org/Mauryan_Empire/")],
       homework: ["Read the Bhagavad Gita, chapters 1–3", "Spend a week practicing 10 minutes of mindfulness daily and journal it", "Read book of choice"]
     },
     {
@@ -116,7 +116,7 @@ COURSES.push({
       ],
       watch: [R("2,000 Years of Chinese History! The Mandate of Heaven and Confucius", "Crash Course World History #7"), R("Confucius", "The School of Life"), R("Laozi", "The School of Life"), R("The Terracotta Army", "National Geographic")],
       listen: [R("Confucius", "In Our Time (BBC)"), R("Taoism", "Philosophize This!"), R("The Qin Dynasty", "The China History Podcast")],
-      read: [R("Confucianism", "World History Encyclopedia"), R("Qin Dynasty", "World History Encyclopedia"), R("Mencius", "Stanford Encyclopedia of Philosophy")],
+      read: [R("Confucianism", "World History Encyclopedia", "https://www.worldhistory.org/Confucianism/"), R("Qin Dynasty", "World History Encyclopedia", "https://www.worldhistory.org/Qin_Dynasty/"), R("Mencius", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/mencius/")],
       homework: ["Read the Tao Te Ching (all 81 short chapters) and Analects Books 1–4", "Debate Mencius vs Xunzi in writing", "Read book of choice"]
     },
     {
@@ -130,7 +130,7 @@ COURSES.push({
       ],
       watch: [R("The Roman Empire. Or Republic. Or...Which Was It?", "Crash Course World History #10"), R("Overview: Job", "BibleProject"), R("The Fall of the Roman Republic", "Historia Civilis"), R("Julius Caesar", "Kings and Generals")],
       listen: [R("The History of Rome (Episodes 1–45)", "Mike Duncan"), R("The Book of Job", "In Our Time (BBC)"), R("The Fall of the Roman Republic", "The Rest Is History")],
-      read: [R("Roman Republic", "World History Encyclopedia"), R("Problem of Evil", "Internet Encyclopedia of Philosophy"), R("Spartacus", "World History Encyclopedia")],
+      read: [R("Roman Republic", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Republic/"), R("Problem of Evil", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/evil-log/"), R("Spartacus", "World History Encyclopedia", "https://www.worldhistory.org/spartacus/")],
       homework: ["Read the Book of Job", "Write a modern 'Job': a dialogue between someone suffering and a friend who tries to explain why", "Read book of choice"]
     }
   ],

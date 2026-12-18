@@ -1,0 +1,117 @@
+{
+  "Homer": {
+    "url": "https://www.worldhistory.org/homer/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Ancient Olympic Games": {
+    "url": "https://www.worldhistory.org/Olympic_Games/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Greek Mythology": {
+    "url": "https://www.theoi.com/greek-mythology/greek-gods.html",
+    "src": "Theoi Project",
+    "status": 200
+  },
+  "Achaemenid Empire": {
+    "url": "https://www.worldhistory.org/Achaemenid_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Athenian Democracy": {
+    "url": "https://www.worldhistory.org/Athenian_Democracy/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Melian Dialogue (Book 5)": {
+    "url": "https://classics.mit.edu/Thucydides/pelopwar.5.fifth.html",
+    "src": "Thucydides, History of the Peloponnesian War (Internet Classics Archive)",
+    "status": 200
+  },
+  "Greek Tragedy": {
+    "url": "https://www.worldhistory.org/Greek_Tragedy/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Poetics (selections)": {
+    "url": "https://classics.mit.edu/Aristotle/poetics.html",
+    "src": "Aristotle (Internet Classics Archive)",
+    "status": 200
+  },
+  "Socrates": {
+    "url": "https://plato.stanford.edu/entries/socrates/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Plato": {
+    "url": "https://www.worldhistory.org/plato/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Aristotle's Ethics": {
+    "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Hellenistic Period": {
+    "url": "https://www.worldhistory.org/Hellenistic_Period/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Library of Alexandria": {
+    "url": "https://www.worldhistory.org/Library_of_Alexandria/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Epicurus": {
+    "url": "https://plato.stanford.edu/entries/epicurus/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Buddhism": {
+    "url": "https://www.worldhistory.org/buddhism/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Edicts of Ashoka": {
+    "url": "https://www.worldhistory.org/Edicts_of_Ashoka/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Mauryan Empire": {
+    "url": "https://www.worldhistory.org/Mauryan_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Confucianism": {
+    "url": "https://www.worldhistory.org/Confucianism/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Qin Dynasty": {
+    "url": "https://www.worldhistory.org/Qin_Dynasty/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Mencius": {
+    "url": "https://plato.stanford.edu/entries/mencius/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Roman Republic": {
+    "url": "https://www.worldhistory.org/Roman_Republic/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Problem of Evil": {
+    "url": "https://iep.utm.edu/evil-log/",
+    "src": "Internet Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Spartacus": {
+    "url": "https://www.worldhistory.org/spartacus/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  }
+}

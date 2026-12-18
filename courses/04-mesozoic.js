@@ -42,9 +42,9 @@ COURSES.push({
         R("The Rise of the Dinosaurs", "BBC Earth Podcast")
       ],
       read: [
-        R("The Triassic Period", "UCMP"),
-        R("What Is a Dinosaur?", "Natural History Museum, London"),
-        R("The Rise of the Dinosaurs", "Scientific American")
+        R("The Triassic Period", "UCMP", "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php"),
+        R("What Is a Dinosaur?", "Natural History Museum, London", "https://www.nhm.ac.uk/discover/what-are-dinosaurs.html"),
+        R("The Rise of the Dinosaurs", "Scientific American", "https://www.scientificamerican.com/article/the-unlikely-triumph-of-dinosaurs/")
       ],
       homework: [
         "Create a 'family tree' of archosaurs: crocodiles, pterosaurs, dinosaurs, birds.",
@@ -72,9 +72,9 @@ COURSES.push({
         R("I Know Dino (history episodes)", "I Know Dino Podcast")
       ],
       read: [
-        R("The First Fossil Hunters (Adrienne Mayor)", "Princeton University Press overview"),
-        R("The Bone Wars", "Smithsonian Magazine"),
-        R("Crystal Palace Dinosaurs", "Friends of Crystal Palace Dinosaurs")
+        R("The First Fossil Hunters (Adrienne Mayor)", "Princeton University Press overview", "https://press.princeton.edu/books/paperback/9780691245607/the-first-fossil-hunters"),
+        R("The Bone Wars", "Smithsonian Magazine", "https://www.smithsonianmag.com/history/where-dinosaurs-roamed-36987235/"),
+        R("Crystal Palace Dinosaurs", "Friends of Crystal Palace Dinosaurs", "https://cpdinosaurs.org/history/about-history/")
       ],
       homework: [
         "Compare a Victorian dinosaur picture with a modern reconstruction of the same animal and list every change.",
@@ -102,9 +102,9 @@ COURSES.push({
         R("Sauropods", "I Know Dino Podcast")
       ],
       read: [
-        R("The Jurassic Period", "UCMP"),
-        R("Sauropods", "Natural History Museum, London"),
-        R("Dinosaur National Monument: Morrison Formation", "National Park Service")
+        R("The Jurassic Period", "UCMP", "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php"),
+        R("Sauropods", "Natural History Museum, London", "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html"),
+        R("Dinosaur National Monument: Morrison Formation", "National Park Service", "https://www.nps.gov/dino/learn/nature/morrison-formation.htm")
       ],
       homework: [
         "Measure out a 25-meter Diplodocus with string outdoors and photograph it.",
@@ -132,9 +132,9 @@ COURSES.push({
         R("Birds as Dinosaurs", "Big Picture Science")
       ],
       read: [
-        R("Dinosaurs Among Us: Birds", "American Museum of Natural History"),
-        R("Archaeopteryx", "Natural History Museum, London"),
-        R("Feathered Dinosaurs of Liaoning", "National Geographic")
+        R("Dinosaurs Among Us: Birds", "American Museum of Natural History", "https://www.amnh.org/exhibitions/dinosaurs-among-us"),
+        R("Archaeopteryx", "Natural History Museum, London", "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html"),
+        R("Feathered Dinosaurs of Liaoning", "National Geographic", "https://www.nationalgeographic.com/science/article/china-fossils")
       ],
       homework: [
         "Observe birds for 30 minutes and list five dinosaur traits you can see.",
@@ -162,9 +162,9 @@ COURSES.push({
         R("Tyrannosaurs", "I Know Dino Podcast")
       ],
       read: [
-        R("The Cretaceous Period", "UCMP"),
-        R("Meet Sue the T. rex", "Field Museum"),
-        R("How Flowers Conquered the World", "Smithsonian Magazine")
+        R("The Cretaceous Period", "UCMP", "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php"),
+        R("Meet Sue the T. rex", "Field Museum", "https://www.fieldmuseum.org/blog/sue-t-rex"),
+        R("How Flowers Conquered the World", "Smithsonian Magazine", "https://www.smithsonianmag.com/science-nature/how-flowers-changed-world-ecosystems-art-galleries-180956110/")
       ],
       homework: [
         "Write a field report on one Cretaceous ecosystem (Hell Creek, Montana) listing plants and animals.",
@@ -192,9 +192,9 @@ COURSES.push({
         R("The Sixth Extinction (Elizabeth Kolbert)", "Big Picture Science")
       ],
       read: [
-        R("The Chicxulub Impact", "NASA Science"),
-        R("The Day the Dinosaurs Died", "The New Yorker (Douglas Preston, 2019)"),
-        R("DART: Double Asteroid Redirection Test", "NASA")
+        R("The Chicxulub Impact", "NASA Science", "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/"),
+        R("The Day the Dinosaurs Died", "The New Yorker (Douglas Preston, 2019)", "https://www.newyorker.com/magazine/2019/04/08/the-day-the-dinosaurs-died"),
+        R("DART: Double Asteroid Redirection Test", "NASA", "https://science.nasa.gov/mission/dart/")
       ],
       homework: [
         "Write a news report from the day the asteroid hit, then a second one from 10 million years later.",

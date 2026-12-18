@@ -41,9 +41,9 @@ COURSES.push({
         R("Origins of the Earth", "Big Picture Science")
       ],
       read: [
-        R("How Did the Solar System Form?", "NASA Space Place"),
-        R("Earth's Moon: Overview", "NASA Science"),
-        R("Formation of the Earth", "Smithsonian National Museum of Natural History")
+        R("How Did the Solar System Form?", "NASA Space Place", "https://spaceplace.nasa.gov/solar-system-formation/en/"),
+        R("Earth's Moon: Overview", "NASA Science", "https://science.nasa.gov/moon/"),
+        R("Formation of the Earth", "Smithsonian Ocean", "https://ocean.si.edu/time-capsule-rocks-uncover-early-history-earth-and-ocean")
       ],
       homework: [
         "Draw the formation of the Solar System in 5 panels, from nebula to planets.",
@@ -73,10 +73,10 @@ COURSES.push({
         R("Plate Tectonics", "BBC In Our Time")
       ],
       read: [
-        R("Age of the Earth", "U.S. Geological Survey (USGS)"),
-        R("This Dynamic Earth: The Story of Plate Tectonics", "USGS"),
-        R("Zircons and the oldest pieces of Earth", "Smithsonian Magazine"),
-        R("Geologic Time Scale", "Geological Society of America")
+        R("Age of the Earth", "U.S. Geological Survey (USGS)", "https://pubs.usgs.gov/gip/geotime/age.html"),
+        R("This Dynamic Earth: The Story of Plate Tectonics", "USGS", "https://pubs.usgs.gov/gip/dynamic/dynamic.html"),
+        R("Zircons and the oldest pieces of Earth", "Smithsonian Magazine", "https://www.smithsonianmag.com/smart-news/little-gem-oldest-piece-earth-weve-ever-found-180949869/"),
+        R("Geologic Time Scale", "Geological Society of America", "https://www.geosociety.org/GSA/gsa/timescale/home.aspx")
       ],
       homework: [
         "Draw Earth's interior to scale and label each layer with its thickness and temperature.",
@@ -108,9 +108,9 @@ COURSES.push({
         R("Origin of Life episode", "Science Vs")
       ],
       read: [
-        R("How Did Life Begin?", "NASA Astrobiology"),
-        R("The RNA World", "Scientific American"),
-        R("Stromatolites: Earth's Oldest Fossils", "Smithsonian National Museum of Natural History")
+        R("How Did Life Begin?", "NASA Science", "https://science.nasa.gov/universe/search-for-life/beginnings-life-on-our-world-and-others/"),
+        R("The RNA World", "Scientific American", "https://www.scientificamerican.com/article/a-simpler-origin-for-life/"),
+        R("Stromatolites: Earth's Oldest Fossils", "Smithsonian Magazine", "https://www.smithsonianmag.com/science-nature/earth-earliest-life-fossils-stromatolites-180974442/")
       ],
       homework: [
         "Written explanation: compare two origin-of-life hypotheses and the evidence for each.",
@@ -139,9 +139,9 @@ COURSES.push({
         R("Episodes on first microbes", "Big Picture Science")
       ],
       read: [
-        R("What is DNA?", "MedlinePlus Genetics (NIH)"),
-        R("The Three Domains of Life", "Khan Academy"),
-        R("Life in Extreme Environments", "NASA Astrobiology")
+        R("What is DNA?", "MedlinePlus Genetics (NIH)", "https://medlineplus.gov/genetics/understanding/basics/dna/"),
+        R("The Three Domains of Life", "Khan Academy", "https://en.khanacademy.org/science/grade-11-biology-snc-aligned/x58c107ba92d3f0b2:domain-o-prokaryotes-protists-and-fungi/x58c107ba92d3f0b2:taxonomy-and-phylogeny-of-prokaryotes/a/prokaryote-classification-and-diversity"),
+        R("Life in Extreme Environments", "NASA Astrobiology", "https://science.nasa.gov/astrobiology/learning-resources/alp/conditions-can-life-survive-in/")
       ],
       homework: [
         "Build a paper model of DNA and decode a short protein with the genetic code table.",
@@ -169,9 +169,9 @@ COURSES.push({
         R("Photosynthesis", "BBC In Our Time")
       ],
       read: [
-        R("The Great Oxidation Event", "NASA Earth Observatory"),
-        R("Banded Iron Formations", "Smithsonian Magazine"),
-        R("The Gaia Hypothesis", "Encyclopaedia Britannica")
+        R("The Great Oxidation Event", "NASA Astrobiology", "https://astrobiology.nasa.gov/news/revisiting-earths-oxygenation-24-billion-years-ago/"),
+        R("Banded Iron Formations", "Smithsonian Magazine", "https://www.smithsonianmag.com/science-nature/complicated-role-iron-ocean-health-and-climate-change-180973893/"),
+        R("The Gaia Hypothesis", "Encyclopaedia Britannica", "https://www.britannica.com/science/Gaia-hypothesis")
       ],
       homework: [
         "Compare Archean vs Proterozoic Earth in a two-column chart (atmosphere, oceans, life, continents).",
@@ -201,9 +201,9 @@ COURSES.push({
         R("Ediacaran episodes", "Palaeocast")
       ],
       read: [
-        R("Snowball Earth", "Scientific American"),
-        R("The Ediacaran Period", "University of California Museum of Paleontology (UCMP)"),
-        R("Lynn Margulis and Endosymbiosis", "Smithsonian Magazine")
+        R("Snowball Earth", "Scientific American", "https://www.scientificamerican.com/article/snowball-earth/"),
+        R("The Ediacaran Period", "University of California Museum of Paleontology (UCMP)", "https://ucmp.berkeley.edu/vendian/ediacaran.php"),
+        R("Lynn Margulis and Endosymbiosis", "Understanding Evolution (UC Berkeley)", "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/1900-to-present/endosymbiosis-lynn-margulis/")
       ],
       homework: [
         "Create a Precambrian diorama (Ediacaran seafloor).",

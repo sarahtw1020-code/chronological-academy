@@ -1,0 +1,112 @@
+{
+  "Renaissance": {
+    "url": "https://www.worldhistory.org/Renaissance_Humanism/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Pico della Mirandola, Oration on the Dignity of Man (excerpt)": {
+    "url": "https://plato.stanford.edu/entries/pico-della-mirandola/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Italian Renaissance Learning Resources": {
+    "url": "https://www.nga.gov/educational-resources/italian-renaissance-learning-resources",
+    "src": "National Gallery of Art",
+    "status": "403-bot-block"
+  },
+  "Niccolò Machiavelli": {
+    "url": "https://plato.stanford.edu/entries/machiavelli/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Thomas More": {
+    "url": "https://plato.stanford.edu/entries/thomas-more/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Protestant Reformation": {
+    "url": "https://www.worldhistory.org/Protestant_Reformation/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Martin Luther's 95 Theses (text)": {
+    "url": "https://www.gutenberg.org/ebooks/274",
+    "src": "Project Gutenberg",
+    "status": 200
+  },
+  "Baroque Art": {
+    "url": "https://www.metmuseum.org/essays/baroque-rome",
+    "src": "The Met Heilbrunn Timeline of Art History",
+    "status": "403-bot-block"
+  },
+  "Slave Voyages database (Trans-Atlantic Slave Trade Database)": {
+    "url": "https://www.slavevoyages.org/",
+    "src": "Emory University",
+    "status": 200
+  },
+  "Columbian Exchange": {
+    "url": "https://www.worldhistory.org/Columbian_Exchange/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Bartolomé de las Casas": {
+    "url": "https://www.worldhistory.org/Bartolome_de_las_Casas/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Folger Shakespeare (free texts)": {
+    "url": "https://www.folger.edu/explore/shakespeares-works/",
+    "src": "Folger Shakespeare Library",
+    "status": 200
+  },
+  "John Milton's Paradise Lost (Dartmouth Milton Reading Room)": {
+    "url": "https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml",
+    "src": "Dartmouth College",
+    "status": 200
+  },
+  "Galileo Galilei": {
+    "url": "https://plato.stanford.edu/entries/galileo/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Scientific Revolution": {
+    "url": "https://www.worldhistory.org/Scientific_Revolution/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Isaac Newton": {
+    "url": "https://plato.stanford.edu/entries/newton/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Immanuel Kant, 'What Is Enlightenment?' (1784)": {
+    "url": "https://www.marxists.org/reference/subject/ethics/kant/enlightenment.htm",
+    "src": "Marxists Internet Archive (full text)",
+    "status": 200
+  },
+  "John Locke": {
+    "url": "https://plato.stanford.edu/entries/locke/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Enlightenment": {
+    "url": "https://plato.stanford.edu/entries/enlightenment/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Declaration of Independence (text)": {
+    "url": "https://www.archives.gov/founding-docs/declaration-transcript",
+    "src": "National Archives",
+    "status": 200
+  },
+  "Declaration of the Rights of Man and of the Citizen": {
+    "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+    "src": "Avalon Project (Yale Law School)",
+    "status": 200
+  },
+  "Federalist No. 10 and No. 51": {
+    "url": "https://guides.loc.gov/federalist-papers/full-text",
+    "src": "Library of Congress",
+    "status": 200
+  }
+}

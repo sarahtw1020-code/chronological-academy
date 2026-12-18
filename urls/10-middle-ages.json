@@ -1,0 +1,127 @@
+{
+  "Byzantine Empire": {
+    "url": "https://www.worldhistory.org/Byzantine_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Charlemagne": {
+    "url": "https://www.worldhistory.org/Charlemagne/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Book of Kells": {
+    "url": "https://www.tcd.ie/visitors/book-of-kells/",
+    "src": "Trinity College Dublin Library",
+    "status": 200
+  },
+  "Islamic Golden Age": {
+    "url": "https://www.worldhistory.org/Abbasid_Dynasty/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Ibn al-Haytham": {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/",
+    "src": "MacTutor History of Mathematics (St Andrews)",
+    "status": 200
+  },
+  "The Art of the Abbasid Period": {
+    "url": "https://www.metmuseum.org/essays/the-art-of-the-abbasid-period-750-1258",
+    "src": "The Met Heilbrunn Timeline of Art History",
+    "status": "429-rate-limit"
+  },
+  "Mali Empire": {
+    "url": "https://www.worldhistory.org/Mali_Empire/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Great Zimbabwe": {
+    "url": "https://whc.unesco.org/en/list/364/",
+    "src": "UNESCO World Heritage Centre",
+    "status": "403-bot-block"
+  },
+  "Tenochtitlan": {
+    "url": "https://www.worldhistory.org/Tenochtitlan/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Song Dynasty Painting": {
+    "url": "https://www.metmuseum.org/essays/northern-song-dynasty-960-1127",
+    "src": "The Met Heilbrunn Timeline of Art History",
+    "status": "429-rate-limit"
+  },
+  "Feudalism": {
+    "url": "https://www.worldhistory.org/Feudalism/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Magna Carta translation": {
+    "url": "https://avalon.law.yale.edu/medieval/magna.asp",
+    "src": "The Avalon Project (Yale Law School)",
+    "status": 200
+  },
+  "Hildegard of Bingen": {
+    "url": "https://www.worldhistory.org/Hildegard_of_Bingen/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Crusades": {
+    "url": "https://www.worldhistory.org/Crusades/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Amin Maalouf, The Crusades Through Arab Eyes (introduction)": {
+    "url": "https://www.penguinrandomhouse.com/books/104871/the-crusades-through-arab-eyes-by-amin-maalouf/",
+    "src": "Penguin Random House (book page)",
+    "status": 200
+  },
+  "Thomas Aquinas on just war": {
+    "url": "https://plato.stanford.edu/entries/war/",
+    "src": "Stanford Encyclopedia of Philosophy (War)",
+    "status": 200
+  },
+  "Gothic Architecture": {
+    "url": "https://www.metmuseum.org/essays/gothic-art",
+    "src": "The Met Heilbrunn Timeline of Art History",
+    "status": "429-rate-limit"
+  },
+  "Thomas Aquinas": {
+    "url": "https://plato.stanford.edu/entries/aquinas/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Smarthistory: Medieval Europe": {
+    "url": "https://smarthistory.org/introduction-to-the-middle-ages/",
+    "src": "Smarthistory",
+    "status": "403-bot-block"
+  },
+  "Black Death": {
+    "url": "https://www.worldhistory.org/Black_Death/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Boccaccio's description of the plague in Florence (Decameron, introduction)": {
+    "url": "https://sourcebooks.fordham.edu/source/boccacio2.asp",
+    "src": "Fordham Internet History Sourcebooks",
+    "status": 200
+  },
+  "Fall of Constantinople": {
+    "url": "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Digital Dante": {
+    "url": "https://digitaldante.columbia.edu/dante/divine-comedy/",
+    "src": "Columbia University",
+    "status": 200
+  },
+  "The Canterbury Tales overview": {
+    "url": "https://chaucer.fas.harvard.edu/canterbury-tales-general",
+    "src": "Harvard's Geoffrey Chaucer Website",
+    "status": "403-bot-block"
+  },
+  "J.R.R. Tolkien, 'Beowulf: The Monsters and the Critics' (1936)": {
+    "url": "https://en.wikipedia.org/wiki/Beowulf:_The_Monsters_and_the_Critics",
+    "src": "Wikipedia (about the lecture)",
+    "status": 200
+  }
+}

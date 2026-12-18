@@ -43,9 +43,9 @@ COURSES.push({
         R("Introductory episodes", "Palaeocast")
       ],
       read: [
-        R("Understanding Evolution", "University of California Museum of Paleontology (UCMP)"),
-        R("How Do Fossils Form?", "Smithsonian National Museum of Natural History"),
-        R("The Geologic Time Scale", "USGS")
+        R("Understanding Evolution", "University of California Museum of Paleontology (UCMP)", "https://evolution.berkeley.edu/"),
+        R("How Do Fossils Form?", "Smithsonian National Museum of Natural History", "https://naturalhistory.si.edu/education/teaching-resources/paleontology/fossilization-how-fossils-form"),
+        R("The Geologic Time Scale", "USGS", "https://pubs.usgs.gov/fs/2010/3059/")
       ],
       homework: [
         "Read On the Origin of Species chapters 3 and 4 and the final paragraph ('endless forms most beautiful').",
@@ -74,9 +74,9 @@ COURSES.push({
         R("Burgess Shale episodes", "Palaeocast")
       ],
       read: [
-        R("The Burgess Shale", "Royal Ontario Museum"),
-        R("The Cambrian Explosion", "Smithsonian National Museum of Natural History"),
-        R("Trilobites", "American Museum of Natural History")
+        R("The Burgess Shale", "Royal Ontario Museum", "https://burgess-shale.rom.on.ca/"),
+        R("The Cambrian Explosion", "Smithsonian National Museum of Natural History", "https://naturalhistory.si.edu/education/teaching-resources/paleontology/cambrian-explosion-life-paleontologist-karma-nanglu"),
+        R("Trilobites", "American Museum of Natural History", "https://www.amnh.org/research/paleontology/collections/fossil-invertebrate-collection/trilobite-website/introduction-to-trilobites")
       ],
       homework: [
         "Design an imaginary Cambrian animal and explain how its body helps it survive.",
@@ -105,9 +105,9 @@ COURSES.push({
         R("Episodes on fungi", "BBC Earth Podcast")
       ],
       read: [
-        R("The Ordovician Period", "UCMP"),
-        R("The Silurian Period", "UCMP"),
-        R("How Plants Colonized Land", "Smithsonian Magazine")
+        R("The Ordovician Period", "UCMP", "https://ucmp.berkeley.edu/ordovician/ordovician.php"),
+        R("The Silurian Period", "UCMP", "https://ucmp.berkeley.edu/silurian/silurian.php"),
+        R("How Plants Colonized Land", "Brooklyn Botanic Garden", "https://www.bbg.org/article/great_moments_in_plant_evolution_plants_invade_the_land")
       ],
       homework: [
         "Visit a forest or park and photograph 5 'living fossil' plant groups (mosses, ferns, horsetails, club mosses, conifers).",
@@ -135,9 +135,9 @@ COURSES.push({
         R("Neil Shubin interview", "Big Picture Science")
       ],
       read: [
-        R("Tiktaalik roseae", "University of Chicago"),
-        R("The Devonian Period", "UCMP"),
-        R("What Was the First Tree?", "Smithsonian Magazine")
+        R("Tiktaalik roseae", "University of Chicago", "https://shubinlab.uchicago.edu/research-2-2/"),
+        R("The Devonian Period", "UCMP", "https://ucmp.berkeley.edu/devonian/devonian.php"),
+        R("What Was the First Tree?", "Smithsonian Magazine", "https://www.smithsonianmag.com/science-nature/385-million-year-old-fossils-reveal-worlds-oldest-forest-had-modern-tree-roots-180973810/")
       ],
       homework: [
         "Compare the bones of a fish fin, a frog leg and a human arm in a labeled diagram.",
@@ -164,9 +164,9 @@ COURSES.push({
         R("Coal", "BBC In Our Time")
       ],
       read: [
-        R("The Carboniferous Period", "UCMP"),
-        R("How Coal Is Formed", "USGS"),
-        R("Why Were Prehistoric Insects So Big?", "Smithsonian Magazine")
+        R("The Carboniferous Period", "UCMP", "https://ucmp.berkeley.edu/carboniferous/carboniferous.php"),
+        R("How Coal Is Formed", "USGS", "https://www.usgs.gov/faqs/what-coal"),
+        R("Why Were Prehistoric Insects So Big?", "Smithsonian Magazine", "https://www.smithsonianmag.com/science-nature/the-history-of-air-21082166/")
       ],
       homework: [
         "Map where coal is found today and compare with a map of Carboniferous Pangaea.",
@@ -194,9 +194,9 @@ COURSES.push({
         R("Permian episodes", "Palaeocast")
       ],
       read: [
-        R("The Great Dying", "NASA Science"),
-        R("The Permian Period", "UCMP"),
-        R("Mass Extinctions", "National Geographic")
+        R("The Great Dying", "NASA Science", "https://science.nasa.gov/science-research/earth-science/the-great-dying/"),
+        R("The Permian Period", "UCMP", "https://ucmp.berkeley.edu/permian/permian.php"),
+        R("Mass Extinctions", "National Geographic", "https://www.nationalgeographic.com/science/article/mass-extinction")
       ],
       homework: [
         "Create a chart of the three Paleozoic mass extinctions: date, cause, victims, survivors.",

@@ -1,0 +1,92 @@
+{
+  "The Triassic Period": {
+    "url": "https://ucmp.berkeley.edu/mesozoic/triassic/triassic.php",
+    "src": "UCMP",
+    "status": 200
+  },
+  "What Is a Dinosaur?": {
+    "url": "https://www.nhm.ac.uk/discover/what-are-dinosaurs.html",
+    "src": "Natural History Museum, London",
+    "status": 200
+  },
+  "The Rise of the Dinosaurs": {
+    "url": "https://www.scientificamerican.com/article/the-unlikely-triumph-of-dinosaurs/",
+    "src": "Scientific American",
+    "status": 200
+  },
+  "The First Fossil Hunters (Adrienne Mayor)": {
+    "url": "https://press.princeton.edu/books/paperback/9780691245607/the-first-fossil-hunters",
+    "src": "Princeton University Press overview",
+    "status": "403-bot-block"
+  },
+  "The Bone Wars": {
+    "url": "https://www.smithsonianmag.com/history/where-dinosaurs-roamed-36987235/",
+    "src": "Smithsonian Magazine",
+    "status": 200
+  },
+  "Crystal Palace Dinosaurs": {
+    "url": "https://cpdinosaurs.org/history/about-history/",
+    "src": "Friends of Crystal Palace Dinosaurs",
+    "status": 200
+  },
+  "The Jurassic Period": {
+    "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/jurassic.php",
+    "src": "UCMP",
+    "status": 200
+  },
+  "Sauropods": {
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/body-shape/sauropod/gallery.html",
+    "src": "Natural History Museum, London",
+    "status": 200
+  },
+  "Dinosaur National Monument: Morrison Formation": {
+    "url": "https://www.nps.gov/dino/learn/nature/morrison-formation.htm",
+    "src": "National Park Service",
+    "status": 200
+  },
+  "Dinosaurs Among Us: Birds": {
+    "url": "https://www.amnh.org/exhibitions/dinosaurs-among-us",
+    "src": "American Museum of Natural History",
+    "status": "403-bot-block"
+  },
+  "Archaeopteryx": {
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html",
+    "src": "Natural History Museum, London",
+    "status": 200
+  },
+  "Feathered Dinosaurs of Liaoning": {
+    "url": "https://www.nationalgeographic.com/science/article/china-fossils",
+    "src": "National Geographic",
+    "status": 200
+  },
+  "The Cretaceous Period": {
+    "url": "https://ucmp.berkeley.edu/mesozoic/cretaceous/cretaceous.php",
+    "src": "UCMP",
+    "status": 200
+  },
+  "Meet Sue the T. rex": {
+    "url": "https://www.fieldmuseum.org/blog/sue-t-rex",
+    "src": "Field Museum",
+    "status": 200
+  },
+  "How Flowers Conquered the World": {
+    "url": "https://www.smithsonianmag.com/science-nature/how-flowers-changed-world-ecosystems-art-galleries-180956110/",
+    "src": "Smithsonian Magazine",
+    "status": 200
+  },
+  "The Chicxulub Impact": {
+    "url": "https://science.nasa.gov/earth/deep-impact-and-the-mass-extinction-of-species-65-million-years-ago/",
+    "src": "NASA Science",
+    "status": 200
+  },
+  "The Day the Dinosaurs Died": {
+    "url": "https://www.newyorker.com/magazine/2019/04/08/the-day-the-dinosaurs-died",
+    "src": "The New Yorker (Douglas Preston, 2019)",
+    "status": 200
+  },
+  "DART: Double Asteroid Redirection Test": {
+    "url": "https://science.nasa.gov/mission/dart/",
+    "src": "NASA",
+    "status": 200
+  }
+}

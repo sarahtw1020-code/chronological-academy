@@ -59,6 +59,7 @@ function shell(route, content) {
         ${link("#/", "Home & Timeline", route.name === "home")}
         ${link("#/tracks", "Seminar Classes", route.name === "tracks" || route.name === "track")}
         ${link("#/library", "Library", route.name === "library")}
+        ${link("#/testing", "Testing", route.name === "testing" || route.name === "test")}
         ${link("#/progress", "Progress & Backup", route.name === "progress")}
       </nav>
       <h4>Eras</h4>
@@ -123,11 +124,11 @@ function trackCard(t) {
 }
 
 // ── Era (course) page ──────────────────────────────────────
-const TABS = [["syllabus", "Syllabus"], ["reading", "Reading List"], ["study", "Study Guide"], ["exam", "Final Exam"], ["projects", "Projects & Materials"], ["notes", "My Notes"]];
+const TABS = [["syllabus", "Syllabus"], ["reading", "Reading List"], ["study", "Study Guide"], ["exam", "Final Exam"], ["tests", "Tests"], ["projects", "Projects & Materials"], ["notes", "My Notes"]];
 function era(c, tab) {
   tab = tab || "syllabus";
   const i = COURSES.indexOf(c), prev = COURSES[i - 1], next = COURSES[i + 1];
-  const body = { syllabus, reading, study, exam, projects, notes: notesTab }[tab](c);
+  const body = { syllabus, reading, study, exam, tests: testsTab, projects, notes: notesTab }[tab](c);
   return `
   <div class="kicker">Era ${c.n} · ${esc(c.span)}</div>
   <h1 class="era">${esc(c.title)}</h1>
@@ -424,6 +425,191 @@ function printLayout(only) {
   return `<div class="print-root"><div class="no-print row" style="margin-bottom:20px"><button class="btn" onclick="print()">Print / Save as PDF</button><a class="btn ghost" href="#/">← Back to app</a></div>${front}${eras}${back}</div>`;
 }
 
+// ── Testing: regenerating quizzes & exams ──────────────────
+const TKEY = "cia-tests-v1";
+let testLog = (() => { try { return JSON.parse(localStorage.getItem(TKEY)) || []; } catch { return []; } })();
+const saveLog = () => localStorage.setItem(TKEY, JSON.stringify(testLog.slice(-500)));
+const PASS = 70;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pickN = (a, n) => shuffle(a).slice(0, n);
+const uniq = a => [...new Set(a.filter(Boolean))];
+const clip = (s, n = 180) => { s = String(s || ""); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
+
+// Build an MC question from an answer + a pool of possible distractors.
+function mc(q, answer, pool, explain, source) {
+  const wrong = pickN(uniq(pool).filter(x => x !== answer), 3);
+  if (wrong.length < 3) return null;
+  return { q, options: shuffle([answer, ...wrong]), answer, explain, source };
+}
+const authored = (c, week) => (QUESTIONS[c.id] || []).filter(x => !week || x.week === week)
+  .map(x => ({ q: x.q, options: x.wrong.length === 1 && /^(true|false)$/i.test(x.a) ? ["True", "False"] : shuffle([x.a, ...x.wrong]), answer: x.a, explain: x.explain, source: `${c.title}${x.week ? " · Week " + x.week : ""}` }));
+
+// Generated questions from the course data.
+const neighbors = c => COURSES.filter(x => Math.abs(x.n - c.n) <= 1);
+function genVocab(c) {
+  const v = (c.studyGuide?.vocab || []).map(vocabPair).filter(x => x.meaning);
+  return v.map(x => Math.random() < .6
+    ? mc(`Which term matches this definition? “${clip(x.meaning)}”`, x.term, v.map(y => y.term), `${x.term}: ${x.meaning}`, c.title + " · Vocabulary")
+    : mc(`What does “${x.term}” mean?`, clip(x.meaning, 140), v.map(y => clip(y.meaning, 140)), `${x.term}: ${x.meaning}`, c.title + " · Vocabulary")).filter(Boolean);
+}
+function genConcepts(c) {
+  const k = c.studyGuide?.concepts || [];
+  return k.map(x => mc(`Which key concept is described here? “${clip(x.meaning)}”`, x.term, k.map(y => y.term), `${x.term}: ${x.meaning}`, c.title + " · Key concepts")).filter(Boolean);
+}
+function genPeople(c) {
+  const pool = neighbors(c).flatMap(x => x.studyGuide?.people || []);
+  return (c.studyGuide?.people || []).map(p => mc(`Who is known for this? “${clip(p.did)}”`, p.name, pool.map(y => y.name), `${p.name}: ${p.did}`, c.title + " · People")).filter(Boolean);
+}
+function genBooks(c) {
+  const authors = COURSES.flatMap(x => x.books.map(b => b.author));
+  return c.books.filter(b => !/anonymous|various|bible|testament|tradition/i.test(b.author))
+    .map(b => mc(`Who wrote “${b.title}”${b.date ? ` (${b.date})` : ""}?`, b.author, authors, `${b.title} — ${b.author}. ${b.note}`, c.title + " · Reading list")).filter(Boolean);
+}
+// "Which happened first?" across eras at least 3 apart (reliably ordered).
+function genTimeline(courses) {
+  const ev = courses.flatMap(c => (c.studyGuide?.timeline || []).map(t => ({ c, t })));
+  const out = [];
+  for (let tries = 0; tries < 400 && out.length < 12; tries++) {
+    const [a, b] = pickN(ev, 2); if (!a || !b || Math.abs(a.c.n - b.c.n) < 3) continue;
+    const [first, second] = a.c.n < b.c.n ? [a, b] : [b, a];
+    const label = e => `${clip(e.t.what, 90)}`;
+    out.push({ q: "Which of these happened first?", options: shuffle([label(first), label(second)]), answer: label(first),
+      explain: `${first.t.what} (${first.t.when}, ${first.c.title}) came before ${second.t.what} (${second.t.when}, ${second.c.title}).`, source: "Timeline" });
+  }
+  return out;
+}
+function take(pool, n, seen) {
+  const out = [];
+  for (const q of shuffle(pool)) { if (out.length >= n) break; const k = q && q.q + "|" + q.answer; if (q && !seen.has(k)) { seen.add(k); out.push(q); } }
+  return out;
+}
+const TEST_KINDS = {
+  week:  { label: "Week Quiz", n: 10 },
+  quiz:  { label: "Era Quiz", n: 15 },
+  vocab: { label: "Vocabulary Quiz", n: 20 },
+  final: { label: "Final Exam", n: 40 },
+  cumulative: { label: "Cumulative Exam", n: 50 }
+};
+function buildTest(kind, c, week, eraIds) {
+  const seen = new Set(); let qs = [];
+  const gen = c => [...genVocab(c), ...genConcepts(c), ...genPeople(c), ...genBooks(c)];
+  if (kind === "week") { qs = take(authored(c, week), 8, seen); qs = qs.concat(take(gen(c), 10 - qs.length, seen)); }
+  if (kind === "quiz") { qs = take(authored(c), 9, seen); qs = qs.concat(take(gen(c), 15 - qs.length, seen)); }
+  if (kind === "vocab") qs = take(genVocab(c), 20, seen);
+  if (kind === "final") {
+    qs = take(authored(c), 26, seen)
+      .concat(take(genVocab(c), 6, seen), take(genPeople(c), 3, seen), take(genConcepts(c), 3, seen), take(genBooks(c), 2, seen));
+    qs = qs.concat(take(gen(c), 40 - qs.length, seen));
+  }
+  if (kind === "cumulative") {
+    const cs = COURSES.filter(x => eraIds.includes(x.id));
+    const per = Math.max(2, Math.ceil(42 / cs.length));
+    cs.forEach(x => { qs = qs.concat(take(authored(x), Math.ceil(per * .65), seen), take(gen(x), Math.floor(per * .35), seen)); });
+    if (qs.length < 44) qs = qs.concat(take(cs.flatMap(x => [...authored(x), ...gen(x)]), 44 - qs.length, seen));
+    qs = shuffle(qs).slice(0, 44);
+    const tl = take(genTimeline(cs), 6, seen);
+    qs = qs.concat(tl, take(cs.flatMap(gen), 50 - qs.length - tl.length, seen));
+  }
+  qs = shuffle(qs);
+  const essay = kind === "final" && (c.finalExam?.essays || []).length ? pickN(c.finalExam.essays, 1)[0] : null;
+  const title = kind === "cumulative" ? `Cumulative Exam · ${eraIds.length} era${eraIds.length > 1 ? "s" : ""}` : `${c.title} · ${TEST_KINDS[kind].label}${week ? " · Week " + week : ""}`;
+  return { kind, course: c?.id, week, eraIds, title, qs, essay, answers: {}, submitted: false, started: Date.now() };
+}
+let session = null;
+
+function testsTab(c) {
+  const best = kind => { const r = testLog.filter(x => x.course === c.id && x.kind === kind); return r.length ? Math.max(...r.map(x => x.pct)) + "%" : "—"; };
+  const nAuth = (QUESTIONS[c.id] || []).length;
+  const vocabN = (c.studyGuide?.vocab || []).length;
+  return `<h2>Tests</h2>
+  <p class="muted">Every quiz is a new random set, drawn from ${nAuth ? `${nAuth} written questions plus ` : ""}questions generated from this era's vocabulary, key concepts, people and books. Retake as often as you like. ${PASS}% passes.</p>
+  <div class="grid" style="margin-top:14px">
+    <a class="card" href="#/test/quiz/${c.id}"><div class="ic">📝</div><h3>Era Quiz</h3><p>15 questions across the whole era.</p><p style="margin-top:8px">Best: <b>${best("quiz")}</b></p></a>
+    <a class="card" href="#/test/final/${c.id}"><div class="ic">🎓</div><h3>Final Exam</h3><p>40 questions + one essay question.</p><p style="margin-top:8px">Best: <b>${best("final")}</b></p></a>
+    ${vocabN ? `<a class="card" href="#/test/vocab/${c.id}"><div class="ic">🔤</div><h3>Vocabulary Quiz</h3><p>20 terms from ${vocabN} on the vocab sheet.</p><p style="margin-top:8px">Best: <b>${best("vocab")}</b></p></a>` : ""}
+  </div>
+  <h3>Week Quizzes</h3>
+  <ul class="toc">${c.weeks.map(w => { const r = testLog.filter(x => x.course === c.id && x.kind === "week" && x.week === w.n); const b = r.length ? Math.max(...r.map(x => x.pct)) : null;
+    return `<li><a href="#/test/week/${c.id}/${enc(w.n)}"><span class="num" style="font-size:16px">W${esc(w.n)}</span><span class="t" style="font-size:17px">${esc(w.title)}</span><span class="span">${b === null ? "Not taken" : "Best " + b + "%"}</span><span>${bar(b || 0, false)}</span></a></li>`; }).join("")}</ul>
+  ${quizletBlock(c)}`;
+}
+
+function testingPage() {
+  const recent = testLog.slice(-12).reverse();
+  return `<div class="kicker">Quizzes & Exams</div><h1 class="era">Testing</h1>
+  <p class="lede muted">Each era has week quizzes, an era quiz, a vocabulary quiz and a final exam. Questions are randomly drawn every time, so retakes are always different. Passing is ${PASS}%.</p>
+  <h2>By Era</h2>
+  <ul class="toc">${COURSES.map(c => { const f = testLog.filter(x => x.course === c.id && x.kind === "final"); const b = f.length ? Math.max(...f.map(x => x.pct)) : null;
+    return `<li><a href="#/era/${c.id}/tests"><span class="num">${String(c.n).padStart(2, "0")}</span><span><span class="t">${esc(c.title)}</span><br><span class="s">${(QUESTIONS[c.id] || []).length} written questions · ${(c.studyGuide?.vocab || []).length} vocab terms</span></span><span class="span">${b === null ? "Final: not taken" : `Final best: ${b}% ${b >= PASS ? "✓" : ""}`}</span><span>${bar(b || 0, false)}</span></a></li>`; }).join("")}</ul>
+  <h2>Cumulative Exam</h2>
+  <p class="muted">50 questions mixed from the eras you choose, including “which happened first?” timeline questions across eras.</p>
+  <div class="filters" id="cumu">${COURSES.map(c => `<button data-cumu="${c.id}" class="${cumuSel.has(c.id) ? "on" : ""}">${c.n}. ${esc(c.title)}</button>`).join("")}</div>
+  <div class="row"><button class="pill" data-cumu-all="1">Select all</button><button class="pill" data-cumu-none="1">Clear</button>
+    <a class="btn" href="#/test/cumulative/${[...cumuSel].join(",") || "none"}">Start cumulative exam →</a></div>
+  ${recent.length ? `<h2>Recent Results</h2><ul class="toc">${recent.map(r => `<li><a href="${r.course ? `#/era/${r.course}/tests` : "#/testing"}" style="grid-template-columns:1fr auto 90px"><span>${esc(r.title)}<br><span class="s">${new Date(r.date).toLocaleString()}</span></span><span class="span">${r.score} / ${r.total}</span><span><b>${r.pct}%</b> ${r.pct >= PASS ? "✓" : ""}</span></a></li>`).join("")}</ul>` : ""}
+  <h2>Quizlet</h2>
+  <p class="muted">Each era's Tests tab has a <b>Copy for Quizlet</b> button. Ready-made import files for every era are also in the <b>Quizlet Import</b> folder next to the app.</p>`;
+}
+let cumuSel = new Set();
+
+function testPage() {
+  const s = session;
+  if (!s || !s.qs.length) return `<p class="empty">No questions available for this test yet.</p><p><a class="btn ghost" href="#/testing">← Testing</a></p>`;
+  const answered = Object.keys(s.answers).length;
+  const score = s.submitted ? s.qs.filter((q, i) => s.answers[i] === q.answer).length : 0;
+  const pct = s.submitted ? Math.round(100 * score / s.qs.length) : 0;
+  const back = s.course ? `#/era/${s.course}/tests` : "#/testing";
+  return `<div class="kicker"><a href="${back}" style="text-decoration:none">← Back</a> · ${s.qs.length} questions</div>
+  <h1 class="era" style="font-size:clamp(28px,4vw,42px)">${esc(s.title)}</h1>
+  ${s.submitted ? `<div class="result ${pct >= PASS ? "pass" : "fail"}"><div class="big">${pct}%</div><div>${score} of ${s.qs.length} correct · ${pct >= PASS ? "Passed ✓" : `Pass mark is ${PASS}%`}</div>
+      <div class="row" style="justify-content:center;margin-top:12px"><button class="btn" data-retake="1">Retake with new questions</button><a class="btn ghost" href="${back}">Done</a></div></div>`
+    : `<p class="muted">Answer every question, then submit. ${answered} of ${s.qs.length} answered.</p>`}
+  <ol class="quiz">${s.qs.map((q, i) => {
+    const a = s.answers[i];
+    return `<li class="qq ${s.submitted ? (a === q.answer ? "right" : "wrong") : ""}"><div class="qtext">${esc(q.q)}</div>
+      ${q.options.map((o, j) => { const cls = s.submitted ? (o === q.answer ? "opt correct" : o === a ? "opt chosen" : "opt") : (o === a ? "opt picked" : "opt");
+        return `<label class="${cls}"><input type="radio" name="q${i}" data-q="${i}" data-opt="${j}" ${o === a ? "checked" : ""} ${s.submitted ? "disabled" : ""}> ${esc(o)}</label>`; }).join("")}
+      ${s.submitted ? `<div class="explain">${a === q.answer ? "✓" : "✗"} ${esc(q.explain || "")} <span class="src">· ${esc(q.source || "")}</span></div>` : ""}</li>`; }).join("")}</ol>
+  ${s.essay ? `<div class="week"><div class="sec-label" style="margin-top:0">Essay Question (self-graded)</div><p class="ttl">${esc(s.essay)}</p>
+      <textarea class="notes" style="min-height:200px" id="essay" placeholder="Write your answer. It's saved to this era's My Notes when you submit.">${esc(s.essayText || "")}</textarea></div>` : ""}
+  ${s.submitted ? "" : `<div class="row" style="margin-top:24px"><button class="btn" data-submit="1">Submit ${TEST_KINDS[s.kind].label}</button><span class="muted">${answered} / ${s.qs.length} answered</span></div>`}`;
+}
+function startTest(kind, a, b) {
+  if (kind === "cumulative") { const ids = (a || "").split(",").filter(id => COURSES.find(c => c.id === id)); session = ids.length ? buildTest(kind, null, null, ids) : null; return; }
+  const c = COURSES.find(x => x.id === a); session = c ? buildTest(kind, c, b ? decodeURIComponent(b) : null) : null;
+}
+function submitTest() {
+  const s = session; s.submitted = true;
+  const score = s.qs.filter((q, i) => s.answers[i] === q.answer).length;
+  testLog.push({ kind: s.kind, course: s.course || null, week: s.week || null, title: s.title, score, total: s.qs.length, pct: Math.round(100 * score / s.qs.length), date: new Date().toISOString() });
+  saveLog();
+  if (s.essay && s.essayText && s.course) { notes[s.course] = (notes[s.course] ? notes[s.course] + "\n\n" : "") + `Final exam essay (${new Date().toLocaleDateString()}): ${s.essay}\n${s.essayText}`; saveNotes(); }
+}
+
+// ── Quizlet export ─────────────────────────────────────────
+// Quizlet has no public API for creating sets, so we use its Import
+// box: tab between term and definition, new line between cards.
+function quizletText(c, what) {
+  const g = c.studyGuide || {};
+  const rows = what === "people" ? [...(g.concepts || []).map(x => [x.term, x.meaning]), ...(g.people || []).map(p => [p.name, p.did])]
+    : (g.vocab || []).map(vocabPair).filter(v => v.meaning).map(v => [v.term, v.meaning]);
+  return rows.map(([t, d]) => `${String(t).replace(/\s+/g, " ")}\t${String(d).replace(/\s+/g, " ")}`).join("\n");
+}
+function quizletBlock(c) {
+  const nV = (c.studyGuide?.vocab || []).length, nP = (c.studyGuide?.concepts || []).length + (c.studyGuide?.people || []).length;
+  return `<h3>Study on Quizlet</h3>
+  <p class="muted">Click a button to copy the cards, then on Quizlet click <b>+ Import</b>, paste, and keep <i>Tab</i> between term and definition and <i>New line</i> between cards.</p>
+  <div class="row">
+    ${nV ? `<button class="btn" data-quizlet="vocab" data-era="${c.id}">Copy ${nV} vocab cards & open Quizlet</button>` : ""}
+    ${nP ? `<button class="btn ghost" data-quizlet="people" data-era="${c.id}">Copy ${nP} concept & people cards</button>` : ""}
+  </div><div class="saved" id="qz-msg"></div>`;
+}
+function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext !== false) return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+  fallbackCopy(text); return Promise.resolve();
+}
+function fallbackCopy(text) { const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+
 // ── Router ─────────────────────────────────────────────────
 function parse() {
   const [, a, b, c] = (location.hash || "#/").split("/");
@@ -431,6 +617,8 @@ function parse() {
   if (a === "track" && TR[b]) return { name: "track", track: b };
   if (a === "tracks") return { name: "tracks" };
   if (a === "library") return { name: "library" };
+  if (a === "testing") return { name: "testing" };
+  if (a === "test" && TEST_KINDS[b]) { const p = location.hash.split("/"); return { name: "test", kind: b, a: p[3], b: p[4] }; }
   if (a === "progress") return { name: "progress" };
   if (a === "search") return { name: "search", q: decodeURIComponent(b || "") };
   if (a === "print") return { name: "print", only: b };
@@ -443,13 +631,15 @@ function render(keepScroll) {
   const r = parse();
   if (r.name === "printReadings") { $app.innerHTML = printReadings(r.only); document.title = "Chronological Interdisciplinary Academy Readings"; return; }
   if (r.name === "print") { $app.innerHTML = printLayout(r.only); document.title = "Chronological Interdisciplinary Academy Curriculum"; return; }
+  if (r.name === "test" && (!session || session.hash !== location.hash)) { startTest(r.kind, r.a, r.b); if (session) session.hash = location.hash; }
   const c = COURSES.find(x => x.id === r.era);
   const content = { home, tracks: tracksPage, library, progress: progressPage,
+    testing: testingPage, test: testPage,
     era: () => era(c, r.tab), read: () => readerPage(c, r.wi, r.i), track: () => trackPage(TR[r.track]), search: () => search(r.q) }[r.name]();
   const y = scrollY;
   $app.innerHTML = shell(r, content);
   document.title = (c ? c.title + " · " : "") + "Chronological Interdisciplinary Academy";
-  const routeKey = location.hash.replace(/\/(syllabus|reading|study|exam|projects|notes)$/, "");
+  const routeKey = location.hash.replace(/\/(syllabus|reading|study|exam|tests|projects|notes)$/, "");
   if (keepScroll || routeKey === lastRoute && r.name !== "search") scrollTo(0, y); else scrollTo(0, 0);
   lastRoute = routeKey;
   if (r.name === "search") { const s = document.getElementById("search"); s.focus(); s.setSelectionRange(s.value.length, s.value.length); }
@@ -459,6 +649,7 @@ addEventListener("hashchange", () => render());
 // ── Events ─────────────────────────────────────────────────
 $app.addEventListener("change", e => {
   const t = e.target;
+  if (t.matches("input[data-q]") && session && !session.submitted) { session.answers[t.dataset.q] = session.qs[t.dataset.q].options[t.dataset.opt]; return render(true); }
   if (t.matches("input[data-key]")) { t.checked ? done[t.dataset.key] = true : delete done[t.dataset.key]; save(); render(true); }
   if (t.id === "import" && t.files[0]) {
     t.files[0].text().then(txt => { const d = JSON.parse(txt); done = d.progress || {}; notes = d.notes || {}; save(); saveNotes(); render(); alert("Progress restored."); })
@@ -468,10 +659,26 @@ $app.addEventListener("change", e => {
 let searchTimer;
 $app.addEventListener("input", e => {
   if (e.target.id === "search") { clearTimeout(searchTimer); const v = e.target.value; searchTimer = setTimeout(() => { location.hash = v.trim() ? "#/search/" + enc(v) : "#/"; }, 250); }
+  if (e.target.id === "essay" && session) { session.essayText = e.target.value; return; }
   if (e.target.id === "notes") { notes[e.target.dataset.era] = e.target.value; saveNotes(); document.getElementById("saved").textContent = "Saved " + new Date().toLocaleTimeString(); }
 });
 $app.addEventListener("click", e => {
   const t = e.target.closest("button, #menu, #flashcard"); if (!t) return;
+  if (t.dataset.submit && session) {
+    const left = session.qs.length - Object.keys(session.answers).length;
+    if (left && !confirm(`${left} question${left > 1 ? "s are" : " is"} unanswered and will be marked wrong. Submit anyway?`)) return;
+    submitTest(); render(true); return scrollTo(0, 0);
+  }
+  if (t.dataset.retake && session) { const h = session.hash; const r = parse(); startTest(r.kind, r.a, r.b); session.hash = h; render(true); return scrollTo(0, 0); }
+  if (t.dataset.cumu) { cumuSel.has(t.dataset.cumu) ? cumuSel.delete(t.dataset.cumu) : cumuSel.add(t.dataset.cumu); return render(true); }
+  if (t.dataset.cumuAll) { cumuSel = new Set(COURSES.map(c => c.id)); return render(true); }
+  if (t.dataset.cumuNone) { cumuSel = new Set(); return render(true); }
+  if (t.dataset.quizlet) {
+    const c = COURSES.find(x => x.id === t.dataset.era), text = quizletText(c, t.dataset.quizlet);
+    copyText(text).then(() => { const m = document.getElementById("qz-msg"); if (m) m.textContent = `Copied ${text.split("\n").length} cards. On Quizlet: + Import → paste → Import.`; });
+    window.open("https://quizlet.com/create-set", "_blank", "noopener");
+    return;
+  }
   if (t.id === "menu") return document.getElementById("side").classList.toggle("open");
   if (t.dataset.bookfilter) { bookFilter = t.dataset.bookfilter; return render(true); }
   if (t.dataset.lib) { const [k, v] = t.dataset.lib.split(":"); lib[k] = v; return render(true); }

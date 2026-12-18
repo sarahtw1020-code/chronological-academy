@@ -1,0 +1,147 @@
+{
+ "Universe Overview (Early Universe)": {
+  "url": "https://science.nasa.gov/universe/overview/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Early Universe": {
+  "url": "https://www.cfa.harvard.edu/research/topic/early-universe",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Genesis 1 & Rig Veda 10.129 (Nasadiya Sukta)": {
+  "url": "https://sacred-texts.com/book/the-rig-veda/rig-veda-book-10-hymn-cxxix-creation",
+  "src": "Sacred-Texts (Griffith's Rig Veda); Genesis 1 KJV: biblegateway.com",
+  "status": 200
+ },
+ "Cosmic History": {
+  "url": "https://science.nasa.gov/mission/webb/early-universe/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Building Blocks": {
+  "url": "https://science.nasa.gov/universe/overview/building-blocks/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Forces": {
+  "url": "https://science.nasa.gov/universe/overview/forces/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Cosmic Microwave Background": {
+  "url": "https://www.cfa.harvard.edu/research/topic/cosmic-microwave-background",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Galaxy Formation & Evolution": {
+  "url": "https://www.cfa.harvard.edu/research/topic/galaxy-formation-and-evolution",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Galaxy Merging and Interacting": {
+  "url": "https://www.cfa.harvard.edu/research/topic/galaxies-merging-and-interacting",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Galaxy Clusters": {
+  "url": "https://www.cfa.harvard.edu/research/topic/galaxy-clusters",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Dark Energy and Dark Matter": {
+  "url": "https://www.cfa.harvard.edu/research/topic/dark-energy-and-dark-matter",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Galaxies Overview": {
+  "url": "https://science.nasa.gov/universe/galaxies/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Galaxy Types": {
+  "url": "https://science.nasa.gov/universe/galaxies/types/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Dark Matter & Dark Energy": {
+  "url": "https://science.nasa.gov/dark-matter/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Stars Overview": {
+  "url": "https://science.nasa.gov/universe/stars/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Star Types": {
+  "url": "https://science.nasa.gov/universe/stars/types/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Multiple Star Systems": {
+  "url": "https://science.nasa.gov/universe/stars/multiple-star-systems/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Planetary Systems": {
+  "url": "https://science.nasa.gov/universe/stars/planetary-system/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Quasars and other Active Black Holes": {
+  "url": "https://www.cfa.harvard.edu/research/topic/quasars-other-active-black-holes",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Star Clusters": {
+  "url": "https://www.cfa.harvard.edu/research/topic/star-clusters",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Star Formation": {
+  "url": "https://www.cfa.harvard.edu/research/topic/star-formation",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Interactive: Anatomy of a Black Hole": {
+  "url": "https://science.nasa.gov/universe/black-holes/anatomy/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Solar System": {
+  "url": "https://science.nasa.gov/solar-system/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Exoplanets: Overview, Facts, Types, Stars": {
+  "url": "https://science.nasa.gov/exoplanets/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "The Sun, Mercury, Venus, Earth, the Moon, Mars": {
+  "url": "https://science.nasa.gov/sun/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Jupiter, Saturn, Uranus, Neptune, Pluto & Dwarf Planets": {
+  "url": "https://science.nasa.gov/solar-system/planets/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Asteroids, Comets & Meteors; Kuiper Belt; Oort Cloud": {
+  "url": "https://science.nasa.gov/solar-system/asteroids/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Planet Formation": {
+  "url": "https://www.cfa.harvard.edu/research/topic/planet-formation",
+  "src": "Harvard CfA",
+  "status": "403-bot-block"
+ },
+ "Astronomy (general topics)": {
+  "url": "https://www.space.com",
+  "src": "Space.com",
+  "status": 200
+ }
+}

@@ -1,0 +1,122 @@
+{
+  "Industrial Revolution": {
+    "url": "https://www.history.com/articles/industrial-revolution",
+    "src": "HISTORY.com",
+    "status": 200
+  },
+  "Ada Lovelace": {
+    "url": "https://www.computerhistory.org/babbage/adalovelace/",
+    "src": "Computer History Museum",
+    "status": 200
+  },
+  "John Stuart Mill": {
+    "url": "https://plato.stanford.edu/entries/mill/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Romanticism": {
+    "url": "https://www.metmuseum.org/toah/hd/roma/hd_roma.htm",
+    "src": "The Met Heilbrunn Timeline of Art History",
+    "status": "403-bot-block"
+  },
+  "Seneca Falls Declaration of Sentiments": {
+    "url": "https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm",
+    "src": "National Park Service",
+    "status": 200
+  },
+  "Frederick Douglass, 'What to the Slave Is the Fourth of July?' (1852)": {
+    "url": "https://blackpast.org/african-american-history/1852-frederick-douglass-what-slave-fourth-july/",
+    "src": "BlackPast.org",
+    "status": 200
+  },
+  "Friedrich Nietzsche": {
+    "url": "https://plato.stanford.edu/entries/nietzsche/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Karl Marx": {
+    "url": "https://plato.stanford.edu/entries/marx/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Darwin Correspondence Project": {
+    "url": "https://www.darwinproject.ac.uk/",
+    "src": "University of Cambridge",
+    "status": 200
+  },
+  "Emancipation Proclamation (text)": {
+    "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html",
+    "src": "National Archives",
+    "status": 200
+  },
+  "Chinua Achebe, 'An Image of Africa' (1975)": {
+    "url": "https://www.jstor.org/stable/3819882",
+    "src": "JSTOR (Research in African Literatures)",
+    "status": 200
+  },
+  "Scramble for Africa": {
+    "url": "https://www.worldhistory.org/Scramble_for_Africa/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Wilfred Owen, 'Dulce et Decorum Est'": {
+    "url": "https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est",
+    "src": "Poetry Foundation",
+    "status": 200
+  },
+  "World War I": {
+    "url": "https://www.iwm.org.uk/history/first-world-war",
+    "src": "Imperial War Museums",
+    "status": 200
+  },
+  "Sigmund Freud": {
+    "url": "https://iep.utm.edu/freud/",
+    "src": "Internet Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Holocaust Encyclopedia": {
+    "url": "https://encyclopedia.ushmm.org/",
+    "src": "United States Holocaust Memorial Museum",
+    "status": 200
+  },
+  "Densho Encyclopedia (Japanese American incarceration)": {
+    "url": "https://encyclopedia.densho.org/",
+    "src": "Densho",
+    "status": 200
+  },
+  "FDR's Four Freedoms speech (1941)": {
+    "url": "https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress",
+    "src": "Primary source",
+    "status": 200
+  },
+  "Universal Declaration of Human Rights (text)": {
+    "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+    "src": "United Nations",
+    "status": 200
+  },
+  "Hannah Arendt": {
+    "url": "https://plato.stanford.edu/entries/arendt/",
+    "src": "Stanford Encyclopedia of Philosophy",
+    "status": 200
+  },
+  "Stanley Milgram's obedience study": {
+    "url": "https://www.simplypsychology.org/milgram.html",
+    "src": "Simply Psychology",
+    "status": 200
+  },
+  "Martin Luther King Jr., 'Letter from Birmingham Jail' (1963)": {
+    "url": "https://kinginstitute.stanford.edu/letter-birmingham-jail",
+    "src": "The Martin Luther King, Jr. Research and Education Institute (Stanford)",
+    "status": 200
+  },
+  "Apollo 11 Mission Overview": {
+    "url": "https://www.nasa.gov/history/apollo-11-mission-overview/",
+    "src": "NASA",
+    "status": 200
+  },
+  "The Cold War": {
+    "url": "https://www.history.com/articles/cold-war-history",
+    "src": "HISTORY.com",
+    "status": 200
+  }
+}

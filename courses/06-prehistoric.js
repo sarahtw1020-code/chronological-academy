@@ -31,7 +31,7 @@ COURSES.push({
       ],
       watch: [R("The Agricultural Revolution (and the Paleolithic before it)", "Crash Course World History"), R("How Did Humans Discover Fire?", "PBS Eons"), R("When Did Humans Start Making Stone Tools?", "PBS Eons"), R("The Paleolithic Age", "Khan Academy")],
       listen: [R("The Paleolithic", "In Our Time (BBC)"), R("Prehistoric Britain", "The Rest Is History")],
-      read: [R("Paleolithic", "World History Encyclopedia"), R("Human Evolution Evidence: Stone Tools", "Smithsonian Human Origins Program")],
+      read: [R("Paleolithic", "World History Encyclopedia", "https://www.worldhistory.org/Paleolithic/"), R("Human Evolution Evidence: Stone Tools", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/behavior/stone-tools")],
       homework: ["Try knapping a simple tool from soap or clay to understand flaking", "Begin book of choice under course material", "Read book of choice"]
     },
     {
@@ -44,7 +44,7 @@ COURSES.push({
       ],
       watch: [R("When Did Humans Start Talking?", "PBS Eons"), R("The Origin of Language", "TED-Ed"), R("Sapiens: The Cognitive Revolution", "Yuval Noah Harari talk")],
       listen: [R("The Origins of Language", "In Our Time (BBC)"), R("The Origins of Art and Symbolism", "The Ancients (History Hit)")],
-      read: [R("Blombos Cave", "World History Encyclopedia"), R("Behavior: The Origins of Symbolic Behavior", "Smithsonian Human Origins Program")],
+      read: [R("Blombos Cave", "Nature (Henshilwood et al., 2018)", "https://www.nature.com/articles/s41586-018-0514-3"), R("Behavior: The Origins of Symbolic Behavior", "Smithsonian Human Origins Program", "https://humanorigins.si.edu/evidence/behavior")],
       homework: ["Invent five symbols that could communicate an idea without words", "Read book of choice"]
     },
     {
@@ -58,7 +58,7 @@ COURSES.push({
       ],
       watch: [R("Cave of Forgotten Dreams (trailer & clips)", "Werner Herzog"), R("Lascaux Cave Paintings", "Smarthistory"), R("Prehistoric Art", "Khan Academy / Smarthistory"), R("Why Did Early Humans Make Art?", "TED-Ed")],
       listen: [R("Cave Art", "In Our Time (BBC)"), R("The Origins of Religion", "Philosophize This!")],
-      read: [R("Lascaux Cave", "World History Encyclopedia"), R("Chauvet Cave", "UNESCO World Heritage Centre"), R("Paleolithic Art, an introduction", "Smarthistory")],
+      read: [R("Lascaux Cave", "World History Encyclopedia", "https://www.worldhistory.org/Lascaux_Cave/"), R("Chauvet Cave", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/1426/"), R("Paleolithic Art, an introduction", "Smarthistory", "https://smarthistory.org/paleolithic-art-an-introduction/")],
       homework: ["Create a 'cave painting' of something you'd want people 30,000 years from now to know about you", "Read book of choice"]
     },
     {
@@ -71,7 +71,7 @@ COURSES.push({
       ],
       watch: [R("Doggerland: The Lost Land Under the North Sea", "Smithsonian Channel"), R("What Was the Mesolithic?", "History Time"), R("The Mesolithic Period Explained", "World History Encyclopedia")],
       listen: [R("Doggerland", "In Our Time (BBC)"), R("Doggerland & the Mesolithic", "The Ancients (History Hit)")],
-      read: [R("Mesolithic", "World History Encyclopedia"), R("Star Carr", "University of York archaeology")],
+      read: [R("Mesolithic", "World History Encyclopedia (Stone Age)", "https://www.worldhistory.org/Stone_Age/"), R("Star Carr", "University of York archaeology", "https://www.york.ac.uk/research/themes/star-carr/")],
       homework: ["Map the coastline of the world 12,000 years ago vs today", "Read book of choice"]
     },
     {
@@ -84,7 +84,7 @@ COURSES.push({
       ],
       watch: [R("The Agricultural Revolution", "Crash Course World History"), R("The Neolithic Revolution", "History Matters"), R("The Neolithic Revolution", "Khan Academy"), R("Why Did Humans Start Farming?", "TED-Ed")],
       listen: [R("The Neolithic Revolution", "In Our Time (BBC)"), R("Against the Grain with James C. Scott", "New Books Network")],
-      read: [R("Neolithic Revolution", "World History Encyclopedia"), R("The Worst Mistake in the History of the Human Race", "Jared Diamond, Discover Magazine (1987)"), R("Neolithic Revolution", "National Geographic Education")],
+      read: [R("Neolithic Revolution", "World History Encyclopedia", "https://www.worldhistory.org/article/1937/dynamics-of-the-neolithic-revolution/"), R("The Worst Mistake in the History of the Human Race", "Jared Diamond, Discover Magazine (1987)", "https://www.discovermagazine.com/the-worst-mistake-in-the-history-of-the-human-race-12157"), R("Neolithic Revolution", "World History Encyclopedia", "https://www.worldhistory.org/article/1937/dynamics-of-the-neolithic-revolution/")],
       homework: ["Grow something from seed and keep a journal: what would it take to feed yourself for a year?", "Read book of choice"]
     },
     {
@@ -98,7 +98,7 @@ COURSES.push({
       ],
       watch: [R("Göbekli Tepe: The World's First Temple?", "History Time"), R("Çatalhöyük", "Smarthistory"), R("The Mystery of Stonehenge", "English Heritage"), R("Ötzi the Iceman", "National Geographic")],
       listen: [R("Göbekli Tepe", "The Ancients (History Hit)"), R("Stonehenge", "In Our Time (BBC)")],
-      read: [R("Göbekli Tepe", "World History Encyclopedia"), R("Çatalhöyük", "UNESCO World Heritage Centre"), R("Stonehenge", "English Heritage")],
+      read: [R("Göbekli Tepe", "World History Encyclopedia", "https://www.worldhistory.org/G%C3%B6bekli_Tepe/"), R("Çatalhöyük", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/1405/"), R("Stonehenge", "English Heritage", "https://www.english-heritage.org.uk/visit/places/stonehenge/")],
       homework: ["Hold a debate with yourself: was farming progress? Write both opening statements", "Read book of choice"]
     }
   ],

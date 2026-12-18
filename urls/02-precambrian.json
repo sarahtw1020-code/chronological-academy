@@ -1,0 +1,97 @@
+{
+ "How Did the Solar System Form?": {
+  "url": "https://spaceplace.nasa.gov/solar-system-formation/en/",
+  "src": "NASA Space Place",
+  "status": 200
+ },
+ "Earth's Moon: Overview": {
+  "url": "https://science.nasa.gov/moon/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "Formation of the Earth": {
+  "url": "https://ocean.si.edu/time-capsule-rocks-uncover-early-history-earth-and-ocean",
+  "src": "Smithsonian Ocean",
+  "status": "403-bot-block"
+ },
+ "Age of the Earth": {
+  "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+  "src": "U.S. Geological Survey (USGS)",
+  "status": 200
+ },
+ "This Dynamic Earth: The Story of Plate Tectonics": {
+  "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+  "src": "USGS",
+  "status": 200
+ },
+ "Zircons and the oldest pieces of Earth": {
+  "url": "https://www.smithsonianmag.com/smart-news/little-gem-oldest-piece-earth-weve-ever-found-180949869/",
+  "src": "Smithsonian Magazine",
+  "status": 200
+ },
+ "Geologic Time Scale": {
+  "url": "https://www.geosociety.org/GSA/gsa/timescale/home.aspx",
+  "src": "Geological Society of America",
+  "status": 200
+ },
+ "How Did Life Begin?": {
+  "url": "https://science.nasa.gov/universe/search-for-life/beginnings-life-on-our-world-and-others/",
+  "src": "NASA Science",
+  "status": 200
+ },
+ "The RNA World": {
+  "url": "https://www.scientificamerican.com/article/a-simpler-origin-for-life/",
+  "src": "Scientific American",
+  "status": 200
+ },
+ "Stromatolites: Earth's Oldest Fossils": {
+  "url": "https://www.smithsonianmag.com/science-nature/earth-earliest-life-fossils-stromatolites-180974442/",
+  "src": "Smithsonian Magazine",
+  "status": 200
+ },
+ "What is DNA?": {
+  "url": "https://medlineplus.gov/genetics/understanding/basics/dna/",
+  "src": "MedlinePlus Genetics (NIH)",
+  "status": 200
+ },
+ "The Three Domains of Life": {
+  "url": "https://en.khanacademy.org/science/grade-11-biology-snc-aligned/x58c107ba92d3f0b2:domain-o-prokaryotes-protists-and-fungi/x58c107ba92d3f0b2:taxonomy-and-phylogeny-of-prokaryotes/a/prokaryote-classification-and-diversity",
+  "src": "Khan Academy",
+  "status": 200
+ },
+ "Life in Extreme Environments": {
+  "url": "https://science.nasa.gov/astrobiology/learning-resources/alp/conditions-can-life-survive-in/",
+  "src": "NASA Astrobiology",
+  "status": 200
+ },
+ "The Great Oxidation Event": {
+  "url": "https://astrobiology.nasa.gov/news/revisiting-earths-oxygenation-24-billion-years-ago/",
+  "src": "NASA Astrobiology",
+  "status": 200
+ },
+ "Banded Iron Formations": {
+  "url": "https://www.smithsonianmag.com/science-nature/complicated-role-iron-ocean-health-and-climate-change-180973893/",
+  "src": "Smithsonian Magazine",
+  "status": 200
+ },
+ "The Gaia Hypothesis": {
+  "url": "https://www.britannica.com/science/Gaia-hypothesis",
+  "src": "Encyclopaedia Britannica",
+  "status": "403-bot-block"
+ },
+ "Snowball Earth": {
+  "url": "https://www.scientificamerican.com/article/snowball-earth/",
+  "src": "Scientific American",
+  "status": 200
+ },
+ "The Ediacaran Period": {
+  "url": "https://ucmp.berkeley.edu/vendian/ediacaran.php",
+  "src": "University of California Museum of Paleontology (UCMP)",
+  "status": 200
+ },
+ "Lynn Margulis and Endosymbiosis": {
+  "url": "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/1900-to-present/endosymbiosis-lynn-margulis/",
+  "src": "Understanding Evolution (UC Berkeley)",
+  "status": 200
+ }
+}

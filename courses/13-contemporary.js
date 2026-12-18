@@ -38,9 +38,9 @@ COURSES.push({
         R("Fiasco: Iraq", "Fiasco (Leon Neyfakh)")
       ],
       read: [
-        R("The 9/11 Commission Report (executive summary)", "National Commission on Terrorist Attacks"),
-        R("Globalization", "Our World in Data"),
-        R("Torture", "Stanford Encyclopedia of Philosophy")
+        R("The 9/11 Commission Report (executive summary)", "National Commission on Terrorist Attacks (UNT archive)", "https://govinfo.library.unt.edu/911/report/911Report_Exec.htm"),
+        R("Globalization", "Our World in Data", "https://ourworldindata.org/trade-and-globalization"),
+        R("Torture", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/torture/")
       ],
       homework: [
         "Interview someone about where they were on September 11, 2001.",
@@ -69,9 +69,9 @@ COURSES.push({
         R("Reply All (archive)", "Gimlet")
       ],
       read: [
-        R("Tim Berners-Lee's original WWW proposal (1989)", "CERN"),
-        R("Internet use statistics", "Pew Research Center"),
-        R("Neil Postman, Amusing Ourselves to Death (foreword)", "Book excerpt")
+        R("Tim Berners-Lee's original WWW proposal (1989)", "W3C", "https://www.w3.org/History/1989/proposal.html"),
+        R("Internet use statistics", "Pew Research Center", "https://www.pewresearch.org/internet/fact-sheet/internet-broadband/"),
+        R("Neil Postman, Amusing Ourselves to Death (foreword)", "Wikipedia", "https://en.wikipedia.org/wiki/Amusing_Ourselves_to_Death")
       ],
       homework: [
         "Track one full day of your technology use and write: who is using whom?",
@@ -100,9 +100,9 @@ COURSES.push({
         R("Climate One", "Climate One")
       ],
       read: [
-        R("Climate Change: How Do We Know?", "NASA Climate"),
-        R("IPCC Sixth Assessment Report: Summary for Policymakers", "IPCC"),
-        R("CO2 and Greenhouse Gas Emissions", "Our World in Data")
+        R("Climate Change: How Do We Know?", "NASA Science", "https://science.nasa.gov/climate-change/evidence/"),
+        R("IPCC Sixth Assessment Report: Summary for Policymakers", "IPCC", "https://www.ipcc.ch/report/ar6/syr/downloads/report/IPCC_AR6_SYR_SPM.pdf"),
+        R("CO2 and Greenhouse Gas Emissions", "Our World in Data", "https://ourworldindata.org/co2-and-greenhouse-gas-emissions")
       ],
       homework: [
         "Calculate your carbon footprint and choose three changes to try for a month.",
@@ -130,9 +130,9 @@ COURSES.push({
         R("Free will", "Philosophize This!")
       ],
       read: [
-        R("Human Genome Project fact sheet", "National Human Genome Research Institute"),
-        R("CRISPR", "Broad Institute"),
-        R("COVID-19 data explorer", "Our World in Data")
+        R("Human Genome Project fact sheet", "National Human Genome Research Institute", "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"),
+        R("CRISPR", "Broad Institute", "https://www.broadinstitute.org/what-broad/areas-focus/project-spotlight/questions-and-answers-about-crispr"),
+        R("COVID-19 data explorer", "Our World in Data", "https://ourworldindata.org/grapher/covid")
       ],
       homework: [
         "Write a pro and con letter about using CRISPR to prevent a genetic disease, then about enhancing intelligence.",
@@ -162,9 +162,9 @@ COURSES.push({
         R("Your Undivided Attention – AI episodes", "Center for Humane Technology")
       ],
       read: [
-        R("Alan Turing, 'Computing Machinery and Intelligence' (1950)", "Primary source"),
-        R("The Chinese Room Argument", "Stanford Encyclopedia of Philosophy"),
-        R("Ethics of Artificial Intelligence and Robotics", "Stanford Encyclopedia of Philosophy")
+        R("Alan Turing, 'Computing Machinery and Intelligence' (1950)", "Mind (1950), scan of original article", "https://opessoa.fflch.usp.br/sites/opessoa.fflch.usp.br/files/Mind-1950-TURING-433-60.pdf"),
+        R("The Chinese Room Argument", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/chinese-room/"),
+        R("Ethics of Artificial Intelligence and Robotics", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/ethics-ai/")
       ],
       homework: [
         "Have a conversation with an AI and write an analysis: what does it understand, if anything?",
@@ -193,9 +193,9 @@ COURSES.push({
         R("The Ezra Klein Show", "The New York Times")
       ],
       read: [
-        R("Moral Foundations questionnaire", "YourMorals.org / MoralFoundations.org"),
-        R("Global inequality", "Our World in Data"),
-        R("Cognitive biases overview", "Encyclopaedia Britannica / Simply Psychology")
+        R("Moral Foundations questionnaire", "MoralFoundations.org", "https://moralfoundations.org/questionnaires/"),
+        R("Global inequality", "Our World in Data", "https://ourworldindata.org/economic-inequality"),
+        R("Cognitive biases overview", "Simply Psychology", "https://www.simplypsychology.org/cognitive-bias.html")
       ],
       homework: [
         "Take the Moral Foundations questionnaire and write about your results.",
@@ -224,9 +224,9 @@ COURSES.push({
         R("80,000 Hours Podcast – existential risk", "80,000 Hours")
       ],
       read: [
-        R("Ursula K. Le Guin, 'The Ones Who Walk Away from Omelas'", "Short story"),
-        R("Artemis program", "NASA"),
-        R("Existential Risk", "Our World in Data / Future of Life Institute")
+        R("Ursula K. Le Guin, 'The Ones Who Walk Away from Omelas'", "Ursula K. Le Guin official site", "https://www.ursulakleguin.com/biography"),
+        R("Artemis program", "NASA", "https://www.nasa.gov/humans-in-space/artemis/"),
+        R("Existential Risk", "Future of Life Institute", "https://futureoflife.org/")
       ],
       homework: [
         "Read 'Omelas' and write your answer: would you stay or walk away? Why?",
@@ -254,7 +254,7 @@ COURSES.push({
         R("On Being with Krista Tippett", "The On Being Project")
       ],
       read: [
-        R("Carl Sagan, 'Pale Blue Dot' passage (1994)", "Book excerpt"),
+        R("Carl Sagan, 'Pale Blue Dot' passage (1994)", "The Planetary Society", "https://www.planetary.org/worlds/pale-blue-dot"),
         R("Your own notes and journal from all 13 eras", "Your Academy notebook")
       ],
       homework: [

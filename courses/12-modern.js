@@ -40,9 +40,9 @@ COURSES.push({
         R("The Luddites", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Industrial Revolution", "Encyclopaedia Britannica"),
-        R("Ada Lovelace", "Computer History Museum"),
-        R("John Stuart Mill", "Stanford Encyclopedia of Philosophy")
+        R("Industrial Revolution", "HISTORY.com", "https://www.history.com/articles/industrial-revolution"),
+        R("Ada Lovelace", "Computer History Museum", "https://www.computerhistory.org/babbage/adalovelace/"),
+        R("John Stuart Mill", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/mill/")
       ],
       homework: [
         "Trace one object you own (a T-shirt, a phone) back through the factories and supply chains that made it.",
@@ -72,9 +72,9 @@ COURSES.push({
         R("Revolutions (Season 6: 1848)", "Mike Duncan")
       ],
       read: [
-        R("Romanticism", "Poetry Foundation / The Met Heilbrunn Timeline"),
-        R("Seneca Falls Declaration of Sentiments", "National Park Service"),
-        R("Frederick Douglass, 'What to the Slave Is the Fourth of July?' (1852)", "Primary source")
+        R("Romanticism", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/toah/hd/roma/hd_roma.htm"),
+        R("Seneca Falls Declaration of Sentiments", "National Park Service", "https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm"),
+        R("Frederick Douglass, 'What to the Slave Is the Fourth of July?' (1852)", "BlackPast.org", "https://blackpast.org/african-american-history/1852-frederick-douglass-what-slave-fourth-july/")
       ],
       homework: [
         "Read Wordsworth's 'Tintern Abbey' outdoors and write your own nature poem.",
@@ -104,9 +104,9 @@ COURSES.push({
         R("Dostoevsky's Crime and Punishment", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Friedrich Nietzsche", "Stanford Encyclopedia of Philosophy"),
-        R("Karl Marx", "Stanford Encyclopedia of Philosophy"),
-        R("Darwin Correspondence Project", "University of Cambridge")
+        R("Friedrich Nietzsche", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/nietzsche/"),
+        R("Karl Marx", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/marx/"),
+        R("Darwin Correspondence Project", "University of Cambridge", "https://www.darwinproject.ac.uk/")
       ],
       homework: [
         "Read 'The Grand Inquisitor' chapter of The Brothers Karamazov and write a reply as Alyosha.",
@@ -136,9 +136,9 @@ COURSES.push({
         R("Heart of Darkness", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Emancipation Proclamation (text)", "National Archives"),
-        R("Chinua Achebe, 'An Image of Africa' (1975)", "Essay"),
-        R("Scramble for Africa", "World History Encyclopedia")
+        R("Emancipation Proclamation (text)", "National Archives", "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation/transcript.html"),
+        R("Chinua Achebe, 'An Image of Africa' (1975)", "JSTOR (Research in African Literatures)", "https://www.jstor.org/stable/3819882"),
+        R("Scramble for Africa", "World History Encyclopedia", "https://www.worldhistory.org/Scramble_for_Africa/")
       ],
       homework: [
         "Read Heart of Darkness and Achebe's critique, then write which argument convinces you more.",
@@ -168,9 +168,9 @@ COURSES.push({
         R("The Harlem Renaissance", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Wilfred Owen, 'Dulce et Decorum Est'", "Poetry Foundation"),
-        R("World War I", "Imperial War Museums"),
-        R("Sigmund Freud", "Stanford Encyclopedia of Philosophy / Britannica")
+        R("Wilfred Owen, 'Dulce et Decorum Est'", "Poetry Foundation", "https://www.poetryfoundation.org/poems/46560/dulce-et-decorum-est"),
+        R("World War I", "Imperial War Museums", "https://www.iwm.org.uk/history/first-world-war"),
+        R("Sigmund Freud", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/freud/")
       ],
       homework: [
         "Memorize 'Dulce et Decorum Est' and write about the 'old lie'.",
@@ -200,9 +200,9 @@ COURSES.push({
         R("Hitler's Rise to Power", "The Rest Is History")
       ],
       read: [
-        R("Holocaust Encyclopedia", "United States Holocaust Memorial Museum"),
-        R("Densho Encyclopedia (Japanese American incarceration)", "Densho"),
-        R("FDR's Four Freedoms speech (1941)", "Primary source")
+        R("Holocaust Encyclopedia", "United States Holocaust Memorial Museum", "https://encyclopedia.ushmm.org/"),
+        R("Densho Encyclopedia (Japanese American incarceration)", "Densho", "https://encyclopedia.densho.org/"),
+        R("FDR's Four Freedoms speech (1941)", "Primary source", "https://www.archives.gov/milestone-documents/president-franklin-roosevelts-annual-message-to-congress")
       ],
       homework: [
         "Read Anne Frank's diary entry of July 15, 1944, and respond in your own diary.",
@@ -232,9 +232,9 @@ COURSES.push({
         R("The Nuremberg Trials", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Universal Declaration of Human Rights (text)", "United Nations"),
-        R("Hannah Arendt", "Stanford Encyclopedia of Philosophy"),
-        R("Stanley Milgram's obedience study", "Simply Psychology / APA")
+        R("Universal Declaration of Human Rights (text)", "United Nations", "https://www.un.org/en/about-us/universal-declaration-of-human-rights"),
+        R("Hannah Arendt", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/arendt/"),
+        R("Stanley Milgram's obedience study", "Simply Psychology", "https://www.simplypsychology.org/milgram.html")
       ],
       homework: [
         "Research the Milgram experiment: what would you have done, and what helps people resist?",
@@ -264,9 +264,9 @@ COURSES.push({
         R("Rachel Carson's Silent Spring", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Martin Luther King Jr., 'Letter from Birmingham Jail' (1963)", "The Martin Luther King, Jr. Research and Education Institute (Stanford)"),
-        R("Apollo 11 Mission Overview", "NASA"),
-        R("The Cold War", "Wilson Center Digital Archive / Britannica")
+        R("Martin Luther King Jr., 'Letter from Birmingham Jail' (1963)", "The Martin Luther King, Jr. Research and Education Institute (Stanford)", "https://kinginstitute.stanford.edu/letter-birmingham-jail"),
+        R("Apollo 11 Mission Overview", "NASA", "https://www.nasa.gov/history/apollo-11-mission-overview/"),
+        R("The Cold War", "HISTORY.com", "https://www.history.com/articles/cold-war-history")
       ],
       homework: [
         "Read 'Letter from Birmingham Jail' and annotate three arguments for nonviolent direct action.",

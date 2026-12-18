@@ -32,7 +32,7 @@ COURSES.push({
       ],
       watch: [R("The Roman Empire. Or Republic. Or...Which Was It?", "Crash Course World History #10"), R("Augustus: First Emperor of Rome", "Kings and Generals"), R("Roman Concrete", "TED-Ed"), R("Pompeii", "Smarthistory")],
       listen: [R("The History of Rome (Episodes 46–100)", "Mike Duncan"), R("Virgil's Aeneid", "In Our Time (BBC)"), R("Augustus", "The Rest Is History")],
-      read: [R("Roman Empire", "World History Encyclopedia"), R("Augustus", "World History Encyclopedia"), R("Pompeii", "World History Encyclopedia")],
+      read: [R("Roman Empire", "World History Encyclopedia", "https://www.worldhistory.org/Roman_Empire/"), R("Augustus", "World History Encyclopedia", "https://www.worldhistory.org/augustus/"), R("Pompeii", "World History Encyclopedia", "https://www.worldhistory.org/pompeii/")],
       homework: ["Read the Aeneid, Books 1, 2, 4 and 6", "Begin book of choice under course material", "Read book of choice"]
     },
     {
@@ -45,7 +45,7 @@ COURSES.push({
       ],
       watch: [R("Stoicism", "The School of Life"), R("Marcus Aurelius", "Einzelgänger"), R("The Philosophy of Stoicism", "TED-Ed")],
       listen: [R("Stoicism (Episodes 8–10)", "Philosophize This!"), R("Marcus Aurelius", "In Our Time (BBC)"), R("The Daily Stoic Podcast", "Ryan Holiday")],
-      read: [R("Stoicism", "Stanford Encyclopedia of Philosophy"), R("Marcus Aurelius", "World History Encyclopedia"), R("Epictetus", "Internet Encyclopedia of Philosophy")],
+      read: [R("Stoicism", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/stoicism/"), R("Marcus Aurelius", "World History Encyclopedia", "https://www.worldhistory.org/Marcus_Aurelius/"), R("Epictetus", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/epictetu/")],
       homework: ["Keep a Stoic journal for 7 days, like Marcus Aurelius, ending each entry with one thing in and out of your control", "Read book of choice"]
     },
     {
@@ -59,7 +59,7 @@ COURSES.push({
       ],
       watch: [R("Christianity from Judaism to Constantine", "Crash Course World History #11"), R("Overview: Matthew", "BibleProject"), R("The Dead Sea Scrolls", "Smithsonian Channel"), R("Who Was the Historical Jesus?", "Religion for Breakfast")],
       listen: [R("The Historical Jesus", "In Our Time (BBC)"), R("St Paul", "In Our Time (BBC)")],
-      read: [R("Jesus Christ", "World History Encyclopedia"), R("Early Christianity", "World History Encyclopedia"), R("The Dead Sea Scrolls", "Israel Antiquities Authority Digital Library")],
+      read: [R("Jesus Christ", "World History Encyclopedia", "https://www.worldhistory.org/Jesus_Christ/"), R("Early Christianity", "World History Encyclopedia", "https://www.worldhistory.org/article/1205/early-christianity/"), R("The Dead Sea Scrolls", "Israel Antiquities Authority Digital Library", "https://www.deadseascrolls.org.il/")],
       homework: ["Read the Sermon on the Mount (Matthew 5–7) and Luke 10:25–37", "Compare the Golden Rule as stated in five traditions", "Read book of choice"]
     },
     {
@@ -73,7 +73,7 @@ COURSES.push({
       ],
       watch: [R("Constantine the Great", "Kings and Generals"), R("Hypatia", "TED-Ed"), R("Early Christian Art", "Smarthistory")],
       listen: [R("The Council of Nicaea", "In Our Time (BBC)"), R("Constantine", "The History of Rome (Mike Duncan)"), R("Hypatia", "In Our Time (BBC)")],
-      read: [R("Constantine I", "World History Encyclopedia"), R("Edict of Milan", "World History Encyclopedia"), R("Hypatia of Alexandria", "World History Encyclopedia")],
+      read: [R("Constantine I", "World History Encyclopedia", "https://www.worldhistory.org/Constantine_I/"), R("Edict of Milan", "Fordham Internet History Sourcebooks", "https://sourcebooks.fordham.edu/source/edict-milan.asp"), R("Hypatia of Alexandria", "World History Encyclopedia", "https://www.worldhistory.org/Hypatia_of_Alexandria/")],
       homework: ["Read The Passion of Perpetua and Felicity (a 3rd-century prison diary)", "Read book of choice"]
     },
     {
@@ -87,7 +87,7 @@ COURSES.push({
       ],
       watch: [R("Augustine", "The School of Life"), R("The Problem of Evil", "Crash Course Philosophy #13"), R("Manichaeism", "Let's Talk Religion")],
       listen: [R("Augustine's Confessions", "In Our Time (BBC)"), R("Augustine", "Philosophize This!"), R("Augustine on Evil", "The Partially Examined Life")],
-      read: [R("Saint Augustine", "Stanford Encyclopedia of Philosophy"), R("The Problem of Evil", "Internet Encyclopedia of Philosophy"), R("Manichaeism", "World History Encyclopedia")],
+      read: [R("Saint Augustine", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/augustine/"), R("The Problem of Evil", "Internet Encyclopedia of Philosophy", "https://iep.utm.edu/evil-log/"), R("Manichaeism", "Encyclopaedia Iranica", "https://www.iranicaonline.org/articles/manicheism-1-general-survey/")],
       homework: ["Read Augustine's Confessions, Books 1–2 and 7–8", "Write: is evil a thing, a force or an absence? Defend your view", "Read book of choice"]
     },
     {
@@ -101,7 +101,7 @@ COURSES.push({
       ],
       watch: [R("The Silk Road and Ancient Trade", "Crash Course World History #9"), R("Gupta Empire", "Khan Academy"), R("The Han Dynasty", "History Matters"), R("Teotihuacan", "Smarthistory")],
       listen: [R("The Silk Road", "In Our Time (BBC)"), R("The Gupta Empire", "In Our Time (BBC)")],
-      read: [R("Han Dynasty", "World History Encyclopedia"), R("Gupta Empire", "World History Encyclopedia"), R("Silk Road", "World History Encyclopedia")],
+      read: [R("Han Dynasty", "World History Encyclopedia", "https://www.worldhistory.org/Han_Dynasty/"), R("Gupta Empire", "World History Encyclopedia", "https://www.worldhistory.org/Gupta_Empire/"), R("Silk Road", "World History Encyclopedia", "https://www.worldhistory.org/Silk_Road/")],
       homework: ["Trace one object along the Silk Road and list everyone who handled it", "Read book of choice"]
     },
     {
@@ -115,7 +115,7 @@ COURSES.push({
       ],
       watch: [R("Fall of the Roman Empire...in the 15th Century", "Crash Course World History #12"), R("The Fall of Rome", "Fall of Civilizations (YouTube)"), R("Why Did the Roman Empire Fall?", "TED-Ed")],
       listen: [R("Fall of Rome (Episodes 101–179)", "The History of Rome (Mike Duncan)"), R("The Fall of the Roman Empire", "Fall of Civilizations Podcast"), R("Boethius", "In Our Time (BBC)")],
-      read: [R("Fall of the Western Roman Empire", "World History Encyclopedia"), R("Byzantine Empire", "World History Encyclopedia"), R("Boethius", "Stanford Encyclopedia of Philosophy")],
+      read: [R("Fall of the Western Roman Empire", "World History Encyclopedia", "https://www.worldhistory.org/article/835/fall-of-the-western-roman-empire/"), R("Byzantine Empire", "World History Encyclopedia", "https://www.worldhistory.org/Byzantine_Empire/"), R("Boethius", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/boethius/")],
       homework: ["Rank the top five causes of Rome's fall and defend your ranking in one page", "Read book of choice"]
     }
   ],

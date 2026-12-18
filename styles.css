@@ -197,3 +197,22 @@ mark { background: #f3e7b5; }
 .print-root .reading-body h3 { font-size: 12pt; margin: 10pt 0 3pt; }
 .print-root .keybox { padding: 8pt 12pt; margin: 10pt 0; font-size: 9.5pt; border-radius: 6pt; }
 .print-root .reading-pg { font-size: 10pt; }
+
+/* ── Testing ── */
+ol.quiz { padding-left: 0; list-style: none; counter-reset: q; }
+.qq { border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; margin: 14px 0; counter-increment: q; }
+.qq .qtext { font-weight: 600; margin-bottom: 10px; }
+.qq .qtext::before { content: counter(q) ". "; font-family: var(--display); color: var(--faint); }
+.qq.right { border-color: #9cc5ad; background: #f6fbf8; }
+.qq.wrong { border-color: #e2a9a2; background: #fdf7f6; }
+.opt { display: flex; gap: 10px; align-items: flex-start; padding: 7px 10px; border-radius: 8px; cursor: pointer; }
+.opt:hover { background: var(--wash); }
+.opt input { margin-top: 5px; accent-color: var(--ink); }
+.opt.picked { background: var(--wash); }
+.opt.correct { background: #dcefe3; font-weight: 600; }
+.opt.chosen { background: #f6dcd8; text-decoration: line-through; }
+.explain { margin-top: 10px; font-size: 14px; color: var(--soft); }
+.result { text-align: center; border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin: 16px 0 10px; }
+.result .big { font-family: var(--display); font-weight: 100; font-size: 64px; line-height: 1; }
+.result.pass { border-color: #9cc5ad; background: #f6fbf8; }
+.result.fail { background: var(--wash); }

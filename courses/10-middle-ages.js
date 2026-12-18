@@ -39,9 +39,9 @@ COURSES.push({
         R("The Rest Is History – The Vikings", "The Rest Is History")
       ],
       read: [
-        R("Byzantine Empire", "World History Encyclopedia"),
-        R("Charlemagne", "Encyclopaedia Britannica"),
-        R("The Book of Kells", "Trinity College Dublin Library")
+        R("Byzantine Empire", "World History Encyclopedia", "https://www.worldhistory.org/Byzantine_Empire/"),
+        R("Charlemagne", "World History Encyclopedia", "https://www.worldhistory.org/Charlemagne/"),
+        R("The Book of Kells", "Trinity College Dublin Library", "https://www.tcd.ie/visitors/book-of-kells/")
       ],
       homework: [
         "Make a map of Europe and the Mediterranean in 800 AD: Byzantium, the Carolingian Empire, the Abbasid Caliphate, al-Andalus.",
@@ -71,9 +71,9 @@ COURSES.push({
         R("Avicenna", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Islamic Golden Age", "World History Encyclopedia"),
-        R("Ibn al-Haytham", "Stanford Encyclopedia of Philosophy / Britannica"),
-        R("The Art of the Abbasid Period", "The Met Heilbrunn Timeline of Art History")
+        R("Islamic Golden Age", "World History Encyclopedia", "https://www.worldhistory.org/Abbasid_Dynasty/"),
+        R("Ibn al-Haytham", "MacTutor History of Mathematics (St Andrews)", "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"),
+        R("The Art of the Abbasid Period", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/the-art-of-the-abbasid-period-750-1258")
       ],
       homework: [
         "Solve a quadratic equation by 'completing the square' as a geometric picture, like Al-Khwarizmi.",
@@ -104,10 +104,10 @@ COURSES.push({
         R("The Maya", "The Rest Is History")
       ],
       read: [
-        R("Mali Empire", "World History Encyclopedia"),
-        R("Great Zimbabwe", "UNESCO World Heritage Centre"),
-        R("Tenochtitlan", "World History Encyclopedia"),
-        R("Song Dynasty Painting", "The Met Heilbrunn Timeline of Art History")
+        R("Mali Empire", "World History Encyclopedia", "https://www.worldhistory.org/Mali_Empire/"),
+        R("Great Zimbabwe", "UNESCO World Heritage Centre", "https://whc.unesco.org/en/list/364/"),
+        R("Tenochtitlan", "World History Encyclopedia", "https://www.worldhistory.org/Tenochtitlan/"),
+        R("Song Dynasty Painting", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/northern-song-dynasty-960-1127")
       ],
       homework: [
         "Create a world map titled 'The World in 1300' showing at least eight civilizations.",
@@ -136,9 +136,9 @@ COURSES.push({
         R("Chivalry", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Feudalism", "World History Encyclopedia"),
-        R("Magna Carta translation", "British Library"),
-        R("Hildegard of Bingen", "Encyclopaedia Britannica")
+        R("Feudalism", "World History Encyclopedia", "https://www.worldhistory.org/Feudalism/"),
+        R("Magna Carta translation", "The Avalon Project (Yale Law School)", "https://avalon.law.yale.edu/medieval/magna.asp"),
+        R("Hildegard of Bingen", "World History Encyclopedia", "https://www.worldhistory.org/Hildegard_of_Bingen/")
       ],
       homework: [
         "Draw the feudal pyramid, then write a day in the life of someone at each level.",
@@ -166,9 +166,9 @@ COURSES.push({
         R("The Fourth Crusade", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("The Crusades", "World History Encyclopedia"),
-        R("Amin Maalouf, The Crusades Through Arab Eyes (introduction)", "Book excerpt"),
-        R("Thomas Aquinas on just war", "Stanford Encyclopedia of Philosophy (War)")
+        R("The Crusades", "World History Encyclopedia", "https://www.worldhistory.org/Crusades/"),
+        R("Amin Maalouf, The Crusades Through Arab Eyes (introduction)", "Penguin Random House (book page)", "https://www.penguinrandomhouse.com/books/104871/the-crusades-through-arab-eyes-by-amin-maalouf/"),
+        R("Thomas Aquinas on just war", "Stanford Encyclopedia of Philosophy (War)", "https://plato.stanford.edu/entries/war/")
       ],
       homework: [
         "Write two diary entries about the siege of Jerusalem in 1099: one by a crusader, one by a resident of the city.",
@@ -197,9 +197,9 @@ COURSES.push({
         R("Ockham's Razor", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Gothic Architecture", "The Met Heilbrunn Timeline of Art History"),
-        R("Thomas Aquinas", "Stanford Encyclopedia of Philosophy"),
-        R("Smarthistory: Medieval Europe", "Smarthistory")
+        R("Gothic Architecture", "The Met Heilbrunn Timeline of Art History", "https://www.metmuseum.org/essays/gothic-art"),
+        R("Thomas Aquinas", "Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/aquinas/"),
+        R("Smarthistory: Medieval Europe", "Smarthistory", "https://smarthistory.org/introduction-to-the-middle-ages/")
       ],
       homework: [
         "Sketch the cross-section of a Gothic cathedral and label the flying buttress, nave, vault and rose window.",
@@ -228,9 +228,9 @@ COURSES.push({
         R("The Peasants' Revolt", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Black Death", "World History Encyclopedia"),
-        R("Boccaccio's description of the plague in Florence (Decameron, introduction)", "Primary source"),
-        R("Fall of Constantinople", "Encyclopaedia Britannica")
+        R("Black Death", "World History Encyclopedia", "https://www.worldhistory.org/Black_Death/"),
+        R("Boccaccio's description of the plague in Florence (Decameron, introduction)", "Fordham Internet History Sourcebooks", "https://sourcebooks.fordham.edu/source/boccacio2.asp"),
+        R("Fall of Constantinople", "World History Encyclopedia", "https://www.worldhistory.org/article/1180/1453-the-fall-of-constantinople/")
       ],
       homework: [
         "Compare the Black Death and COVID-19 in a two-column chart: spread, responses, scapegoats, aftermath.",
@@ -259,9 +259,9 @@ COURSES.push({
         R("The Arabian Nights", "In Our Time (BBC Radio 4)")
       ],
       read: [
-        R("Digital Dante", "Columbia University"),
-        R("The Canterbury Tales overview", "Harvard's Geoffrey Chaucer Website"),
-        R("J.R.R. Tolkien, 'Beowulf: The Monsters and the Critics' (1936)", "Lecture")
+        R("Digital Dante", "Columbia University", "https://digitaldante.columbia.edu/dante/divine-comedy/"),
+        R("The Canterbury Tales overview", "Harvard's Geoffrey Chaucer Website", "https://chaucer.fas.harvard.edu/canterbury-tales-general"),
+        R("J.R.R. Tolkien, 'Beowulf: The Monsters and the Critics' (1936)", "Wikipedia (about the lecture)", "https://en.wikipedia.org/wiki/Beowulf:_The_Monsters_and_the_Critics")
       ],
       homework: [
         "Draw Dante's nine circles of Hell and place one modern sin where you think it belongs. Justify it.",

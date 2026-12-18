@@ -32,7 +32,7 @@ COURSES.push({
       ],
       watch: [R("Mesopotamia", "Crash Course World History #3"), R("Sumer: The First Civilization", "Fall of Civilizations (YouTube)"), R("How Writing Was Invented", "TED-Ed"), R("Cuneiform with Irving Finkel", "British Museum")],
       listen: [R("Episode 1: Sumer, the First Civilisation", "Fall of Civilizations Podcast"), R("Cuneiform", "In Our Time (BBC)")],
-      read: [R("Sumer", "World History Encyclopedia"), R("Cuneiform", "World History Encyclopedia"), R("Mesopotamia", "Khan Academy")],
+      read: [R("Sumer", "World History Encyclopedia", "https://www.worldhistory.org/sumer/"), R("Cuneiform", "World History Encyclopedia", "https://www.worldhistory.org/cuneiform/"), R("Mesopotamia", "Khan Academy", "https://www.khanacademy.org/humanities/world-history/ancient-medieval/early-civilizations/a/mesopotamia-article")],
       homework: ["Write your name in cuneiform on a clay or play-dough tablet with a chopstick", "Begin book of choice under course material", "Read book of choice"]
     },
     {
@@ -45,7 +45,7 @@ COURSES.push({
       ],
       watch: [R("The Epic of Gilgamesh", "Overly Sarcastic Productions"), R("The Epic of Gilgamesh, Lecture", "Yale / Open Yale Courses"), R("Gilgamesh & the Flood Tablet", "British Museum")],
       listen: [R("The Epic of Gilgamesh", "In Our Time (BBC)"), R("Gilgamesh", "Myths and Legends podcast")],
-      read: [R("The Epic of Gilgamesh", "World History Encyclopedia"), R("Enuma Elish", "World History Encyclopedia")],
+      read: [R("The Epic of Gilgamesh", "World History Encyclopedia", "https://www.worldhistory.org/gilgamesh/"), R("Enuma Elish", "World History Encyclopedia", "https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/")],
       homework: ["Read the Epic of Gilgamesh (Andrew George or Stephen Mitchell translation)", "Write a one-page reflection: what does Gilgamesh learn about death?", "Read book of choice"]
     },
     {
@@ -58,7 +58,7 @@ COURSES.push({
       ],
       watch: [R("The Code of Hammurabi", "TED-Ed"), R("Babylon and Hammurabi", "Khan Academy / Smarthistory"), R("The Babylonian Empire", "Kings and Generals")],
       listen: [R("Babylon", "In Our Time (BBC)"), R("Hammurabi", "The Ancients (History Hit)")],
-      read: [R("Code of Hammurabi", "World History Encyclopedia"), R("The Code of Hammurabi (translation)", "Avalon Project, Yale Law School")],
+      read: [R("Code of Hammurabi", "World History Encyclopedia", "https://www.worldhistory.org/Code_of_Hammurabi/"), R("The Code of Hammurabi (translation)", "Avalon Project, Yale Law School", "https://avalon.law.yale.edu/ancient/hamframe.asp")],
       homework: ["Write your own law code of 10 laws for a new city. What punishments? Who is protected?", "Read book of choice"]
     },
     {
@@ -72,7 +72,7 @@ COURSES.push({
       ],
       watch: [R("Ancient Egypt", "Crash Course World History #4"), R("The Rosetta Stone", "British Museum"), R("Egypt's Old Kingdom", "Fall of Civilizations (YouTube)"), R("Ancient Egyptian Art", "Smarthistory")],
       listen: [R("Egypt's Old Kingdom", "Fall of Civilizations Podcast"), R("The History of Egypt Podcast", "Dominic Perry"), R("Akhenaten", "In Our Time (BBC)")],
-      read: [R("Ancient Egypt", "World History Encyclopedia"), R("Ma'at", "World History Encyclopedia"), R("Ancient Egyptian Art", "Metropolitan Museum Heilbrunn Timeline of Art History")],
+      read: [R("Ancient Egypt", "World History Encyclopedia", "https://www.worldhistory.org/egypt/"), R("Ma'at", "World History Encyclopedia", "https://www.worldhistory.org/Ma'at/"), R("Ancient Egyptian Art", "Metropolitan Museum Heilbrunn Timeline (Egypt, 8000–2000 B.C.)", "https://www.metmuseum.org/toah/ht/02/afe.html")],
       homework: ["Read the Negative Confession from the Book of the Dead and write your own 42 'I have not' statements", "Read book of choice"]
     },
     {
@@ -86,7 +86,7 @@ COURSES.push({
       ],
       watch: [R("Indus Valley Civilization", "Crash Course World History #2"), R("The Indus Valley", "Fall of Civilizations (YouTube)"), R("Ancient China: The Shang Dynasty", "Khan Academy"), R("Oracle Bones", "Smarthistory")],
       listen: [R("The Indus Valley Civilisation", "In Our Time (BBC)"), R("The Shang Dynasty", "The China History Podcast")],
-      read: [R("Indus Valley Civilization", "World History Encyclopedia"), R("Shang Dynasty", "World History Encyclopedia"), R("Mandate of Heaven", "World History Encyclopedia")],
+      read: [R("Indus Valley Civilization", "World History Encyclopedia", "https://www.worldhistory.org/Indus_Valley_Civilization/"), R("Shang Dynasty", "World History Encyclopedia", "https://www.worldhistory.org/Shang_Dynasty/"), R("Mandate of Heaven", "World History Encyclopedia", "https://www.worldhistory.org/Mandate_of_Heaven/")],
       homework: ["Write three questions you would carve on an oracle bone and what answers would mean", "Read book of choice"]
     },
     {
@@ -99,7 +99,7 @@ COURSES.push({
       ],
       watch: [R("Zoroastrianism", "Let's Talk Religion"), R("The Vedas", "Let's Talk Religion"), R("Overview: Exodus", "BibleProject"), R("Ancient Israel", "Crash Course World History")],
       listen: [R("Zoroastrianism", "In Our Time (BBC)"), R("The Rig Veda", "In Our Time (BBC)")],
-      read: [R("Zoroastrianism", "World History Encyclopedia"), R("Vedic Period", "World History Encyclopedia"), R("Ancient Israel", "World History Encyclopedia")],
+      read: [R("Zoroastrianism", "World History Encyclopedia", "https://www.worldhistory.org/zoroastrianism/"), R("Vedic Period", "World History Encyclopedia (The Vedas)", "https://www.worldhistory.org/The_Vedas/"), R("Ancient Israel", "World History Encyclopedia (Kingdom of Israel)", "https://www.worldhistory.org/Kingdom_of_Israel/")],
       homework: ["Compare three creation stories (Enuma Elish, Genesis 1, Nasadiya hymn) in a chart", "Read book of choice"]
     },
     {
@@ -112,7 +112,7 @@ COURSES.push({
       ],
       watch: [R("The Bronze Age Collapse", "Fall of Civilizations (YouTube)"), R("1177 B.C.: When Civilization Collapsed", "Eric Cline lecture"), R("The Battle of Kadesh", "Kings and Generals")],
       listen: [R("The Bronze Age Collapse", "Fall of Civilizations Podcast"), R("The Bronze Age Collapse", "In Our Time (BBC)")],
-      read: [R("Bronze Age Collapse", "World History Encyclopedia"), R("Sea Peoples", "World History Encyclopedia")],
+      read: [R("Bronze Age Collapse", "World History Encyclopedia", "https://www.worldhistory.org/Bronze_Age_Collapse/"), R("Sea Peoples", "World History Encyclopedia", "https://www.worldhistory.org/Sea_Peoples/")],
       homework: ["Draw a network map of Bronze Age trade and mark which links failing would bring down the rest", "Read book of choice"]
     }
   ],

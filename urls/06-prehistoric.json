@@ -1,0 +1,72 @@
+{
+  "Paleolithic": {
+    "url": "https://www.worldhistory.org/Paleolithic/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Human Evolution Evidence: Stone Tools": {
+    "url": "https://humanorigins.si.edu/evidence/behavior/stone-tools",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Blombos Cave": {
+    "url": "https://www.nature.com/articles/s41586-018-0514-3",
+    "src": "Nature (Henshilwood et al., 2018)",
+    "status": 200
+  },
+  "Behavior: The Origins of Symbolic Behavior": {
+    "url": "https://humanorigins.si.edu/evidence/behavior",
+    "src": "Smithsonian Human Origins Program",
+    "status": 200
+  },
+  "Lascaux Cave": {
+    "url": "https://www.worldhistory.org/Lascaux_Cave/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Chauvet Cave": {
+    "url": "https://whc.unesco.org/en/list/1426/",
+    "src": "UNESCO World Heritage Centre",
+    "status": 200
+  },
+  "Paleolithic Art, an introduction": {
+    "url": "https://smarthistory.org/paleolithic-art-an-introduction/",
+    "src": "Smarthistory",
+    "status": "403-bot-block"
+  },
+  "Mesolithic": {
+    "url": "https://www.worldhistory.org/Stone_Age/",
+    "src": "World History Encyclopedia (Stone Age)",
+    "status": "403-bot-block"
+  },
+  "Star Carr": {
+    "url": "https://www.york.ac.uk/research/themes/star-carr/",
+    "src": "University of York archaeology",
+    "status": 200
+  },
+  "Neolithic Revolution": {
+    "url": "https://www.worldhistory.org/article/1937/dynamics-of-the-neolithic-revolution/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "The Worst Mistake in the History of the Human Race": {
+    "url": "https://www.discovermagazine.com/the-worst-mistake-in-the-history-of-the-human-race-12157",
+    "src": "Jared Diamond, Discover Magazine (1987)",
+    "status": 200
+  },
+  "Göbekli Tepe": {
+    "url": "https://www.worldhistory.org/G%C3%B6bekli_Tepe/",
+    "src": "World History Encyclopedia",
+    "status": "403-bot-block"
+  },
+  "Çatalhöyük": {
+    "url": "https://whc.unesco.org/en/list/1405/",
+    "src": "UNESCO World Heritage Centre",
+    "status": 200
+  },
+  "Stonehenge": {
+    "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/",
+    "src": "English Heritage",
+    "status": 200
+  }
+}

@@ -41,8 +41,8 @@ COURSES.push({
       ],
       read: [
         R("Universe Overview (Early Universe)", "NASA Science", "https://science.nasa.gov/universe/overview/"),
-        R("Early Universe", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic"),
-        R("Genesis 1 & Rig Veda 10.129 (Nasadiya Sukta)", "Primary texts")
+        R("Early Universe", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/early-universe"),
+        R("Genesis 1 & Rig Veda 10.129 (Nasadiya Sukta)", "Sacred-Texts (Griffith's Rig Veda); Genesis 1 KJV: biblegateway.com", "https://sacred-texts.com/book/the-rig-veda/rig-veda-book-10-hymn-cxxix-creation")
       ],
       homework: ["Begin book of choice under course material.", "Write one paragraph: which creation myth moves you most, and why?"] },
 
@@ -66,7 +66,7 @@ COURSES.push({
         R("Ep. 6: More Evidence for the Big Bang", "Astronomy Cast", SP("1aEiD91COBEWKrQnRHTWJx")),
         R("The Beginning of the Universe with Brian Keating", "StarTalk Radio", SP("1iVVr1bUT7KZsnxjhUI4bO"))
       ],
-      read: [R("Cosmic History", "NASA Science")],
+      read: [R("Cosmic History", "NASA Science", "https://science.nasa.gov/mission/webb/early-universe/")],
       homework: ["Written step-by-step explanation of the first 3 minutes.", "Create a Big Bang expansion timeline.", "Khan Academy Unit 1 – Cosmology.", "Read book of choice."] },
 
     { n: "3", title: "Early Universe Physics + the Cosmic Microwave Background", focus: "Inflation → fundamental physics; first light + structure seeds.",
@@ -88,10 +88,10 @@ COURSES.push({
         R("Flat Universe", "StarTalk Radio", SP("4yQPm6fQzv1hI7NegK5FW4"))
       ],
       read: [
-        R("Cosmic History", "NASA Science", "https://science.nasa.gov/universe/overview/"),
+        R("Cosmic History", "NASA Science", "https://science.nasa.gov/mission/webb/early-universe/"),
         R("Building Blocks", "NASA Science", "https://science.nasa.gov/universe/overview/building-blocks/"),
         R("Forces", "NASA Science", "https://science.nasa.gov/universe/overview/forces/"),
-        R("Cosmic Microwave Background", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic")
+        R("Cosmic Microwave Background", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/cosmic-microwave-background")
       ],
       homework: ["Khan Academy Unit 1 – Cosmology.", "Recreate NASA's 'History of the Universe' timeline.", "Read book of choice."] },
 
@@ -119,13 +119,13 @@ COURSES.push({
         R("Dark Matter Mysteries with Katherine Freese", "StarTalk Radio", SP("6LRhzw4Fham9Wu36dd59s1"))
       ],
       read: [
-        R("Galaxy Formation & Evolution", "Harvard CfA"),
-        R("Galaxy Merging and Interacting", "Harvard CfA"),
-        R("Galaxy Clusters", "Harvard CfA"),
-        R("Dark Energy and Dark Matter", "Harvard CfA"),
+        R("Galaxy Formation & Evolution", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/galaxy-formation-and-evolution"),
+        R("Galaxy Merging and Interacting", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/galaxies-merging-and-interacting"),
+        R("Galaxy Clusters", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/galaxy-clusters"),
+        R("Dark Energy and Dark Matter", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/dark-energy-and-dark-matter"),
         R("Galaxies Overview", "NASA Science", "https://science.nasa.gov/universe/galaxies/"),
         R("Galaxy Types", "NASA Science", "https://science.nasa.gov/universe/galaxies/types/"),
-        R("Dark Matter & Dark Energy", "NASA Science")
+        R("Dark Matter & Dark Energy", "NASA Science", "https://science.nasa.gov/dark-matter/")
       ],
       homework: ["Khan Academy Unit 2 – Cosmology.", "Read book of choice."] },
 
@@ -151,10 +151,10 @@ COURSES.push({
         R("Einstein's Crumbs with Janna Levin", "StarTalk Radio", SP("42RDNlfCDHlEyCFXcuUEY2"))
       ],
       read: [
-        R("Stars Overview", "NASA Science"), R("Star Types", "NASA Science"),
-        R("Multiple Star Systems", "NASA Science"), R("Planetary Systems", "NASA Science"),
-        R("Quasars and other Active Black Holes", "Harvard CfA"), R("Star Clusters", "Harvard CfA"),
-        R("Star Formation", "Harvard CfA"),
+        R("Stars Overview", "NASA Science", "https://science.nasa.gov/universe/stars/"), R("Star Types", "NASA Science", "https://science.nasa.gov/universe/stars/types/"),
+        R("Multiple Star Systems", "NASA Science", "https://science.nasa.gov/universe/stars/multiple-star-systems/"), R("Planetary Systems", "NASA Science", "https://science.nasa.gov/universe/stars/planetary-system/"),
+        R("Quasars and other Active Black Holes", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/quasars-other-active-black-holes"), R("Star Clusters", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/star-clusters"),
+        R("Star Formation", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/star-formation"),
         R("Interactive: Anatomy of a Black Hole", "NASA Science", "https://science.nasa.gov/universe/black-holes/anatomy/")
       ],
       homework: ["Star lifecycle evolution chart.", "Black hole concept map.", "Read book of choice."] },
@@ -196,11 +196,11 @@ COURSES.push({
       ],
       read: [
         R("Solar System", "NASA Science", "https://science.nasa.gov/solar-system/"),
-        R("Exoplanets: Overview, Facts, Types, Stars", "NASA Science"),
-        R("The Sun, Mercury, Venus, Earth, the Moon, Mars", "NASA Science"),
-        R("Jupiter, Saturn, Uranus, Neptune, Pluto & Dwarf Planets", "NASA Science"),
-        R("Asteroids, Comets & Meteors; Kuiper Belt; Oort Cloud", "NASA Science"),
-        R("Planet Formation", "Harvard CfA"),
+        R("Exoplanets: Overview, Facts, Types, Stars", "NASA Science", "https://science.nasa.gov/exoplanets/"),
+        R("The Sun, Mercury, Venus, Earth, the Moon, Mars", "NASA Science", "https://science.nasa.gov/sun/"),
+        R("Jupiter, Saturn, Uranus, Neptune, Pluto & Dwarf Planets", "NASA Science", "https://science.nasa.gov/solar-system/planets/"),
+        R("Asteroids, Comets & Meteors; Kuiper Belt; Oort Cloud", "NASA Science", "https://science.nasa.gov/solar-system/asteroids/"),
+        R("Planet Formation", "Harvard CfA", "https://www.cfa.harvard.edu/research/topic/planet-formation"),
         R("Astronomy (general topics)", "Space.com", "https://www.space.com")
       ],
       homework: ["Khan Academy Unit 2.", "Build a solar system scale model.", "Read book of choice."] }
