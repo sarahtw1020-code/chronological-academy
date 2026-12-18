@@ -6,6 +6,15 @@
 
 const COURSES = [];
 
+// ── In-app study readings (personal-use edition) ─────────────
+// Original rewritten readings for each article live in /readings,
+// one file per era. To make a links-only edition (e.g. to sell or
+// share), set SHOW_READINGS = false OR delete the /readings folder
+// and its <script> tags in index.html. Articles then show as links.
+const SHOW_READINGS = true;
+const READINGS = {};               // READINGS[courseId][articleTitle] = { minutes, body, keyPoints, questions }
+function addReadings(courseId, byTitle) { READINGS[courseId] = Object.assign(READINGS[courseId] || {}, byTitle); }
+
 // ── Interdisciplinary seminar classes ("tracks") ──────────────
 // Every lesson and book is tagged with tracks, so each track
 // becomes its own class you can follow straight through history.

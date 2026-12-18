@@ -145,7 +145,73 @@ function era(c, tab) {
 
 function resItem(c, wi, kind, code, r, i) {
   const key = `${c.id}|w${wi}|${code}${i}`;
+  const rd = kind === "read" && readingFor(c, r.title);
+  if (rd) return `<div class="item res ${done[key] ? "done" : ""}">${check(key)}<div class="body"><a class="ttl" href="#/read/${c.id}/${wi}/${i}">${esc(r.title)}</a>${r.src ? ` <span class="src">· ${esc(r.src)}</span>` : ""}
+    <div class="src"><a href="#/read/${c.id}/${wi}/${i}" style="border:0">📖 Read here · ${rd.minutes || readMinutes(rd)} min</a> · <a href="${esc(resUrl(r, kind))}" target="_blank" rel="noopener">original ↗</a></div></div></div>`;
   return `<div class="item res ${done[key] ? "done" : ""}">${check(key)}<div class="body"><a class="ttl" href="${esc(resUrl(r, kind))}" target="_blank" rel="noopener">${esc(r.title)}</a>${r.src ? ` <span class="src">· ${esc(r.src)}</span>` : ""}${r.url ? "" : ` <span class="src" title="Opens a search">↗</span>`}</div></div>`;
+}
+
+// ── Readings (personal-use edition; see core.js) ───────────
+const READ_ON = typeof SHOW_READINGS !== "undefined" && SHOW_READINGS && typeof READINGS !== "undefined";
+function readingFor(c, title) { return READ_ON ? (READINGS[c.id] || {})[title] : null; }
+const readMinutes = rd => Math.max(2, Math.round(String(rd.body || "").split(/\s+/).length / 220));
+// Tiny markdown: ## headings, - bullets, **bold**, *italic*, > quotes, blank-line paragraphs.
+function md(text) {
+  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<i>$2</i>");
+  return String(text || "").trim().split(/\n\s*\n/).map(block => {
+    const lines = block.split("\n").map(l => l.trim()).filter(Boolean);
+    if (lines.every(l => /^[-•] /.test(l))) return `<ul>${lines.map(l => `<li>${inline(l.slice(2))}</li>`).join("")}</ul>`;
+    if (lines.every(l => /^> ?/.test(l))) return `<blockquote>${inline(lines.map(l => l.replace(/^> ?/, "")).join(" "))}</blockquote>`;
+    return lines.map(l => /^#{2,3} /.test(l) ? `<h3>${inline(l.replace(/^#+ /, ""))}</h3>` : null).every(Boolean)
+      ? lines.map(l => `<h3>${inline(l.replace(/^#+ /, ""))}</h3>`).join("")
+      : (() => { let out = "", para = []; const flush = () => { if (para.length) out += `<p>${inline(para.join(" "))}</p>`; para = []; };
+          lines.forEach(l => { if (/^#{2,3} /.test(l)) { flush(); out += `<h3>${inline(l.replace(/^#+ /, ""))}</h3>`; } else if (/^[-•] /.test(l)) { flush(); out += `<ul><li>${inline(l.slice(2))}</li></ul>`; } else para.push(l); });
+          flush(); return out; })();
+  }).join("").replace(/<\/ul><ul>/g, "");
+}
+// All readable articles in a course, in order (for prev/next).
+function readList(c) {
+  const out = [];
+  c.weeks.forEach((w, wi) => (w.read || []).forEach((r, i) => { const rd = readingFor(c, r.title); if (rd) out.push({ w, wi, i, r, rd }); }));
+  return out;
+}
+function readerPage(c, wi, i) {
+  const w = c.weeks[wi], r = w && (w.read || [])[i], rd = r && readingFor(c, r.title);
+  if (!rd) return `<p class="empty">That reading isn't available. <a href="#/era/${c.id}">Back to ${esc(c.title)}</a></p>`;
+  const list = readList(c), pos = list.findIndex(x => x.wi === wi && x.i === i), prev = list[pos - 1], next = list[pos + 1];
+  const key = `${c.id}|w${wi}|a${i}`;
+  const link = x => `#/read/${c.id}/${x.wi}/${x.i}`;
+  return `<article class="reader">
+    <div class="kicker"><a href="#/era/${c.id}" style="text-decoration:none">Era ${c.n} · ${esc(c.title)}</a> · <a href="#/era/${c.id}/syllabus" style="text-decoration:none">Week ${esc(w.n)}: ${esc(w.title)}</a></div>
+    <h1 class="era" style="font-size:clamp(30px,4vw,44px);margin-top:8px">${esc(r.title)}</h1>
+    <div class="muted" style="margin:8px 0 4px">${rd.minutes || readMinutes(rd)} min read · Study reading, rewritten for personal use${r.src ? ` from the topic of the ${esc(r.src)} article` : ""} · <a href="${esc(resUrl(r, "read"))}" target="_blank" rel="noopener">Original ↗</a></div>
+    <div class="reading-body">${md(rd.body)}</div>
+    ${(rd.keyPoints || []).length ? `<div class="keybox"><div class="sec-label" style="margin-top:0">Key Points</div><ul>${rd.keyPoints.map(k => `<li>${esc(k)}</li>`).join("")}</ul></div>` : ""}
+    ${(rd.questions || []).length ? `<div class="sec-label">Check Yourself</div><ol class="obj">${rd.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ol>` : ""}
+    <div class="item ${done[key] ? "done" : ""}" style="margin-top:24px">${check(key)}<div class="body"><span class="ttl">Mark this reading as done</span></div></div>
+    <div class="row" style="justify-content:space-between;margin-top:36px">
+      ${prev ? `<a class="btn ghost" href="${link(prev)}">← ${esc(prev.r.title)}</a>` : `<a class="btn ghost" href="#/era/${c.id}/syllabus">← Syllabus</a>`}
+      ${next ? `<a class="btn" href="${link(next)}">${esc(next.r.title)} →</a>` : `<a class="btn" href="#/era/${c.id}/syllabus">Back to syllabus →</a>`}
+    </div></article>`;
+}
+function printReadings(only) {
+  const list = (only ? COURSES.filter(c => c.id === only) : COURSES).map(c => ({ c, items: readList(c) })).filter(x => x.items.length);
+  const total = list.reduce((a, x) => a + x.items.length, 0);
+  return `<div class="print-root"><div class="no-print row" style="margin-bottom:20px"><button class="btn" onclick="print()">Print / Save as PDF</button><a class="btn ghost" href="#/">← Back to app</a></div>
+    <section class="pg cover"><div class="display">Chronological<br>Interdisciplinary<br>Academy Readings</div>
+      <p class="muted">${total} study readings · personal-use edition</p></section>
+    <section class="pg"><h2 style="font-family:var(--display);font-weight:100;text-transform:uppercase;letter-spacing:.1em">Table of Content</h2>
+      <ul class="center-list">${list.map(x => `<li>${esc(x.c.title)} <span class="muted">(${x.items.length} readings)</span></li>`).join("")}</ul></section>
+    ${list.map(({ c, items }) => `
+      <section class="pg divider"><div><h1>${esc(c.title)}</h1><p class="muted">Readings · ${esc(c.span)}</p></div></section>
+      ${items.map(({ w, r, rd }) => `<section class="pg reading-pg">
+        <div class="kicker">Week ${esc(w.n)}: ${esc(w.title)}</div>
+        <h2 style="text-align:left;margin:4pt 0">${esc(r.title)}</h2>
+        <div class="muted" style="font-size:8.5pt;margin-bottom:10pt">Rewritten study reading${r.src ? ` · topic source: ${esc(r.src)}` : ""}</div>
+        <div class="reading-body">${md(rd.body)}</div>
+        ${(rd.keyPoints || []).length ? `<div class="keybox"><b>Key Points</b><ul>${rd.keyPoints.map(k => `<li>${esc(k)}</li>`).join("")}</ul></div>` : ""}
+        ${(rd.questions || []).length ? `<p><b>Check Yourself</b></p><ol>${rd.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ol>` : ""}
+      </section>`).join("")}`).join("")}</div>`;
 }
 function syllabus(c) {
   return `
@@ -270,6 +336,7 @@ function search(q) {
     c.weeks.forEach(w => {
       (w.lessons || []).forEach(l => test(l.t, l.d, l.disc) && hits.push([c, "Lesson · Week " + w.n, l.t, l.d, "syllabus"]));
       RES_KINDS.forEach(([k, label]) => (w[k] || []).forEach(r => test(r.title, r.src) && hits.push([c, label.slice(0, -1), r.title, r.src, "syllabus"])));
+      (w.read || []).forEach((r, i) => { const rd = readingFor(c, r.title); if (rd && !test(r.title, r.src) && test(rd.body)) { const b = String(rd.body), at = b.toLowerCase().indexOf(needle); hits.push([c, "Reading", r.title, "…" + b.slice(Math.max(0, at - 80), at + 120).replace(/[#*]/g, "") + "…", `__read/${c.weeks.indexOf(w)}/${i}`]); } });
     });
     c.books.forEach(b => test(b.title, b.author, b.note) && hits.push([c, "Book", `${b.title} — ${b.author}`, b.note, "reading"]));
     const g = c.studyGuide || {};
@@ -279,7 +346,7 @@ function search(q) {
     (g.timeline || []).forEach(t => test(t.what, t.when) && hits.push([c, "Timeline", t.when, t.what, "study"]));
   });
   return `<div class="kicker">${plural(hits.length, "result")}</div><h1 class="era">“${esc(q)}”</h1>
-  ${hits.slice(0, 300).map(([c, type, t, d, tab]) => `<div class="hit"><span class="disc">${esc(type)} · ${esc(c.title)}</span><br><a href="#/era/${c.id}/${tab}" class="ttl">${hl(t)}</a><div class="desc">${hl(d || "")}</div></div>`).join("") || `<p class="empty">Nothing found.</p>`}`;
+  ${hits.slice(0, 300).map(([c, type, t, d, tab]) => `<div class="hit"><span class="disc">${esc(type)} · ${esc(c.title)}</span><br><a href="${tab.startsWith("__read/") ? `#/read/${c.id}/${tab.slice(7)}` : `#/era/${c.id}/${tab}`}" class="ttl">${hl(t)}</a><div class="desc">${hl(d || "")}</div></div>`).join("") || `<p class="empty">Nothing found.</p>`}`;
 }
 
 // ── Progress & backup ──────────────────────────────────────
@@ -291,7 +358,7 @@ function progressPage() {
   <h2>Back up or move your progress</h2>
   <p class="muted">Your checkmarks and notes live in this browser. Download a backup now and then, or to move to another computer.</p>
   <div class="row"><button class="btn" id="export">Download backup</button><label class="btn ghost">Restore from backup<input type="file" id="import" accept=".json" hidden></label>
-  <a class="btn ghost" href="#/print">Printable version (Save as PDF)</a></div>`;
+  <a class="btn ghost" href="#/print">Printable curriculum (PDF)</a>${READ_ON ? `<a class="btn ghost" href="#/print-readings">Printable readings (PDF)</a>` : ""}</div>`;
 }
 
 // ── Print layout (mirrors the Canva document structure) ───
@@ -367,15 +434,18 @@ function parse() {
   if (a === "progress") return { name: "progress" };
   if (a === "search") return { name: "search", q: decodeURIComponent(b || "") };
   if (a === "print") return { name: "print", only: b };
+  if (a === "print-readings") return { name: "printReadings", only: b };
+  if (a === "read" && COURSES.find(x => x.id === b)) { const p = location.hash.split("/"); return { name: "read", era: b, wi: +p[3], i: +p[4] }; }
   return { name: "home" };
 }
 let lastRoute = "";
 function render(keepScroll) {
   const r = parse();
+  if (r.name === "printReadings") { $app.innerHTML = printReadings(r.only); document.title = "Chronological Interdisciplinary Academy Readings"; return; }
   if (r.name === "print") { $app.innerHTML = printLayout(r.only); document.title = "Chronological Interdisciplinary Academy Curriculum"; return; }
   const c = COURSES.find(x => x.id === r.era);
   const content = { home, tracks: tracksPage, library, progress: progressPage,
-    era: () => era(c, r.tab), track: () => trackPage(TR[r.track]), search: () => search(r.q) }[r.name]();
+    era: () => era(c, r.tab), read: () => readerPage(c, r.wi, r.i), track: () => trackPage(TR[r.track]), search: () => search(r.q) }[r.name]();
   const y = scrollY;
   $app.innerHTML = shell(r, content);
   document.title = (c ? c.title + " · " : "") + "Chronological Interdisciplinary Academy";
