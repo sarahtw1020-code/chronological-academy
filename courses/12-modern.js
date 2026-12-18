@@ -505,7 +505,13 @@ COURSES.push({
     B("The Tell-Tale Heart", "Edgar Allan Poe", "1843", ["mc","ge"], "A murderer insists he is sane while confessing how a beating heart betrayed him.", "classic"),
     B("The Philosophy of Composition", "Edgar Allan Poe", "1846", ["ab"], "Poe's essay claiming he built 'The Raven' step by step from its intended effect.", "classic"),
     B("The Cask of Amontillado", "Edgar Allan Poe", "1846", ["ge","pj"], "A nobleman's perfect revenge, told fifty years later, as he walls his enemy up in the family catacombs.", "classic"),
-    B("Eureka", "Edgar Allan Poe", "1848", ["nb","kn"], "Poe's 'prose poem' on a universe born from a single particle, with the first plausible answer to why the night sky is dark.", "classic")
+    B("Eureka", "Edgar Allan Poe", "1848", ["nb","kn"], "Poe's 'prose poem' on a universe born from a single particle, with the first plausible answer to why the night sky is dark.", "classic"),
+    B("The Happy Prince and Other Tales", "Oscar Wilde", "1888", ["ge","lv","ab"], "Five literary fairy tales about love, sacrifice and the cost of beauty, including 'The Happy Prince' and 'The Selfish Giant'.", "classic"),
+    B("Lady Windermere's Fan", "Oscar Wilde", "1892", ["lv","ec"], "Wilde's first society comedy: a strictly moral young wife, a scandalous woman with a secret, and a fan left in the wrong room.", "classic"),
+    B("Salomé", "Oscar Wilde", "1893", ["ab","ge"], "A Symbolist tragedy written in French about the princess who demands the head of John the Baptist; banned from the London stage in 1892.", "classic"),
+    B("An Ideal Husband", "Oscar Wilde", "1895", ["pj","ec"], "A respected politician is blackmailed over the secret crime that made his fortune.", "classic"),
+    B("De Profundis", "Oscar Wilde", "1897 (published 1905)", ["mm","mc","ab"], "Wilde's long prison letter to Lord Alfred Douglas, moving from anger to a meditation on sorrow, humility and Christ.", "classic"),
+    B("The Ballad of Reading Gaol", "Oscar Wilde", "1898", ["pj","mm"], "Wilde's poem about a soldier hanged at Reading while he was imprisoned there, and a protest against the prison system.", "classic")
   ],
   materials: {
     documentaries: [
