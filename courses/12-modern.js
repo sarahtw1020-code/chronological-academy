@@ -493,7 +493,19 @@ COURSES.push({
     B("Three Guineas", "Virginia Woolf", "1938", ["wp","pj"], "Woolf's essay in letters linking the exclusion of women to patriotism, fascism and war.", "classic"),
     B("And Then There Were None", "Agatha Christie", "1939", ["pj","ge"], "Ten people accused of escaping justice die one by one on an island; first published in Britain under a racially offensive title, later changed.", "classic"),
     B("The Mousetrap", "Agatha Christie", "1952", ["kn","ab"], "A snowbound guesthouse murder mystery and the longest-running play in West End history.", "classic"),
-    B("An Autobiography", "Agatha Christie", "1977", ["mc","lv"], "Christie's posthumous memoir of her Victorian childhood, war work, marriages, writing and archaeology.", "classic")
+    B("An Autobiography", "Agatha Christie", "1977", ["mc","lv"], "Christie's posthumous memoir of her Victorian childhood, war work, marriages, writing and archaeology.", "classic"),
+    B("History of a Six Weeks' Tour", "Mary Shelley (with Percy Bysshe Shelley)", "1817", ["nb","ab","lv"], "Mary Shelley's first book: her journal of the 1814 elopement across Europe and letters from Lake Geneva in 1816, ending with Percy's 'Mont Blanc'.", "classic"),
+    B("Mathilda", "Mary Shelley", "1819", ["mm","mc","lv"], "A short, raw novella of grief and a father's forbidden love, written after the deaths of her children in 1819 and unpublished until 1959.", "classic"),
+    B("Valperga", "Mary Shelley", "1823", ["pj","wp"], "A historical novel of medieval Tuscany about how ambition turns a real warlord into a tyrant, and the two women who love him.", "classic"),
+    B("The Last Man", "Mary Shelley", "1826", ["mm","nb","tc"], "A plague ends humanity in the late twenty-first century; a founding work of apocalyptic fiction, with Byron and Percy Shelley as characters in disguise.", "classic"),
+    B("Lodore", "Mary Shelley", "1835", ["lv","ec"], "A daughter raised in the American wilderness by her exiled father finds the mother she never knew; one of Mary Shelley's most popular novels.", "classic"),
+    B("The Narrative of Arthur Gordon Pym of Nantucket", "Edgar Allan Poe", "1838", ["nb","kn"], "Poe's only novel, a stowaway's voyage through mutiny, shipwreck and cannibalism toward a mysterious whiteness at the South Pole.", "classic"),
+    B("The Fall of the House of Usher", "Edgar Allan Poe", "1839", ["mc","mm"], "Poe's classic Gothic tale of a hypersensitive man, his buried sister and the house that collapses with them.", "classic"),
+    B("The Murders in the Rue Morgue", "Edgar Allan Poe", "1841", ["kn","ge"], "The first modern detective story, in which Dupin solves a locked-room double murder in Paris.", "classic"),
+    B("The Tell-Tale Heart", "Edgar Allan Poe", "1843", ["mc","ge"], "A murderer insists he is sane while confessing how a beating heart betrayed him.", "classic"),
+    B("The Philosophy of Composition", "Edgar Allan Poe", "1846", ["ab"], "Poe's essay claiming he built 'The Raven' step by step from its intended effect.", "classic"),
+    B("The Cask of Amontillado", "Edgar Allan Poe", "1846", ["ge","pj"], "A nobleman's perfect revenge, told fifty years later, as he walls his enemy up in the family catacombs.", "classic"),
+    B("Eureka", "Edgar Allan Poe", "1848", ["nb","kn"], "Poe's 'prose poem' on a universe born from a single particle, with the first plausible answer to why the night sky is dark.", "classic")
   ],
   materials: {
     documentaries: [
