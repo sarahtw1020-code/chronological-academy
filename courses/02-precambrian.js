@@ -4,7 +4,7 @@
 COURSES.push({
   id: "precambrian", n: 2,
   title: "Precambrian", subtitle: "Early Earth",
-  span: "4.54 billion – 541 million years ago",
+  span: "4.54 billion – 539 million years ago",
   disciplines: "Geology • Chemistry • Biology • Earth System Science",
   question: "How did a ball of molten rock become a living, breathing planet?",
   overview: "The Precambrian covers nearly 90% of Earth's history. The Sun and planets form from a collapsing cloud; a giant impact makes the Moon; the crust cools and oceans condense. Life appears by about 3.5 billion years ago as single cells, cyanobacteria fill the air with oxygen in the Great Oxidation Event, complex cells arise, Earth freezes in 'Snowball Earth' episodes, and the first multicellular life appears near the end.",
@@ -181,12 +181,12 @@ COURSES.push({
     },
     {
       n: "6", title: "Complex Cells, Snowball Earth & First Multicellular Life",
-      focus: "Proterozoic Eon (2.5 billion – 541 million years ago): eukaryotes, Rodinia, global ice, and the Ediacaran",
+      focus: "Proterozoic Eon (2.5 billion – 539 million years ago): eukaryotes, Rodinia, global ice, and the Ediacaran",
       lessons: [
         L("Endosymbiosis", "Biology", ["kn","lv"], "Lynn Margulis's once-rejected idea that mitochondria and chloroplasts were free-living bacteria. Cooperation as an engine of evolution."),
         L("Supercontinents: Rodinia", "Geology", ["nb"], "The supercontinent cycle, Rodinia's assembly (~1.1 billion years ago) and breakup."),
         L("Snowball Earth", "Earth Science", ["nb","mm"], "Ice from pole to equator, about 720–635 million years ago, and how life survived."),
-        L("The Ediacaran biota", "Paleontology", ["nb","ab"], "Dickinsonia, Charnia, and the strange soft-bodied first animals (about 575–541 million years ago)."),
+        L("The Ediacaran biota", "Paleontology", ["nb","ab"], "Dickinsonia, Charnia, and the strange soft-bodied first animals (about 575–539 million years ago)."),
         L("The Boring Billion and patience", "Philosophy", ["mm"], "Roughly a billion years (1.8–0.8 billion years ago) when little seemed to change. What does deep time teach about patience and our own brief lives?")
       ],
       watch: [
@@ -207,7 +207,7 @@ COURSES.push({
       ],
       homework: [
         "Create a Precambrian diorama (Ediacaran seafloor).",
-        "Explore EarthViewer: watch the continents move from 4.5 billion years ago to 541 million years ago.",
+        "Explore EarthViewer: watch the continents move from 4.5 billion years ago to 539 million years ago.",
         "Teach someone else about the Hadean, Archean and Proterozoic Eons.",
         "Read book of choice."
       ]
@@ -275,7 +275,7 @@ COURSES.push({
       C("Endosymbiosis", "Eukaryotic cells arose when one cell engulfed bacteria that became mitochondria (and chloroplasts)."),
       C("Snowball Earth", "Episodes ~720–635 million years ago when ice may have covered nearly the whole planet."),
       C("Supercontinent Cycle", "Continents repeatedly merge into supercontinents (e.g. Rodinia) and split apart."),
-      C("Ediacaran Biota", "The first large, complex multicellular organisms, ~575–541 million years ago.")
+      C("Ediacaran Biota", "The first large, complex multicellular organisms, ~575–539 million years ago.")
     ],
     timeline: [
       T("13.8 billion years ago", "Big Bang: universe begins expanding; formation of matter, energy and physical laws"),
@@ -286,13 +286,13 @@ COURSES.push({
       T("4.4 billion years ago", "Oldest known mineral grains (Jack Hills zircons); crust cools and oceans begin forming"),
       T("4–2.5 billion years ago", "Archean Eon: first life appears (single-celled organisms); early bacteria and archaea"),
       T("~3.5 billion years ago", "Oldest widely accepted fossils (stromatolites)"),
-      T("2.5 billion – 541 million years ago", "Proterozoic Eon"),
+      T("2.5 billion – 539 million years ago", "Proterozoic Eon"),
       T("~2.4 billion years ago", "Great Oxidation Event: oxygen begins accumulating in the atmosphere"),
       T("~2 billion years ago", "First eukaryotic (complex) cells"),
       T("~1.1 billion years ago", "Supercontinent Rodinia assembles"),
       T("~720–635 million years ago", "Snowball Earth glaciations"),
       T("~600 million years ago", "First multicellular life"),
-      T("~575–541 million years ago", "Ediacaran biota")
+      T("~575–539 million years ago", "Ediacaran biota")
     ],
     people: [
       P("James Hutton", "Founder of modern geology; proposed deep time (1788)."),
@@ -307,11 +307,11 @@ COURSES.push({
       P("Lynn Margulis", "Championed endosymbiotic theory; co-developed the Gaia hypothesis.")
     ],
     vocab: [
-      C("Precambrian", "Informal name for all of Earth's history before the Cambrian, 4.54 billion – 541 million years ago."),
+      C("Precambrian", "Informal name for all of Earth's history before the Cambrian, 4.54 billion – 539 million years ago."),
       C("Eon", "The largest division of geologic time."),
       C("Hadean Eon", "4.54–4 billion years ago; Earth forms and its crust cools."),
       C("Archean Eon", "4–2.5 billion years ago; first life appears."),
-      C("Proterozoic Eon", "2.5 billion – 541 million years ago; oxygen rises and complex cells appear."),
+      C("Proterozoic Eon", "2.5 billion – 539 million years ago; oxygen rises and complex cells appear."),
       C("Solar Nebula", "Rotating cloud of gas and dust from which the Solar System formed."),
       C("Planetesimal", "Small rocky or icy body that clumped together to form planets."),
       C("Accretion", "Growth of a body by gradually gathering material."),

@@ -57,7 +57,7 @@ But the gains have been uneven. The economist Branko Milanovic popularized the *
 
 ## Recent turns
 
-The 2008 financial crisis showed how quickly trouble in one country's banks could spread worldwide. The COVID-19 pandemic exposed fragile supply chains, as shortages of masks, chips and shipping containers rippled across the globe. Rising tensions between the United States and China, the war in Ukraine, and new tariffs have led some to speak of "deglobalization" or "friend-shoring," moving production to allied countries. Even so, global trade remains near historic highs.
+The 2008 financial crisis showed how quickly trouble in one country's banks could spread worldwide. The COVID-19 pandemic exposed fragile supply chains, as shortages of masks, chips and shipping containers rippled across the globe. Rising tensions between the United States and China, the war in Ukraine, and new tariffs have led some to speak of "deglobalization" or "friend-shoring," moving production to allied countries. Even so, global trade reached a record of about 35 trillion dollars in 2025, according to UN Trade and Development (UNCTAD).
 
 ## Thinking across disciplines
 
@@ -165,7 +165,7 @@ Berners-Lee's proposal is a model of interdisciplinary thinking: a physics lab's
 
 ## From novelty to necessity
 
-When Pew began tracking in 1995, only about 14 percent of American adults used the internet. By 2000 roughly half did; today the figure is above 95 percent. The groups that came online last tended to be older adults, people in rural areas, and those with less income or education, a pattern researchers call the **digital divide**.
+When Pew began tracking in 1995, only about 14 percent of American adults used the internet. By 2000 roughly half did; by the mid-2020s the figure was above 95 percent. The groups that came online last tended to be older adults, people in rural areas, and those with less income or education, a pattern researchers call the **digital divide**.
 
 The arrival of the iPhone in 2007 began a second revolution. Pew found that around 35 percent of American adults owned a smartphone in 2011; by the 2020s the figure exceeded 90 percent. For many lower-income households, a phone is now their main or only way to get online, which matters for applying to jobs, doing homework or reaching health care.
 
@@ -178,7 +178,7 @@ Social media spread just as rapidly. In 2005 only a small fraction of adults use
 Fact sheets like Pew's are a good place to practice reading data carefully:
 
 - **Check the date.** Technology numbers change quickly; a figure from five years ago may be badly out of date.
-- **Check the population.** "Adults" usually means 18 and older; teen surveys are separate. US figures are not global ones. Worldwide, the International Telecommunication Union estimates that roughly two-thirds of humanity now uses the internet, leaving billions still offline, mostly in poorer regions.
+- **Check the population.** "Adults" usually means 18 and older; teen surveys are separate. US figures are not global ones. Worldwide, the International Telecommunication Union estimated that about three-quarters of humanity, some 6 billion people, used the internet in 2025, leaving about 2.2 billion offline, 96 percent of them in low- and middle-income countries.
 - **Check the wording.** "Uses the internet" might mean once a year or every hour. Good surveys define their terms.
 - **Look at breakdowns.** Averages hide differences by age, income, race, region and education. Often the most interesting story is in the gaps.
 
@@ -186,7 +186,7 @@ Fact sheets like Pew's are a good place to practice reading data carefully:
 
 Few technologies in history have spread as fast. The printing press took generations to transform Europe; electricity took half a century to reach most American homes. The internet and smartphone reached near-universal adoption in roughly two decades. In this course, compare that speed to earlier revolutions and ask what it does to a society when its main way of communicating changes within a single lifetime.`,
     keyPoints: [
-      "US adult internet use rose from about 14% in 1995 to over 95% today.",
+      "US adult internet use rose from about 14% in 1995 to over 95% by the mid-2020s.",
       "Smartphone ownership jumped from about a third of adults in 2011 to over 90% in the 2020s.",
       "The 'digital divide' describes gaps in access by age, income, education and geography.",
       "Reading statistics well means checking the date, population, wording and breakdowns."
@@ -212,7 +212,7 @@ Postman's argument, put in his own way, was that Western democracies had worried
 
 Postman built on the Canadian thinker Marshall McLuhan, who argued that "the medium is the message": the form of a communication technology shapes thought more than its content does. Postman compared the America of the 1850s, when crowds stood for hours listening to the Lincoln–Douglas debates, long, complex arguments in print-shaped sentences, with the television age, in which politics, news and even religion were reshaped to fit a medium built for images, speed and entertainment.
 
-In a print culture, he argued, public discourse tends to be logical, sequential and serious, because reading demands sustained attention. On television, everything becomes show business: news is presented between commercials, with music and attractive anchors, and one disaster follows another with the cheerful transition "and now..." Information is abundant but disconnected from action, a condition he called the **information-action ratio** problem.
+In a print culture, he argued, public discourse tends to be logical, sequential and serious, because reading demands sustained attention. On television, everything becomes show business: news is presented between commercials, with music and attractive anchors, and one disaster follows another with the cheerful transition "Now... this" Information is abundant but disconnected from action, a condition he called the **information-action ratio** problem.
 
 ## Reading Postman today
 
@@ -250,8 +250,8 @@ The greenhouse effect is not a new or speculative idea. In the 1850s the America
 
 Multiple independent lines of evidence point the same way:
 
-- **Rising CO2.** Measurements begun by Charles David Keeling at Mauna Loa, Hawaii, in 1958 show CO2 climbing every year, from about 315 parts per million then to over 420 today. Ice cores show it was around 280 ppm before the Industrial Revolution and had not been this high in hundreds of thousands of years.
-- **Rising temperatures.** Global average surface temperature has risen about 1.2 degrees C (over 2 degrees F) since the late 1800s, with most of the warming since the 1970s. The last decade includes the warmest years in the instrumental record.
+- **Rising CO2.** Measurements begun by Charles David Keeling at Mauna Loa, Hawaii, in 1958 show CO2 climbing every year, from about 315 parts per million then to an annual average of about 427 in 2025. Ice cores show it was around 280 ppm before the Industrial Revolution and had not been this high in hundreds of thousands of years.
+- **Rising temperatures.** Global average surface temperature has risen roughly 1.3 to 1.4 degrees C (about 2.5 degrees F) since the late 1800s once year-to-year swings are averaged out, with most of the warming since the 1970s. According to the World Meteorological Organization, 2024 was the warmest year on record at about 1.55 degrees C above the 1850–1900 average, and 2023–2025 averaged about 1.48 degrees C. The last decade includes the warmest years in the instrumental record.
 - **Warming oceans.** The oceans have absorbed most of the extra heat, and their upper layers have warmed measurably.
 - **Shrinking ice.** Greenland and Antarctic ice sheets are losing mass; glaciers are retreating worldwide; Arctic sea ice in late summer has declined sharply since satellite records began in 1979.
 - **Sea level rise.** Global sea level has risen roughly 20 centimeters (8 inches) since 1900, and the rate is accelerating as water expands when it warms and ice melts.
@@ -270,7 +270,7 @@ Multiple studies of the published research have found that the overwhelming majo
 Climate science is a powerful example of how modern science works: physical theory, long-term measurement, many independent data sets, computer models tested against the past, and international review. It also shows that scientific knowledge does not automatically settle political questions about what to do, which depend on values, costs and justice.`,
     keyPoints: [
       "The greenhouse effect was demonstrated in the 1850s by Eunice Foote and John Tyndall.",
-      "CO2 has risen from about 280 ppm before industry to over 420 ppm today; global temperature is up about 1.2 degrees C.",
+      "CO2 has risen from about 280 ppm before industry to about 427 ppm in 2025; global temperature is up roughly 1.3 to 1.4 degrees C.",
       "Evidence includes warming oceans, shrinking ice, rising seas and more extreme heat.",
       "Isotopic fingerprints and a cooling stratosphere show the warming comes from human greenhouse gases, not the Sun."
     ],
@@ -326,7 +326,7 @@ The summaries are dense but readable. Look for the confidence labels, compare th
 
   "CO2 and Greenhouse Gas Emissions": {
     minutes: 5,
-    body: `Our World in Data, a project based at the University of Oxford, publishes free charts and data on the world's largest problems. Its pages on carbon dioxide and greenhouse gas emissions are among the best places to explore who emits, how much, and how that has changed.
+    body: `Our World in Data, run by the nonprofit Global Change Data Lab with researchers at the University of Oxford, publishes free charts and data on the world's largest problems. Its pages on carbon dioxide and greenhouse gas emissions are among the best places to explore who emits, how much, and how that has changed.
 
 ## Where emissions come from
 
@@ -343,7 +343,7 @@ Who is responsible depends on how you count, and each method tells a different s
 
 - **Annual emissions by country.** China is today's largest emitter, producing around a third of global CO2, followed by the United States, India, the European Union and Russia.
 - **Per person.** The picture changes. An average American emits roughly 14 to 15 tonnes of CO2 per year, an average person in China around 8, in India around 2, and in many African countries less than half a tonne. Small, wealthy oil-producing states such as Qatar have some of the highest per-capita emissions.
-- **Cumulative (historical) emissions.** Because CO2 stays in the atmosphere for centuries, total emissions since the Industrial Revolution matter for warming. By this measure the United States is the largest contributor, followed by China, Russia, Germany and the United Kingdom. Europe and North America together are responsible for about half of all historical CO2.
+- **Cumulative (historical) emissions.** Because CO2 stays in the atmosphere for centuries, total emissions since the Industrial Revolution matter for warming. By this measure the United States is the largest contributor, followed by China, Russia, Germany and the United Kingdom. Europe and North America together are responsible for more than half of all historical fossil-fuel CO2.
 
 There is also **consumption-based** accounting, which assigns emissions to the country that consumes goods rather than the one that manufactures them. Rich countries that import many products look worse by this measure.
 
@@ -381,7 +381,7 @@ Sequencing technology in 1990 was slow, and the project initially planned to tak
 
 A crucial decision was the **Bermuda Principles** of 1996: the public project agreed to release its data freely within 24 hours, so that no one could patent the raw human sequence. The genome became a shared resource for all of science.
 
-The 2003 sequence still had gaps in difficult, repetitive regions. In 2022 the Telomere-to-Telomere Consortium published the first truly complete human genome sequence.
+The 2003 sequence still had gaps in difficult, repetitive regions. In 2022 the Telomere-to-Telomere Consortium published the first truly complete human genome sequence (the Y chromosome followed in 2023).
 
 ## What it revealed
 
@@ -423,7 +423,7 @@ Once DNA is cut, the cell tries to repair it. Scientists can exploit that repair
 
 ## What it can do
 
-- **Medicine.** In late 2023, regulators in the UK and US approved Casgevy, the first CRISPR-based therapy, for sickle cell disease and beta thalassemia. Patients' own blood stem cells are edited to restart production of a form of hemoglobin, freeing many from painful crises and transfusions. Trials target cancers, inherited blindness, high cholesterol and more.
+- **Medicine.** Between November 2023 and January 2024, regulators in the UK and US approved Casgevy, the first CRISPR-based therapy, for sickle cell disease and beta thalassemia. Patients' own blood stem cells are edited to restart production of a form of hemoglobin, freeing many from painful crises and transfusions. Trials target cancers, inherited blindness, high cholesterol and more.
 - **Agriculture.** Crops can be edited for disease resistance, drought tolerance or nutrition, often without adding foreign DNA.
 - **Research.** CRISPR lets scientists switch genes on and off to learn what they do, accelerating nearly every field of biology.
 - **Diagnostics and ecology.** CRISPR-based tests can detect viruses, and "gene drives" could in principle spread traits through wild populations, for example to suppress malaria-carrying mosquitoes, though this raises serious ecological questions.
@@ -512,7 +512,7 @@ The paper's most forward-looking section proposed that rather than programming a
 
 ## Reading Turing today
 
-Large language models in the 2020s can hold conversations that many people find hard to distinguish from a human's, making Turing's paper more relevant than ever. Critics argue the test measures imitation, not understanding (see the Chinese Room reading). Others note that fooling people may say more about human gullibility than machine intelligence.
+Large language models in the 2020s can hold conversations that many people find hard to distinguish from a human's, making Turing's paper more relevant than ever. In a 2025 UC San Diego study, GPT-4.5, told to adopt a humanlike persona, was picked as the human 73 percent of the time in five-minute three-way chats, which the researchers called the first empirical evidence that an AI passes a standard three-party Turing test. Critics argue the test measures imitation, not understanding (see the Chinese Room reading). Others note that fooling people may say more about human gullibility than machine intelligence.
 
 Turing's life also belongs to the Power & Justice seminar. In 1952 he was prosecuted for homosexuality, then a crime in Britain, and subjected to chemical castration. He died in 1954, aged 41. The British government apologized in 2009, and he received a posthumous royal pardon in 2013. The man who asked whether machines could be accepted as minds was himself denied acceptance as a person.`,
     keyPoints: [
@@ -530,7 +530,7 @@ Turing's life also belongs to the Power & Justice seminar. In 1952 he was prosec
 
   "The Chinese Room Argument": {
     minutes: 5,
-    body: `In 1980 the American philosopher John Searle (1932–2025) published one of the most debated thought experiments in modern philosophy. The Stanford Encyclopedia of Philosophy calls it perhaps the most widely discussed argument against the idea that computers can genuinely understand.
+    body: `In 1980 the American philosopher John Searle (1932–2025) published one of the most debated thought experiments in modern philosophy. The Stanford Encyclopedia of Philosophy calls it probably the most widely discussed philosophical argument in cognitive science to appear since the Turing test.
 
 ## The thought experiment
 
@@ -594,7 +594,7 @@ Large language models generate fluent text by predicting likely sequences of wor
 
 ## Governance
 
-Governments are beginning to respond. The European Union's AI Act, adopted in 2024, classifies AI systems by risk and bans certain uses, such as some forms of social scoring. Many countries and companies have published AI principles, and international summits have discussed safety. How to regulate a fast-moving, globally developed technology remains an open question.
+Governments are beginning to respond. The European Union's AI Act, adopted in 2024, classifies AI systems by risk and bans certain uses, such as some forms of social scoring. Its bans took effect in 2025, but in 2026 the EU agreed to postpone most rules for high-risk systems to December 2027 and August 2028. Many countries and companies have published AI principles, and international summits have discussed safety. How to regulate a fast-moving, globally developed technology remains an open question.
 
 ## Connections to the course
 
@@ -631,6 +631,8 @@ The theory proposes that human moral intuitions are built on several foundations
 - **Sanctity / degradation:** a sense that some things are sacred or pure and must not be defiled, rooted in avoiding disease and contamination.
 - **Liberty / oppression:** resentment of domination and bullying, later added as a sixth foundation.
 
+In 2023 the research team published a revised questionnaire (MFQ-2) that splits fairness into **equality** and **proportionality** and measures six foundations: care, equality, proportionality, loyalty, authority and purity (liberty is not part of that version).
+
 ## Politics
 
 Haidt's research found that, on average, people who identify as liberal or progressive (in the US sense) place much more weight on care and fairness (understood as equality) than on the other foundations. Conservatives tend to draw on all foundations more evenly, giving more weight to loyalty, authority and sanctity. Libertarians emphasize liberty above all. These are tendencies across large groups, not rules for individuals.
@@ -665,7 +667,7 @@ Take the questionnaire and compare your profile with the averages. Then try a ha
 
 For most of human history, nearly everyone lived in what we would now call extreme poverty. As recently as 1820, an estimated three-quarters or more of the world's population lived on the equivalent of less than about two dollars a day (adjusted for prices). The Industrial Revolution began to change that, first in Western Europe and North America.
 
-The past few decades saw the fastest decline in extreme poverty in history. In 1990, about 38 percent of the world's people lived below the World Bank's international poverty line; by the late 2010s it was below 10 percent, even as the population grew by billions. China and India account for much of this change. Progress stalled during the COVID-19 pandemic, and extreme poverty is now increasingly concentrated in sub-Saharan Africa and in conflict-affected countries. (The World Bank periodically updates its poverty line to reflect prices; it was revised to 3 dollars a day in 2025.)
+The past few decades saw the fastest decline in extreme poverty in history. In 1990, about 38 percent of the world's people lived below the World Bank's international poverty line; by the late 2010s it was below 10 percent (at the poverty line then in use), even as the population grew by billions. China and India account for much of this change. Progress stalled during the COVID-19 pandemic, and extreme poverty is now increasingly concentrated in sub-Saharan Africa and in conflict-affected countries. (The World Bank periodically updates its poverty line to reflect prices; it was revised to 3 dollars a day in 2025.)
 
 ## Between countries and within them
 
@@ -710,7 +712,7 @@ Kahneman popularized a distinction between two modes of thought. **System 1** is
 
 - **Confirmation bias:** seeking, noticing and remembering information that supports what we already believe, while dismissing what contradicts it.
 - **Availability heuristic:** judging how likely something is by how easily examples come to mind. Plane crashes and shark attacks feel common because they are vivid and widely reported.
-- **Anchoring:** being swayed by an initial number, even an irrelevant one. In experiments, spinning a random wheel influenced people's estimates of unrelated quantities.
+- **Anchoring:** being swayed by an initial number, even an irrelevant one. In experiments, spinning a seemingly random wheel (secretly rigged to stop at 10 or 65) influenced people's estimates of unrelated quantities.
 - **Loss aversion:** losses feel roughly twice as painful as equivalent gains feel good, which makes people overly cautious or cling to bad investments.
 - **Framing effect:** the same choice described differently ("90 percent survive" vs "10 percent die") leads to different decisions.
 - **Sunk cost fallacy:** continuing something because of what we have already invested, rather than what lies ahead.
@@ -789,25 +791,26 @@ Place Omelas beside Dostoevsky's Brothers Karamazov, where Ivan asks whether uni
 
 ## Goals
 
-Artemis is designed to land astronauts near the Moon's south pole, a region no human has visited. Permanently shadowed craters there are thought to hold water ice, which could provide drinking water, oxygen and even rocket fuel (by splitting water into hydrogen and oxygen). NASA has also committed to landing the first woman and the first person of color on the Moon. Long-term plans include a small space station in lunar orbit called the **Gateway** and a sustained human presence on and around the Moon, using it as a proving ground for the far harder journey to Mars.
+Artemis is designed to land astronauts near the Moon's south pole, a region no human has visited. Permanently shadowed craters there are thought to hold water ice, which could provide drinking water, oxygen and even rocket fuel (by splitting water into hydrogen and oxygen). NASA long pledged to land the first woman and the first person of color on the Moon, though in 2025 it removed that language from many Artemis web pages. Plans long included a small space station in lunar orbit called the **Gateway**, but NASA dropped it, and in December 2026 Congress allowed its funding to be redirected to other lunar work. The goal remains a sustained human presence on and around the Moon, using it as a proving ground for the far harder journey to Mars.
 
 ## The hardware
 
 - **Space Launch System (SLS):** NASA's heavy-lift rocket, the most powerful it has ever flown.
 - **Orion:** the crew capsule, built to carry four astronauts on deep-space missions.
-- **Human Landing System:** rather than building its own lander, NASA contracted private companies. SpaceX's lunar version of its Starship vehicle was selected for the first landings, with Blue Origin selected for a later landing.
+- **Human Landing System:** rather than building its own lander, NASA contracted private companies. Both SpaceX (a lunar version of Starship) and Blue Origin (Blue Moon) hold lander contracts; as of late 2026 NASA had not decided which will carry the first landing crew.
 
 ## The missions
 
 - **Artemis I** (November–December 2022): an uncrewed test flight. Orion traveled around the Moon and returned safely, splashing down in the Pacific after about 25 days.
-- **Artemis II:** the first crewed flight, a journey around the Moon and back without landing. The crew are NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, the first non-American to travel toward the Moon. It launched on April 1, 2026, looped around the far side of the Moon, set a new record for the farthest humans have traveled from Earth, and splashed down in the Pacific on April 10.
-- **Artemis III:** the planned first crewed landing since Apollo 17, near the south pole.
+- **Artemis II:** the first crewed flight, a journey around the Moon and back without landing. The crew are NASA astronauts Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, the first non-American to travel toward the Moon. It launched on April 1, 2026, looped around the far side of the Moon, set a new record for the farthest humans have traveled from Earth (about 252,756 miles, beating Apollo 13's 1970 mark), and splashed down in the Pacific on April 10.
+- **Artemis III:** originally meant to be the first landing, it was redesigned in 2026 as a crewed test flight in Earth orbit (no earlier than mid-2027), in which Orion will rendezvous and dock with test versions of the commercial landers.
+- **Artemis IV:** now planned as the first crewed landing since Apollo 17, near the south pole, targeted for 2028.
 
 Schedules have slipped repeatedly because of technical challenges and cost, as is common with ambitious spaceflight. Check NASA's Artemis pages for the latest status of each mission.
 
 ## A new space age
 
-Artemis is international. Many countries have signed the **Artemis Accords**, a set of principles for peaceful, cooperative exploration, including transparency and sharing scientific data. It also unfolds amid competition: China has landed robotic missions on the Moon's far side and returned samples from it, and plans its own crewed landing around 2030. Private companies now play a major role in launches, landers and supply missions.
+Artemis is international. By December 2026, 79 countries had signed the **Artemis Accords**, a set of principles for peaceful, cooperative exploration, including transparency and sharing scientific data. It also unfolds amid competition: China has landed robotic missions on the Moon's far side and returned samples from it, and plans its own crewed landing around 2030. Private companies now play a major role in launches, landers and supply missions.
 
 ## Questions worth asking
 
@@ -817,7 +820,7 @@ Artemis connects the beginning of this curriculum to its end: from the cosmologi
     keyPoints: [
       "Artemis aims to return humans to the Moon, near the south pole, as a step toward Mars.",
       "Artemis I flew uncrewed around the Moon in 2022; Artemis II carried four astronauts around the Moon in April 2026.",
-      "Key hardware: the SLS rocket, the Orion capsule, and commercial landers such as SpaceX's Starship.",
+      "Key hardware: the SLS rocket, the Orion capsule, and commercial landers from SpaceX and Blue Origin; the first landing is now planned for Artemis IV.",
       "The program is international (Artemis Accords) and unfolds alongside Chinese and private lunar efforts."
     ],
     questions: [
@@ -833,7 +836,7 @@ Artemis connects the beginning of this curriculum to its end: from the cosmologi
 
 ## Natural risks
 
-- **Asteroid and comet impacts.** You studied the impact that ended the age of dinosaurs 66 million years ago. Large impacts are very rare, and NASA now tracks nearly all large near-Earth asteroids. In 2022 its DART mission deliberately crashed into a small asteroid, Dimorphos, and successfully changed its orbit, the first test of planetary defense.
+- **Asteroid and comet impacts.** You studied the impact that ended the age of dinosaurs 66 million years ago. Large impacts are very rare, and NASA has found more than 90 percent of near-Earth asteroids larger than a kilometer, though a much smaller share of the 140-meter "city-killer" class. In 2022 its DART mission deliberately crashed into a small asteroid, Dimorphos, and successfully changed its orbit, the first test of planetary defense.
 - **Supervolcanoes.** Massive eruptions, like the one at Toba about 74,000 years ago, can cool the climate for years.
 - **Natural pandemics.** Diseases from the Black Death to the 1918 influenza have killed huge fractions of populations, though none has threatened extinction.
 
@@ -849,7 +852,7 @@ Because our species has survived around 300,000 years, scholars estimate that na
 
 ## How likely?
 
-Estimates are deeply uncertain. In The Precipice (2020), the Oxford philosopher Toby Ord estimated a roughly one in six chance of existential catastrophe this century, with most of that risk coming from human activity rather than nature. Many experts consider such numbers highly speculative. The Bulletin of the Atomic Scientists' **Doomsday Clock**, created in 1947, symbolizes how close humanity is to self-destruction; in recent years it has been set closer to midnight than ever before.
+Estimates are deeply uncertain. In The Precipice (2020), the Oxford philosopher Toby Ord estimated a roughly one in six chance of existential catastrophe this century, with most of that risk coming from human activity rather than nature. Many experts consider such numbers highly speculative. The Bulletin of the Atomic Scientists' **Doomsday Clock**, created in 1947, symbolizes how close humanity is to self-destruction; in January 2026 it was set at 85 seconds to midnight, the closest ever.
 
 ## Why it matters ethically
 

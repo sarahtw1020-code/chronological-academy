@@ -21,7 +21,7 @@ Many modern groups appeared in the Paleogene: the earliest primates, early horse
 
 ## Birds and other survivors
 
-Birds diversified too. Some became giant flightless predators, such as *Gastornis* (once called *Diatryma*) in Europe and North America, and later the "terror birds" of South America. Crocodiles, turtles, snakes and lizards also recovered and spread.
+Birds diversified too. Some became giant and flightless, such as *Gastornis* (once called *Diatryma*) in Europe and North America, long pictured as a fearsome predator but now thought from isotope and jaw studies to have been a plant-eater, and later the predatory "terror birds" of South America. Crocodiles, turtles, snakes and lizards also recovered and spread.
 
 ## A changing map
 
@@ -204,7 +204,7 @@ Milankovitch cycles operate over tens of thousands of years. Current warming is 
 
 "Columbian Mammoth: Washington's State Fossil": {
   minutes: 4,
-  body: `In 1998, after a campaign led by elementary school students in Olympia, Washington adopted the **Columbian mammoth** (*Mammuthus columbi*) as its official state fossil. Mammoth remains have been found across the state, and the Burke Museum in Seattle holds important specimens.
+  body: `In 1998, after a campaign led by students at Windsor Elementary School near Cheney, Washington adopted the **Columbian mammoth** (*Mammuthus columbi*) as its official state fossil. Mammoth remains have been found across the state, and the Burke Museum in Seattle holds important specimens.
 
 ## Not the woolly mammoth
 
@@ -214,7 +214,7 @@ Columbian mammoths descended from mammoths that crossed into North America from 
 
 ## Life on the grasslands
 
-Mammoths were grazers. Their large, ridged molar teeth were built for grinding tough grasses, and each mammoth had only four big chewing teeth at a time, replaced six times over its life as they wore down. Like modern elephants, they probably lived in matriarchal family groups.
+Mammoths were grazers. Their large, ridged molar teeth were built for grinding tough grasses, and each mammoth had only four big chewing teeth in use at a time, working through six sets of molars over its life as they wore down. Like modern elephants, they probably lived in matriarchal family groups.
 
 They shared Ice Age Washington with other megafauna, including giant ground sloths, bison, horses, camels, American lions, short-faced bears and dire wolves.
 
@@ -253,7 +253,7 @@ Chimpanzees live in the forests and woodland savannas of equatorial Africa, from
 
 ## Jane Goodall's discoveries
 
-In 1960 a young Englishwoman named **Jane Goodall**, sponsored by paleoanthropologist Louis Leakey, began studying chimpanzees at Gombe Stream in Tanzania. Her observations transformed science:
+In 1960 a young Englishwoman named **Jane Goodall** (1934–2025), sponsored by paleoanthropologist Louis Leakey, began studying chimpanzees at Gombe Stream in Tanzania. Her observations transformed science:
 
 - She saw a chimpanzee she named David Greybeard strip leaves from a twig and use it to fish termites from a mound. This showed that humans were not the only toolmakers. Leakey famously responded: "Now we must redefine tool, redefine man, or accept chimpanzees as humans."
 - She documented that chimpanzees hunt and eat meat, including colobus monkeys.
@@ -336,7 +336,7 @@ Frans de Waal showed that many primates reconcile after fights, often by kissing
 
 ## Where they live
 
-Bonobos live only in the lowland rainforests of the **Democratic Republic of the Congo**, south of the Congo River. The river probably separated bonobos from chimpanzees around 1–2 million years ago, since neither ape swims. Bonobos are endangered, with perhaps 15,000–20,000 or more remaining in the wild, though numbers are uncertain because the region is hard to survey. Threats include poaching, habitat loss and armed conflict.
+Bonobos live only in the lowland rainforests of the **Democratic Republic of the Congo**, south of the Congo River. The river probably separated bonobos from chimpanzees around 1–2 million years ago, since neither ape swims. Bonobos are endangered; conservative IUCN estimates put the wild population at roughly 29,500–50,000 (older surveys suggested a minimum of 15,000–20,000), though numbers are uncertain because the region is hard to survey. Threats include poaching, habitat loss and armed conflict.
 
 ## A different kind of ape
 
@@ -395,7 +395,7 @@ Scientists study human evolution using fossils, stone tools and other artifacts,
 
 ## Our shared heritage
 
-Genetic studies show all living humans are closely related and share African ancestry. The differences that people perceive between populations are tiny in genetic terms; there is more genetic variation within any African population than between populations elsewhere.
+Genetic studies show all living humans are closely related and share African ancestry. The differences that people perceive between populations are tiny in genetic terms: most human genetic variation is found within populations rather than between them, and Africa holds more genetic diversity than the rest of the world combined.
 
 ## A philosophical question too
 
@@ -433,7 +433,7 @@ Lucy was a mosaic:
 
 ## Why Lucy mattered
 
-Before Lucy, many scientists believed that large brains evolved before upright walking. Lucy showed the opposite: our ancestors **walked upright long before their brains grew large**. That reshaped the story of human evolution.
+Some scientists had long suspected that large brains evolved before upright walking. Earlier South African finds such as the Taung Child had already hinted otherwise, but Lucy, older and far more complete, gave powerful confirmation that our ancestors **walked upright long before their brains grew large**. That reshaped the story of human evolution.
 
 ## More of her species
 
@@ -509,7 +509,7 @@ Mary Leakey wrote of one print in which the walker seemed to pause and turn brie
 
 ## A human-like body
 
-*Homo erectus* had body proportions much like ours: long legs, shorter arms, and a tall, slender build. The famous **Nariokotome Boy** (or Turkana Boy), found in 1984 near Lake Turkana in Kenya by Kamoya Kimeu, a member of Richard Leakey's team, is one of the most complete early human skeletons. He died around age 8–11 and was already about 1.6 meters tall.
+*Homo erectus* had body proportions much like ours: long legs, shorter arms, and a tall, slender build. The famous **Nariokotome Boy** (or Turkana Boy), found in 1984 near Lake Turkana in Kenya by Kamoya Kimeu, a member of Richard Leakey's team, is one of the most complete early human skeletons. He probably died at about 8–9 years old (older estimates said 11–12) and was already roughly 1.5 meters tall.
 
 These features suggest *H. erectus* was adapted for walking and possibly running long distances across open landscapes. It no longer climbed trees regularly.
 
@@ -561,7 +561,7 @@ Natural wildfires are common, so finding burned bones or charcoal does not prove
 - **Gesher Benot Ya'aqov, Israel** (about 780,000 years ago): clusters of burned flint and seeds suggest repeated use of fire in specific places.
 - **Qesem Cave, Israel** (about 300,000 years ago): a large central hearth used repeatedly, showing habitual fire use.
 
-By about 400,000 years ago, evidence for fire becomes increasingly common in Europe and the Middle East, used by Neanderthals and their ancestors. Whether early humans could start fires themselves, rather than capturing natural flames, is harder to show. Neanderthals may have used tools to strike sparks about 50,000 years ago.
+By about 400,000 years ago, evidence for fire becomes increasingly common in Europe and the Middle East, used by Neanderthals and their ancestors. Whether early humans could start fires themselves, rather than capturing natural flames, is harder to show. Until recently the oldest evidence of fire-making was about 50,000 years old, from Neanderthal sites in France. In 2025, however, researchers reported a hearth at Barnham, England, about 400,000 years old, with heated sediments and pieces of iron pyrite (a spark-making mineral not found locally), suggesting early Neanderthals were making fire by then, though some experts remain unconvinced.
 
 ## The cooking hypothesis
 
@@ -614,7 +614,7 @@ Primate studies add nuance: chimpanzees show both alliance and violence; bonobos
 
 How we answer the question shapes what we believe about government, punishment, education and freedom. If humans are naturally dangerous, we need strong control; if society corrupts us, we need better institutions. Most likely, humans are capable of both cooperation and cruelty, and circumstances help determine which wins.`,
   keyPoints: [
-    "Hobbes (Leviathan, 1651) saw the state of nature as a violent 'war of all against all'.",
+    "Hobbes (Leviathan, 1651) saw the state of nature as a violent war 'of every man against every man' (often summarized as a 'war of all against all').",
     "Hobbes's famous line: life would be 'solitary, poor, nasty, brutish, and short'.",
     "Rousseau (1755) saw early humans as peaceful and blamed society and private property for corruption.",
     "Both developed social contract theories with different conclusions about authority.",
@@ -653,7 +653,7 @@ This challenges the older idea of a sudden "human revolution" around 50,000 year
 
 ## Spreading across the world
 
-Humans left Africa in waves. Some early movements reached the Middle East around 180,000–100,000 years ago. A major dispersal, after about 70,000–60,000 years ago, led to the colonization of Asia, Australia (by about 50,000–65,000 years ago, crossing open sea), Europe (about 45,000 years ago) and finally the Americas (by at least about 16,000 years ago, possibly earlier).
+Humans left Africa in waves. Some early movements reached the Middle East around 180,000–100,000 years ago. A major dispersal, after about 70,000–60,000 years ago, led to the colonization of Asia, Australia (by about 50,000–65,000 years ago, crossing open sea), Europe (by about 45,000 years ago, with a possible earlier foray about 54,000 years ago at Grotte Mandrin in France) and finally the Americas (by at least about 16,000 years ago, possibly earlier).
 
 ## Meeting other humans
 
@@ -741,7 +741,7 @@ Pääbo spent decades developing methods to overcome these problems: clean-room 
 
 - **1997:** Pääbo's team sequenced a section of mitochondrial DNA from the original 1856 Neanderthal bone, showing that Neanderthals were genetically distinct from modern humans.
 - **2010:** His team published the first draft of the **Neanderthal genome**. Comparing it with modern genomes revealed that Neanderthals and *Homo sapiens* had interbred. People of European and Asian descent carry about 1–2 percent Neanderthal DNA.
-- **2010:** From a small finger bone found in **Denisova Cave** in Siberia, Pääbo's team identified an entirely new human group, the **Denisovans**, known almost entirely from DNA. Denisovans also interbred with modern humans; people in Papua New Guinea and parts of Southeast Asia carry up to about 4–6 percent Denisovan DNA.
+- **2010:** From a small finger bone found in **Denisova Cave** in Siberia, Pääbo's team identified an entirely new human group, the **Denisovans**, known at first almost entirely from DNA. (In 2025, proteins and DNA linked a nearly complete skull from Harbin, China, to the Denisovans, finally giving them a face.) Denisovans also interbred with modern humans; people in Papua New Guinea and parts of Southeast Asia carry up to about 4–6 percent Denisovan DNA.
 
 ## Why it matters
 

@@ -42,7 +42,7 @@ Natural selection is not the only force. **Mutation** creates new genetic variat
 
 ## Evolution and the Paleozoic
 
-The Paleozoic Era, from 541 to 252 million years ago, is a showcase of evolution in action: the sudden diversification of animals in the Cambrian, the rise of fish, the colonization of land by plants and animals, and the greatest mass extinction of all time. Each of these is a chapter in descent with modification.`,
+The Paleozoic Era, from about 539 to 252 million years ago, is a showcase of evolution in action: the sudden diversification of animals in the Cambrian, the rise of fish, the colonization of land by plants and animals, and the greatest mass extinction of all time. Each of these is a chapter in descent with modification.`,
   keyPoints: [
     "Evolution is change in populations over generations; all life shares common ancestry.",
     "Natural selection requires variation, inheritance, overproduction and differential survival.",
@@ -86,7 +86,7 @@ Sometimes conditions are just right to preserve soft tissues: low oxygen, fine s
 
 ## A biased record
 
-The fossil record is incomplete and biased. Animals with hard parts that lived in water are far more likely to be preserved than soft-bodied creatures or those living in mountains or forests. Estimates suggest that fewer than one in a thousand species that ever lived are known as fossils. Paleontologists take this bias into account when reconstructing ancient life.
+The fossil record is incomplete and biased. Animals with hard parts that lived in water are far more likely to be preserved than soft-bodied creatures or those living in mountains or forests. Estimates suggest that well under 1 percent of the species that ever lived are known as fossils. Paleontologists take this bias into account when reconstructing ancient life.
 
 ## Reading fossils
 
@@ -107,16 +107,16 @@ Fossils are dated mostly through the rocks around them, using radiometric dating
 
 "The Geologic Time Scale": {
   minutes: 4,
-  body: `The **Paleozoic Era**, meaning "ancient life," spans about 289 million years, from **538.8 to 251.9 million years ago**. It is the first era of the Phanerozoic Eon, the eon of visible life, and it is divided into six periods. Knowing them is like knowing the chapters of a story.
+  body: `The **Paleozoic Era**, meaning "ancient life," spans about 287 million years, from **538.8 to 251.9 million years ago**. It is the first era of the Phanerozoic Eon, the eon of visible life, and it is divided into six periods. Knowing them is like knowing the chapters of a story.
 
 ## The six periods
 
 A classic memory aid is: **"Camels Often Sit Down Carefully. Perhaps."** (Cambrian, Ordovician, Silurian, Devonian, Carboniferous, Permian).
 
-- **Cambrian** (538.8 to 485.4 million years ago): the "Cambrian explosion," when most major animal groups appear, including trilobites and the earliest vertebrates. Named for Cambria, the Latin name for Wales.
-- **Ordovician** (485.4 to 443.8 million): a great diversification of marine life; the first land plants appear. Ends with the first of the "Big Five" mass extinctions, linked to glaciation. Named after the Ordovices, an ancient Welsh tribe.
-- **Silurian** (443.8 to 419.2 million): coral reefs recover; jawed fish spread; vascular plants and small arthropods establish themselves on land. Named after another Welsh tribe, the Silures.
-- **Devonian** (419.2 to 358.9 million): the "Age of Fishes"; the first forests and seed plants; the first four-legged vertebrates (tetrapods). Ends with a major extinction. Named after Devon, England.
+- **Cambrian** (538.8 to 486.9 million years ago): the "Cambrian explosion," when most major animal groups appear, including trilobites and the earliest vertebrates. Named for Cambria, the Latin name for Wales.
+- **Ordovician** (486.9 to 443.1 million): a great diversification of marine life; the first land plants appear. Ends with the first of the "Big Five" mass extinctions, linked to glaciation. Named after the Ordovices, an ancient Welsh tribe.
+- **Silurian** (443.1 to 419.6 million): coral reefs recover; jawed fish spread; vascular plants and small arthropods establish themselves on land. Named after another Welsh tribe, the Silures.
+- **Devonian** (419.6 to 358.9 million): the "Age of Fishes"; the first forests and seed plants; the first four-legged vertebrates (tetrapods). Ends with a major extinction. Named after Devon, England.
 - **Carboniferous** (358.9 to 298.9 million): vast swampy forests whose remains became coal; giant insects; the first reptiles and the amniotic egg. In North America it is often split into the Mississippian and Pennsylvanian.
 - **Permian** (298.9 to 251.9 million): the supercontinent Pangaea is assembled; reptiles and the ancestors of mammals (synapsids) spread; ends with the Great Dying, the largest mass extinction in Earth's history. Named for the Perm region of Russia.
 
@@ -201,7 +201,7 @@ He was partly right. We now know of Ediacaran organisms before the Cambrian, mic
 
 - **Arthropods** such as trilobites, the iconic Cambrian animals, with segmented bodies and compound eyes.
 - **Mollusks**, **brachiopods**, **echinoderms** (relatives of sea stars), sponges and reef-building **archaeocyathids**.
-- **Chordates**, including early jawless fish-like animals such as *Haikouichthys* and *Myllokunmingia* from China's Chengjiang deposits, our own distant ancestors.
+- **Chordates**, including early jawless fish-like animals such as *Haikouichthys* and *Myllokunmingia* from China's Chengjiang deposits, distant relatives of our own ancestors.
 - Bizarre animals, like those in the Burgess Shale, that do not fit neatly into living groups.
 
 ## Possible causes
@@ -283,7 +283,7 @@ Because trilobites evolved quickly and were widespread, many species are excelle
 
 "The Ordovician Period": {
   minutes: 5,
-  body: `The **Ordovician Period** lasted from about **485 to 444 million years ago**. It is less famous than the Cambrian, but in some ways it was even more important for marine life. During this time the number of animal families roughly tripled in an event called the **Great Ordovician Biodiversification Event (GOBE)**. It ended with one of the five largest mass extinctions in Earth's history.
+  body: `The **Ordovician Period** lasted from about **487 to 443 million years ago**. It is less famous than the Cambrian, but in some ways it was even more important for marine life. During this time the number of animal families roughly tripled in an event called the **Great Ordovician Biodiversification Event (GOBE)**. It ended with one of the five largest mass extinctions in Earth's history.
 
 ## The setting
 
@@ -309,7 +309,7 @@ Microscopic fossil spores from the middle Ordovician show that the first plants,
 
 ## The end-Ordovician extinction
 
-About 445 to 444 million years ago, the planet cooled sharply. Gondwana sitting over the South Pole allowed huge ice sheets to grow. Sea levels dropped dramatically as water was locked in ice, draining the shallow seas where most life lived. Water temperatures and ocean chemistry changed too. In two pulses, roughly **85 percent of marine species** disappeared, making it the second-largest mass extinction. Trilobites, brachiopods and graptolites were hit hard.
+About 445 to 443 million years ago, the planet cooled sharply. Gondwana sitting over the South Pole allowed huge ice sheets to grow. Sea levels dropped dramatically as water was locked in ice, draining the shallow seas where most life lived. Water temperatures and ocean chemistry changed too. In two pulses, roughly **85 percent of marine species** disappeared, making it the second-largest mass extinction. Trilobites, brachiopods and graptolites were hit hard.
 
 Scientists still debate the triggers. Proposed causes include the spread of land plants (which pulled carbon dioxide from the atmosphere through weathering), volcanic activity, and changes in ocean circulation. One speculative idea even suggests a gamma-ray burst from a distant star, though there is no direct evidence for it.
 
@@ -317,7 +317,7 @@ Scientists still debate the triggers. Proposed causes include the spread of land
 
 The Ordovician built the foundation of marine ecosystems that would last for much of the Paleozoic, and the first steps onto land happened quietly in its damp corners. Its end shows how climate change, here a sudden cooling, can devastate life.`,
   keyPoints: [
-    "The Ordovician lasted about 485–444 million years ago, with very high sea levels and mostly warm climate.",
+    "The Ordovician lasted about 487–443 million years ago, with very high sea levels and mostly warm climate.",
     "The Great Ordovician Biodiversification Event roughly tripled marine animal families.",
     "Trilobites, brachiopods, nautiloids, crinoids, bryozoans, corals and graptolites thrived; early jawless fish appeared.",
     "The first land plants (like liverworts) appeared.",
@@ -332,7 +332,7 @@ The Ordovician built the foundation of marine ecosystems that would last for muc
 
 "The Silurian Period": {
   minutes: 4,
-  body: `The **Silurian Period**, from about **444 to 419 million years ago**, was a time of recovery and quiet revolution. After the end-Ordovician extinction, life rebuilt in warm seas, fish developed jaws, and plants and animals made lasting progress onto land.
+  body: `The **Silurian Period**, from about **443 to 420 million years ago**, was a time of recovery and quiet revolution. After the end-Ordovician extinction, life rebuilt in warm seas, fish developed jaws, and plants and animals made lasting progress onto land.
 
 ## Climate and geography
 
@@ -340,7 +340,7 @@ The ice sheets of the late Ordovician melted early in the Silurian, raising sea 
 
 ## Seas full of reefs
 
-Reefs built by corals, stromatoporoid sponges and bryozoans spread widely. Fossil reefs from the Silurian are found today around the Great Lakes, for example near Chicago. Brachiopods, crinoids and trilobites continued, and **eurypterids** (sea scorpions) became especially impressive. Some, like *Pterygotus*, reached over 2 meters long, among the largest arthropods that have ever lived.
+Reefs built by corals, stromatoporoid sponges and bryozoans spread widely. Fossil reefs from the Silurian are found today around the Great Lakes, for example near Chicago. Brachiopods, crinoids and trilobites continued, and **eurypterids** (sea scorpions) became especially impressive. Some, like *Pterygotus* and its relative *Acutiramus*, reached roughly 1.7 to 2 meters long, among the largest arthropods that have ever lived.
 
 ## The jaw revolution
 
@@ -350,17 +350,17 @@ One of the most important events of the Silurian was the spread of **jawed fish*
 
 On land, small plants began to develop **vascular tissue**, internal tubes that carry water and nutrients. *Cooksonia*, one of the earliest known vascular plants, was only a few centimeters tall, with simple branching stems topped by spore-producing tips, and no leaves or roots. But vascular tissue was the key innovation that would eventually allow trees.
 
-Animals followed the plants. Fossils from the Silurian include early **millipedes**, scorpion-like arachnids and other small arthropods. *Pneumodesmus*, a millipede from Scotland about 425 million years old, has openings for breathing air and is one of the oldest known land animals. Strange giant organisms called **Prototaxites**, up to 8 meters tall, also rose over the landscape; they are now thought to have been giant fungi.
+Animals followed the plants. Fossils from the Silurian include early **millipedes**, scorpion-like arachnids and other small arthropods. *Pneumodesmus*, a millipede from Scotland, has openings for breathing air and is one of the oldest known land animals; it was first dated to about 428 million years, but a 2017 study suggested about 414 million years, and its age is still argued over. Strange giant organisms called **Prototaxites**, up to 8 meters tall, also rose over the landscape (mostly in the following Devonian); long thought to be giant fungi, they may instead belong to an extinct, separate branch of complex life, according to a 2026 study.
 
 ## Why it matters
 
 The Silurian was when life started to move confidently beyond the oceans and when vertebrates gained jaws, the tool we use every time we eat. It set the stage for the explosion of fish and forests in the Devonian.`,
   keyPoints: [
-    "The Silurian lasted about 444–419 million years ago, with warm climate and high sea levels.",
-    "Reefs spread, and sea scorpions like Pterygotus grew over 2 meters long.",
+    "The Silurian lasted about 443–420 million years ago, with warm climate and high sea levels.",
+    "Reefs spread, and sea scorpions like Pterygotus grew to about 2 meters long.",
     "Jawed fish spread; jaws likely evolved from gill arches.",
     "Vascular plants like Cooksonia appeared, the key step toward trees.",
-    "Early millipedes and arachnids were among the first land animals; Prototaxites was likely a giant fungus."
+    "Early millipedes and arachnids were among the first land animals; Prototaxites was a giant organism of uncertain identity (once thought a fungus)."
   ],
   questions: [
     "Why was the evolution of jaws such a big deal for vertebrates?",
@@ -475,13 +475,13 @@ Tiktaalik is a powerful teaching example because it combines a prediction, a fie
 
 "The Devonian Period": {
   minutes: 5,
-  body: `The **Devonian Period**, from about **419 to 359 million years ago**, is often called the **"Age of Fishes."** But it was also the age of the first forests, the first seeds, and the first four-legged animals. By its end, the land looked very different from the bare rock of the early Paleozoic.
+  body: `The **Devonian Period**, from about **420 to 359 million years ago**, is often called the **"Age of Fishes."** But it was also the age of the first forests, the first seeds, and the first four-legged animals. By its end, the land looked very different from the bare rock of the early Paleozoic.
 
 ## The Age of Fishes
 
 Fish diversified dramatically in Devonian seas, lakes and rivers:
 
-- **Placoderms**, armored fish with bony plates over their heads, were dominant. The most famous, ***Dunkleosteus***, may have reached about 4 to 9 meters long (estimates vary), with sharp bony blades instead of teeth and a bite among the most powerful of any fish.
+- **Placoderms**, armored fish with bony plates over their heads, were dominant. The most famous, ***Dunkleosteus***, was once said to reach 6 to 10 meters, but a 2023 study suggests typical adults were about 3.4 meters, with the largest perhaps about 4 meters, with sharp bony blades instead of teeth and a bite among the most powerful of any fish.
 - **Sharks** and other cartilaginous fish became established.
 - **Ray-finned fish**, the group that includes most fish today, began to diversify.
 - **Lobe-finned fish**, with fleshy, bony fins, included the ancestors of coelacanths, lungfish and four-legged animals.
@@ -506,7 +506,7 @@ Toward the end of the period, a series of extinction pulses, especially the **Ke
 
 The Devonian was a hinge in the history of life. Vertebrates gained the body plan that would let them walk on land, and forests began to shape Earth's climate and soil. It is a reminder that great evolutionary advances can have unexpected environmental consequences.`,
   keyPoints: [
-    "The Devonian (about 419–359 million years ago) is the 'Age of Fishes', including armored Dunkleosteus.",
+    "The Devonian (about 420–359 million years ago) is the 'Age of Fishes', including armored Dunkleosteus.",
     "Archaeopteris formed some of the first forests; seeds appeared late in the period.",
     "Lobe-finned fish gave rise to tetrapods such as Acanthostega and Ichthyostega.",
     "Early limbs evolved for shallow water before walking on land, and early tetrapods had more than five digits.",
@@ -534,8 +534,8 @@ Botanically, a "tree" is not a single family but a growth form: a tall, long-liv
 ## The earliest trees
 
 - **Cladoxylopsids** (such as *Wattieza* and *Eospermatopteris*) are among the oldest known trees, about **385 to 390 million years old**. They looked a bit like palm trees or giant tree ferns: a tall, hollow-looking trunk topped by a crown of branches without true leaves. In 2007 scientists found a complete *Wattieza* crown connecting to fossil stumps first discovered in the 1870s at **Gilboa, New York**, solving a century-old mystery.
-- In 2019, researchers described an even older fossil forest at **Cairo, New York**, about 385 million years old, with extensive root systems, including some from ***Archaeopteris***.
-- In 2024, a team described fossil trees from England (Somerset), around 390 million years old, as the oldest fossil forest known, made of cladoxylopsids called *Calamophyton*.
+- In 2019, researchers described a slightly older fossil forest at **Cairo, New York**, about 386 million years old, with extensive root systems, including some from ***Archaeopteris***.
+- In 2024, a team described fossil trees from England (Somerset), around 390 million years old, as the oldest fossil forest known so far, made of small cladoxylopsid trees called *Calamophyton*, only a few meters tall.
 
 ## Archaeopteris: the first modern-style tree
 
@@ -550,7 +550,7 @@ Botanically, a "tree" is not a single family but a growth form: a tall, long-liv
 
 ## Why it matters
 
-The first trees show how a single evolutionary innovation, wood, could reshape the whole Earth system. They were the ancestors of the coal forests of the Carboniferous and, in a much later lineage, of the oak and pine forests we know today.`,
+The first trees show how a single evolutionary innovation, wood, could reshape the whole Earth system. They paved the way for the coal forests of the Carboniferous, and Archaeopteris belonged to the broader lineage that later produced seed plants such as the oaks and pines we know today.`,
   keyPoints: [
     "Trees appeared in the Devonian; 'tree' is a growth form that evolved in several plant groups.",
     "Cladoxylopsids like Wattieza (Gilboa, New York) are among the oldest trees, about 385–390 million years old.",
@@ -577,7 +577,7 @@ In North America the period is often split into the **Mississippian** (359 to 32
 
 Pennsylvanian swamps near the equator were dominated by plants unlike those in modern forests:
 
-- **Lycopsids** (scale trees) such as ***Lepidodendron*** and ***Sigillaria*** grew up to 30 to 40 meters tall, with trunks covered in diamond-shaped leaf scars. Their only small living relatives are club mosses.
+- **Lycopsids** (scale trees) such as ***Lepidodendron*** and ***Sigillaria*** grew up to about 30 meters tall or more, with trunks covered in diamond-shaped leaf scars. Their only small living relatives are club mosses.
 - **Giant horsetails** like *Calamites* grew to 10 meters or more.
 - **Tree ferns** and early **seed ferns** filled the understory.
 - Early **conifers** appeared in drier areas.
@@ -586,7 +586,7 @@ When these plants died, they fell into waterlogged, oxygen-poor swamps where the
 
 ## Oxygen and giants
 
-Atmospheric oxygen may have reached about **30 to 35 percent**, compared with 21 percent today, partly because so much plant carbon was buried rather than decaying. Many scientists link high oxygen to the giant arthropods of the time:
+Atmospheric oxygen may have reached about **25 to 30 percent or more** (older models suggested up to 35 percent), compared with 21 percent today, partly because so much plant carbon was buried rather than decaying. Many scientists link high oxygen to the giant arthropods of the time:
 
 - ***Meganeura***, a dragonfly-like insect with a wingspan of up to about 70 cm.
 - ***Arthropleura***, a millipede relative up to about 2.6 meters long, the largest land arthropod known.
@@ -594,7 +594,7 @@ Atmospheric oxygen may have reached about **30 to 35 percent**, compared with 21
 
 ## The amniotic egg
 
-One of the most important innovations was the **amniotic egg**: an egg with membranes and a shell that keep the embryo moist and nourished, allowing animals to lay eggs on land rather than in water. The first **amniotes** appeared around 312 million years ago. One of the earliest known reptiles, ***Hylonomus***, was found inside fossilized tree stumps at **Joggins, Nova Scotia**, now a UNESCO World Heritage Site. Amniotes soon split into two lines: **sauropsids** (leading to reptiles, dinosaurs and birds) and **synapsids** (leading to mammals).
+One of the most important innovations was the **amniotic egg**: an egg with membranes and a shell that keep the embryo moist and nourished, allowing animals to lay eggs on land rather than in water. The oldest amniote skeletons are about 318 million years old, and fossil footprints from Australia described in 2025 suggest amniotes may already have existed about 355 million years ago. One of the earliest known reptile-like amniotes, ***Hylonomus***, was found inside fossilized tree stumps at **Joggins, Nova Scotia**, now a UNESCO World Heritage Site (a 2025 study suggests it may sit just outside the group that includes living reptiles and mammals). Amniotes soon split into two lines: **sauropsids** (leading to reptiles, dinosaurs and birds) and **synapsids** (leading to mammals).
 
 ## The rainforest collapse
 
@@ -606,7 +606,7 @@ The Carboniferous connects deep time to modern life. The coal it produced fueled
   keyPoints: [
     "The Carboniferous (359–299 million years ago) means 'coal-bearing'; it is split into the Mississippian and Pennsylvanian in North America.",
     "Coal formed from giant lycopsids, horsetails and tree ferns buried in oxygen-poor swamps.",
-    "Oxygen levels may have reached 30–35%, linked to giant arthropods like Meganeura and Arthropleura.",
+    "Oxygen levels may have reached about 25–30% or more, linked to giant arthropods like Meganeura and Arthropleura.",
     "The amniotic egg allowed the first reptiles (like Hylonomus) to reproduce on land.",
     "The Carboniferous Rainforest Collapse favored reptiles over amphibians."
   ],
@@ -673,7 +673,7 @@ Insects don't have lungs. Instead they breathe through a network of tiny air tub
 
 ## The oxygen hypothesis
 
-During the late Carboniferous and early Permian, atmospheric oxygen may have reached about **30 to 35 percent**, compared with 21 percent today. With more oxygen in each breath of air, insects could deliver enough oxygen through longer tracheae, allowing larger bodies. This is the **oxygen hypothesis**, and it is supported by several lines of evidence:
+During the late Carboniferous and early Permian, atmospheric oxygen may have reached about **25 to 30 percent or more** (older estimates went as high as 35 percent), compared with 21 percent today. With more oxygen in each breath of air, insects could deliver enough oxygen through longer tracheae, allowing larger bodies. This is the **oxygen hypothesis**, and it is supported by several lines of evidence:
 
 - The largest insects in the fossil record coincide with the period of highest oxygen.
 - Experiments by researchers including John VandenBrooks and colleagues showed that some insects, such as dragonflies, grow larger when raised in high-oxygen air, and smaller in low oxygen.
@@ -697,7 +697,7 @@ The story of giant insects shows how evolution is shaped by the physical environ
   keyPoints: [
     "Carboniferous insects like Meganeura had wingspans up to about 70 cm.",
     "Insects breathe through tracheal tubes, so oxygen delivery limits body size.",
-    "High oxygen levels (about 30–35%) likely allowed larger insects; experiments support this.",
+    "High oxygen levels (perhaps 25–30% or more) likely allowed larger insects; experiments support this.",
     "The evolution of birds and other flying predators may have later limited insect size.",
     "Molting risk and mechanical limits also constrain insect size."
   ],
@@ -772,7 +772,7 @@ Pangaea's enormous size had big climate effects. The interior was far from the o
 
 The most important land animals of the Permian were not dinosaurs (which had not yet evolved) but **synapsids**, the lineage that would eventually lead to mammals.
 
-- ***Dimetrodon***, from the early Permian, is often mistaken for a dinosaur. It was a predator up to about 3.5 meters long with a large sail on its back, perhaps used for temperature control or display. It was actually more closely related to mammals than to dinosaurs.
+- ***Dimetrodon***, from the early Permian, is often mistaken for a dinosaur. It was a predator up to about 4.5 meters long (most species were smaller) with a large sail on its back, perhaps used for temperature control or display. It was actually more closely related to mammals than to dinosaurs.
 - Later in the Permian came the **therapsids**, more mammal-like synapsids. Among them were ***Gorgonopsians***, saber-toothed predators like *Inostrancevia*, and plant-eating **dicynodonts**, with beaks and tusks.
 - Some late therapsids, the **cynodonts**, developed features like differentiated teeth and possibly whiskers, early hints of mammals.
 

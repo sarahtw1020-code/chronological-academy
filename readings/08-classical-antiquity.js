@@ -66,7 +66,7 @@ The official prize was a crown of olive leaves cut from a sacred tree. But victo
 
 ## The end and the revival
 
-The Games continued for more than a thousand years, into Roman times; the emperor Nero famously "won" a chariot race in 67 CE despite falling out of his chariot. They are traditionally said to have ended around **393 CE**, when the Christian emperor Theodosius I suppressed pagan festivals, although the exact end is uncertain. In 1896 the French educator Pierre de Coubertin revived the Games in Athens, adding modern ideas such as the marathon, inspired by a legend from the Persian Wars.
+The Games continued for more than a thousand years, into Roman times; the emperor Nero famously "won" a chariot race in 67 CE despite falling out of his chariot. They are traditionally said to have ended around **393 CE**, when the Christian emperor Theodosius I suppressed pagan festivals, although the exact end is uncertain. In 1896 the French educator Pierre de Coubertin revived the Games in Athens; the new program added modern events such as the marathon, proposed by the scholar Michel Bréal and inspired by a legend from the Persian Wars.
 
 The ancient Olympics reveal core Greek values: competition (*agon*), the pursuit of excellence (*arete*), the beauty of the trained body, and a shared Greek identity among cities that were often at war with each other.`,
   keyPoints: [
@@ -128,7 +128,7 @@ Myths explained the world (why seasons change: Demeter's grief for Persephone), 
 
 "Achaemenid Empire": {
   minutes: 5,
-  body: `The Achaemenid Persian Empire (about **550–330 BCE**) was the largest empire the world had yet seen. At its height it stretched from Egypt and the Aegean coast to the Indus River, ruling perhaps 40 percent of the world's population by some estimates. Greeks often cast the Persians as the villains of their story, but the Achaemenids built one of history's most effective and, in many ways, tolerant states.
+  body: `The Achaemenid Persian Empire (about **550–330 BCE**) was the largest empire the world had yet seen. At its height it stretched from Egypt and the Aegean coast to the Indus River, ruling perhaps 40 percent of the world's population by some estimates, though such figures are very uncertain. Greeks often cast the Persians as the villains of their story, but the Achaemenids built one of history's most effective and, in many ways, tolerant states.
 
 ## Cyrus the Great
 
@@ -198,7 +198,7 @@ Athens's own philosophers were often hostile. Plato, who watched the democracy c
 
 ## Pericles' vision
 
-Thucydides gives Pericles a famous Funeral Oration (431 BCE) celebrating Athens: "Our constitution is called a democracy because power is in the hands not of a minority but of the whole people." He praised a city where merit, not class, earned honor, and where citizens who ignored politics were considered not "quiet" but useless.
+Thucydides gives Pericles a famous Funeral Oration (431 BCE) celebrating Athens: "Its administration favours the many instead of the few; this is why it is called a democracy" (Crawley's translation). He praised a city where merit, not class, earned honor, and where citizens who ignored politics were considered not "quiet" but useless.
 
 ## Legacy
 
@@ -426,7 +426,7 @@ Plato traveled to Italy and Sicily, where he met Pythagorean philosophers and tr
 
 ## The dialogues
 
-Plato wrote not treatises but **dialogues**, dramatic conversations, usually starring Socrates. About thirty-five survive, and scholars often group them:
+Plato wrote not treatises but **dialogues**, dramatic conversations, usually starring Socrates. About thirty-five have come down under his name (a few probably by imitators), and scholars often group them:
 
 - **Early** dialogues (*Apology*, *Crito*, *Euthyphro*) seem closest to the historical Socrates: short, questioning, ending in puzzlement.
 - **Middle** dialogues (*Phaedo*, *Symposium*, *Republic*) develop Plato's own grand theories, with Socrates as his mouthpiece.
@@ -487,7 +487,7 @@ Each virtue is a **mean between two extremes**, one of excess and one of deficie
 
 - Courage lies between recklessness and cowardice.
 - Generosity lies between wastefulness and stinginess.
-- Proper pride lies between vanity and false modesty.
+- Proper pride lies between vanity and undue humility.
 - Good temper lies between irascibility and spinelessness.
 
 The mean is not mathematical average but what is right "at the right times, about the right things, toward the right people, for the right end, and in the right way." Hitting it is hard, which is why goodness is rare and praiseworthy.
@@ -529,7 +529,7 @@ Aristotle's ethics is wise, humane and realistic about how character develops. B
 
 "Hellenistic Period": {
   minutes: 5,
-  body: `The **Hellenistic period** runs from the death of Alexander the Great in **323 BCE** to the death of Cleopatra VII and Rome's annexation of Egypt in **30 BCE** (often rounded to 31 BCE, the battle of Actium). "Hellenistic" means "Greek-like": Greek language and culture spread across a vast world from Egypt to Afghanistan, mixing with Egyptian, Persian, Jewish, Babylonian and Indian traditions.
+  body: `The **Hellenistic period** runs from the death of Alexander the Great in **323 BCE** to the death of Cleopatra VII and Rome's annexation of Egypt in **30 BCE** (some historians end it instead at 31 BCE, the battle of Actium). "Hellenistic" means "Greek-like": Greek language and culture spread across a vast world from Egypt to Afghanistan, mixing with Egyptian, Persian, Jewish, Babylonian and Indian traditions.
 
 ## Alexander's legacy
 
@@ -544,7 +544,7 @@ These kings ruled as Greek-speaking monarchs over mostly non-Greek populations, 
 
 ## A cosmopolitan world
 
-Greek, in a simplified common form called **Koine**, became the shared language of trade, government and learning across the eastern Mediterranean. (It is the language of the New Testament.) Huge new cities like Alexandria and Antioch drew merchants, scholars and immigrants from everywhere. In Alexandria, Jewish scholars translated the Hebrew Bible into Greek, the **Septuagint**, for Greek-speaking Jews.
+Greek, in a simplified common form called **Koine**, became the shared language of trade, government and learning across the eastern Mediterranean. (It is the language of the New Testament.) Huge new cities like Alexandria and Antioch drew merchants, scholars and immigrants from everywhere. In Alexandria, Jewish scholars began translating the Hebrew Bible into Greek, starting with the Torah in the 3rd century BCE; the result, the **Septuagint**, served Greek-speaking Jews.
 
 In the Indian borderlands, Greek and Buddhist cultures met: Indo-Greek kings minted coins with Greek and Indian scripts, and the later **Gandharan** art style blended Greek sculptural realism with Buddhist subjects, producing some of the earliest images of the Buddha in human form.
 
@@ -571,7 +571,7 @@ The Cynic Diogenes, who called himself a "citizen of the world" (*kosmopolites*)
 
 ## Art
 
-Hellenistic art became more emotional, dramatic and realistic than classical art: the agonized **Laocoön**, the swirling **Winged Victory of Samothrace**, the **Venus de Milo**, and portraits of old people, children and the poor, subjects earlier Greek art had largely ignored.
+Hellenistic art became more emotional, dramatic and realistic than classical art: the agonized **Laocoön** (in Hellenistic style, though it may have been carved in Roman times), the swirling **Winged Victory of Samothrace**, the **Venus de Milo**, and portraits of old people, children and the poor, subjects earlier Greek art had largely ignored.
 
 ## The end
 
@@ -665,7 +665,7 @@ Epicurus taught that **pleasure** is the beginning and end of the happy life. Bu
 - **natural but unnecessary**: luxurious food, sex; fine occasionally, but they bring trouble if pursued
 - **empty desires**: fame, power, wealth; unlimited and never satisfied
 
-In his *Letter to Menoeceus*, he explains that when he says pleasure is the goal, he does not mean the pleasures of the profligate, but "freedom from pain in the body and from trouble in the soul." A simple life, he argued, makes us able to enjoy luxuries when they come and unafraid when they do not.
+In his *Letter to Menoeceus*, he explains that when he says pleasure is the goal, he does not mean the pleasures of the profligate, but, in R. D. Hicks's translation, "the absence of pain in the body and of trouble in the soul." A simple life, he argued, makes us able to enjoy luxuries when they come and unafraid when they do not.
 
 ## Atoms and the gods
 
@@ -675,7 +675,7 @@ The gods exist, he said, but they live in perfect bliss far away and have no int
 
 ## Death is nothing to us
 
-The fear Epicurus most wanted to cure was the fear of death. In his *Principal Doctrines* (R. D. Hicks's translation): "Death is nothing to us; for that which is dissolved is without sensation, and that which lacks sensation is nothing to us." When we exist, death is not; when death is, we are not. Lucretius added the "symmetry argument": we feel no distress about the eternity before we were born, so why fear the eternity after?
+The fear Epicurus most wanted to cure was the fear of death. In his *Principal Doctrines* (Cyril Bailey's translation): "Death is nothing to us; for that which is dissolved is without sensation, and that which lacks sensation is nothing to us." When we exist, death is not; when death is, we are not. Lucretius added the "symmetry argument": we feel no distress about the eternity before we were born, so why fear the eternity after?
 
 Epicureans summarized their teaching in the "four-part cure" (*tetrapharmakos*):
 
@@ -908,7 +908,7 @@ Two great followers shaped the tradition:
 - **Mencius** (c. 372–289 BCE) argued that human nature is good and that people may overthrow a tyrant who has lost the **Mandate of Heaven**.
 - **Xunzi** (c. 310–235 BCE) argued that human nature is bad and must be shaped by ritual and education.
 
-Centuries later, **Neo-Confucianism**, especially through **Zhu Xi** (1130–1200), combined Confucian ethics with metaphysics influenced by Buddhism and Daoism. The **civil service examinations**, based on the Confucian classics, selected Chinese officials from the Han and especially from the Song dynasty until **1905**.
+Centuries later, **Neo-Confucianism**, especially through **Zhu Xi** (1130–1200), combined Confucian ethics with metaphysics influenced by Buddhism and Daoism. The **civil service examinations**, based on the Confucian classics, had roots in Han recommendation and testing, were formally established under the Sui (around 605 CE), and dominated official selection from the Song dynasty until **1905**.
 
 ## Legacy
 
@@ -963,7 +963,7 @@ He also prepared an immense tomb near modern Xi'an. In **1974**, farmers digging
 
 ## Collapse
 
-After the emperor's death, palace intrigue placed a weak son on the throne, and Li Si was executed. Heavy taxes, forced labor and brutal laws provoked rebellions. In 206 BCE the dynasty fell, and after a civil war **Liu Bang**, a commoner, founded the **Han dynasty**, which kept many Qin institutions but replaced Legalism with Confucianism as the official philosophy.
+After the emperor's death, palace intrigue placed a weak son on the throne, and Li Si was executed. Heavy taxes, forced labor and brutal laws provoked rebellions. In 206 BCE the dynasty fell, and after a civil war **Liu Bang**, a commoner, founded the **Han dynasty**, which kept many Qin institutions but eventually replaced Legalism with Confucianism as the official philosophy.
 
 ## Legacy
 
@@ -1011,7 +1011,7 @@ In another parable, Ox Mountain was once covered with beautiful trees, but peopl
 
 ## Politics: benevolent government
 
-Mencius argued that rulers should practice **benevolent government** (*ren zheng*): low taxes, light punishments, care for the elderly and orphans, and economic security for ordinary people. People with stable livelihoods will have stable hearts; desperate people turn to crime. He asserted, remarkably for his time, that "the people are the most important element in a nation; the spirits of the land and grain are next; the sovereign is the least."
+Mencius argued that rulers should practice **benevolent government** (*ren zheng*): low taxes, light punishments, care for the elderly and orphans, and economic security for ordinary people. People with stable livelihoods will have stable hearts; desperate people turn to crime. He asserted, remarkably for his time, that "the people are the most important element in a nation; the spirits of the land and grain are the next; the sovereign is the lightest." (Legge's translation)
 
 Most radically, he defended a right of **rebellion**. A ruler holds the **Mandate of Heaven** only as long as he serves the people. When asked whether it was acceptable for a minister to kill his king, Mencius replied that a ruler who destroys benevolence and righteousness is merely "a fellow," a common criminal; killing such a tyrant is not regicide.
 
@@ -1162,7 +1162,7 @@ Ancient sources (mainly the Greek writers **Plutarch** and **Appian**, writing a
 
 ## Slavery in Rome
 
-By the 1st century BCE, Italy was full of enslaved people, perhaps a third or more of the population by some estimates, many of them captives from Roman wars. They worked in mines, on vast agricultural estates (where conditions could be brutal), in households, and as **gladiators** trained to fight to the death in arenas for public entertainment. There had already been two large slave wars in Sicily (135–132 and 104–100 BCE).
+By the 1st century BCE, Italy was full of enslaved people, perhaps a fifth to a third or more of the population, depending on the estimate, many of them captives from Roman wars. They worked in mines, on vast agricultural estates (where conditions could be brutal), in households, and as **gladiators** trained to fight to the death in arenas for public entertainment. There had already been two large slave wars in Sicily (135–132 and 104–100 BCE).
 
 ## The revolt
 

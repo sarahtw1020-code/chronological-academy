@@ -374,7 +374,7 @@ Search for a letter written on or near your birthday, or a letter mentioning a p
 
 ## What it said
 
-The document is short and legal in tone. Its central sentence declares that "all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free." It named the states and parts of states in rebellion, directed the military to "recognize and maintain the freedom" of the people concerned, urged the newly freed to avoid violence except in self-defense and to "labor faithfully for reasonable wages," and announced that Black men would be accepted into the armed forces. It closes by calling the act "sincerely believed to be an act of justice, warranted by the Constitution, upon military necessity."
+The document is short and legal in tone. It opens by restating the promise of the preliminary proclamation that "all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free." It named the states and parts of states in rebellion, directed the military to "recognize and maintain the freedom" of the people concerned, urged the newly freed to avoid violence except in self-defense and to "labor faithfully for reasonable wages," and announced that Black men would be accepted into the armed forces. It closes by calling the act "sincerely believed to be an act of justice, warranted by the Constitution, upon military necessity."
 
 ## What it did not do
 
@@ -382,7 +382,7 @@ Lincoln justified the Proclamation as a war measure under his powers as commande
 
 ## Why it mattered enormously anyway
 
-- It changed the purpose of the war. Preserving the Union became also a war to end slavery, which made it politically impossible for Britain and France, which had abolished slavery, to support the Confederacy.
+- It changed the purpose of the war. Preserving the Union became also a war to end slavery, which made it politically very difficult for Britain and France, which had abolished slavery, to support the Confederacy.
 - Every advance of Union armies now brought freedom. Enslaved people had already been fleeing to Union lines; now the army was ordered to protect them.
 - It opened the military to Black men. About 180,000 served in the US Army and roughly 19,000 in the Navy, making up about a tenth of the Union army by war's end.
 - It set the stage for the **Thirteenth Amendment** (ratified December 1865), which abolished slavery everywhere in the United States.
@@ -541,7 +541,7 @@ Europe in 1914 was divided into two armed alliance systems: the Triple Entente (
 
 ## The Western Front
 
-Germany's plan to knock out France quickly failed at the Battle of the Marne in September 1914. Both sides dug in. Soon a line of trenches ran from the North Sea to Switzerland. Machine guns, barbed wire and artillery made attacks across "no man's land" catastrophically costly. On the first day of the Battle of the Somme (July 1, 1916) the British army suffered about 57,000 casualties, including nearly 20,000 dead. Verdun (1916) cost France and Germany around 700,000 casualties over ten months. Poison gas, first used on a large scale at Ypres in 1915, tanks (from 1916) and aircraft made this the first industrial war.
+Germany's plan to knock out France quickly failed at the Battle of the Marne in September 1914. Both sides dug in. Soon a line of trenches ran from the North Sea to Switzerland. Machine guns, barbed wire and artillery made attacks across "no man's land" catastrophically costly. On the first day of the Battle of the Somme (July 1, 1916) the British army suffered about 57,000 casualties, including nearly 20,000 dead. Verdun (1916) cost France and Germany around 700,000 casualties over ten months. Poison gas, first used on a large scale at Ypres in 1915, tanks (from 1916) and aircraft made this an industrial war on an unprecedented scale.
 
 ## A world war
 
@@ -635,9 +635,9 @@ The Holocaust was the systematic, state-sponsored persecution and murder of six 
 
 ## Stages
 
-- **1933–1939: Persecution.** After Hitler became chancellor in January 1933, the Nazis built a dictatorship, opened concentration camps for political enemies, and excluded Jews from public life. The **Nuremberg Laws** (1935) stripped Jews of citizenship and banned marriage between Jews and other Germans. On **Kristallnacht** (November 9–10, 1938) mobs destroyed synagogues, shops and homes, killing dozens and sending about 30,000 Jewish men to camps. Many tried to emigrate, but most countries, including the United States, restricted refugees.
+- **1933–1939: Persecution.** After Hitler became chancellor in January 1933, the Nazis built a dictatorship, opened concentration camps for political enemies, and excluded Jews from public life. The **Nuremberg Laws** (1935) stripped Jews of citizenship and banned marriage between Jews and other Germans. On **Kristallnacht** (November 9–10, 1938) mobs destroyed synagogues, shops and homes, killing at least 91 Jews outright (hundreds more died from violence, wounds and suicide in the aftermath) and sending about 30,000 Jewish men to camps. Many tried to emigrate, but most countries, including the United States, restricted refugees.
 - **1939–1941: War and ghettos.** After invading Poland in September 1939, Germany forced Jews into sealed ghettos such as Warsaw and Łódź, where starvation and disease killed hundreds of thousands. A secret program murdered about 70,000 disabled people in Germany by 1941 using gas, and many more later.
-- **1941–1945: Mass murder.** With the invasion of the Soviet Union in June 1941, mobile killing units, the *Einsatzgruppen*, along with police and local collaborators, shot Jews en masse; at Babyn Yar outside Kyiv, nearly 34,000 were killed in two days. In January 1942 senior officials met at the **Wannsee Conference** to coordinate the "Final Solution." Killing centers, including Auschwitz-Birkenau, Treblinka, Sobibor, Belzec, Chelmno and Majdanek, used gas chambers to murder Jews deported from across Europe. About one million people were killed at Auschwitz alone, most of them Jews.
+- **1941–1945: Mass murder.** With the invasion of the Soviet Union in June 1941, mobile killing units, the *Einsatzgruppen*, along with police and local collaborators, shot Jews en masse; at Babyn Yar outside Kyiv, nearly 34,000 were killed in two days. In January 1942 senior officials met at the **Wannsee Conference** to coordinate the "Final Solution." Killing centers, including Auschwitz-Birkenau, Treblinka, Sobibor, Belzec, Chelmno and Majdanek, used gas chambers to murder Jews deported from across Europe. About 1.1 million people were murdered at Auschwitz alone, roughly one million of them Jews.
 - **1945: Liberation.** As Allied armies advanced, prisoners were forced on death marches. Soviet troops reached Auschwitz on January 27, 1945, now International Holocaust Remembrance Day.
 
 ## Resistance and rescue
@@ -847,7 +847,7 @@ When teachers hesitated, an experimenter in a gray lab coat used a sequence of p
 
 Before the study, psychiatrists Milgram surveyed predicted that only a tiny fraction, perhaps one in a thousand, would go to the maximum. In the best-known version, **26 of 40 participants (65%) delivered the full 450 volts**. Many showed extreme stress: sweating, trembling, nervous laughter, protesting, yet continuing.
 
-Milgram ran many variations. Obedience fell sharply when the learner was in the same room, when the teacher had to physically place the learner's hand on a shock plate, when the experimenter gave orders by phone, when the study moved to a run-down office building, and especially when two other "teachers" (actors) refused to continue. Seeing others defy authority was one of the strongest factors reducing obedience.
+Milgram ran many variations. Obedience fell sharply when the learner was in the same room, when the teacher had to physically place the learner's hand on a shock plate, when the experimenter gave orders by phone, and especially when two other "teachers" (actors) refused to continue. Seeing others defy authority was one of the strongest factors reducing obedience. Moving the study to a run-down office building lowered obedience only modestly.
 
 ## Interpretations
 
@@ -985,7 +985,7 @@ In the US, fear of communism produced the Red Scare and McCarthyism, loyalty oat
 
 ## The end
 
-Tensions eased during détente in the 1970s, then rose again in the early 1980s. In 1985 **Mikhail Gorbachev** became Soviet leader and introduced *glasnost* (openness) and *perestroika* (restructuring). He and President Ronald Reagan signed the INF Treaty in 1987, eliminating a whole class of nuclear missiles. In 1989 revolutions swept Eastern Europe; the **Berlin Wall fell on November 9, 1989**. Germany reunified in 1990, and on December 25, 1991, the Soviet Union dissolved.
+Tensions eased during détente in the 1970s, then rose again in the early 1980s. In 1985 **Mikhail Gorbachev** became Soviet leader and introduced *glasnost* (openness) and *perestroika* (restructuring). He and President Ronald Reagan signed the INF Treaty in 1987, eliminating a whole class of nuclear missiles. In 1989 revolutions swept Eastern Europe; the **Berlin Wall fell on November 9, 1989**. Germany reunified in 1990. On December 25, 1991, Gorbachev resigned, and the next day the Soviet Union formally dissolved itself.
 
 ## Legacy
 

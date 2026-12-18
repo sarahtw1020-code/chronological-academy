@@ -62,7 +62,7 @@ The Moon's **phases**, from new moon to full moon and back, happen because we se
 
 ## Surface and structure
 
-The Moon has almost no atmosphere, so nothing erodes its surface and nothing protects it from meteorites. It is covered in craters of every size and blanketed by **regolith**, a layer of powdery dust and broken rock. The dark patches visible to the naked eye are **maria** (Latin for "seas"), huge plains of solidified lava that flooded ancient impact basins about 3 to 3.5 billion years ago. The bright regions are the older, heavily cratered **highlands**.
+The Moon has almost no atmosphere, so nothing erodes its surface and nothing protects it from meteorites. It is covered in craters of every size and blanketed by **regolith**, a layer of powdery dust and broken rock. The dark patches visible to the naked eye are **maria** (Latin for "seas"), huge plains of solidified lava that flooded ancient impact basins, mostly between about 3.1 and 3.9 billion years ago. The bright regions are the older, heavily cratered **highlands**.
 
 Inside, the Moon has a crust, a mantle and a small, partly molten iron-rich core. Seismometers left by Apollo crews recorded "moonquakes," showing the interior is not completely dead.
 
@@ -216,7 +216,7 @@ The rigid outer shell of the Earth, the **lithosphere**, rides on the hotter, sl
 
 ## A planet that recycles itself
 
-Plate tectonics explains why most earthquakes and volcanoes cluster along plate edges, such as the Pacific "Ring of Fire." It also explains why Earth's oldest ocean floor is only about 180 to 200 million years old: older ocean crust has been subducted. Continents, being lighter, survive much longer, which is why the oldest rocks are found on them.
+Plate tectonics explains why most earthquakes and volcanoes cluster along plate edges, such as the Pacific "Ring of Fire." It also explains why almost all of Earth's ocean floor is less than about 200 million years old: older ocean crust has been subducted. (A small patch beneath the eastern Mediterranean may be about 340 million years old.) Continents, being lighter, survive much longer, which is why the oldest rocks are found on them.
 
 Over hundreds of millions of years, continents gather into supercontinents and break apart again in what is called the **supercontinent cycle**. Before Pangaea, there was **Rodinia** (about 1.1 billion to 750 million years ago), and possibly older ones. Plate tectonics also recycles carbon between rocks, oceans and air, which helps keep Earth's climate within a range friendly to life.
 
@@ -280,7 +280,7 @@ Zircon research shows how scientists can reconstruct a world from almost nothing
 
 ## The units, from largest to smallest
 
-- **Eons** are the biggest divisions. There are four: the **Hadean** (4.54 to 4.0 billion years ago), **Archean** (4.0 to 2.5 billion), **Proterozoic** (2.5 billion to 541 million) and **Phanerozoic** (541 million years ago to today). The first three together are informally called the **Precambrian**, which covers almost 90 percent of Earth's history.
+- **Eons** are the biggest divisions. There are four: the **Hadean** (4.54 to 4.0 billion years ago), **Archean** (4.0 to 2.5 billion), **Proterozoic** (2.5 billion to 538.8 million) and **Phanerozoic** (538.8 million years ago to today). The first three together are informally called the **Precambrian**, which covers almost 90 percent of Earth's history.
 - **Eras** subdivide eons. The Phanerozoic contains the **Paleozoic** ("ancient life"), **Mesozoic** ("middle life," the age of dinosaurs) and **Cenozoic** ("recent life," the age of mammals).
 - **Periods** divide eras, such as the Cambrian, Jurassic or Quaternary.
 - **Epochs** and **ages** divide periods further. We live in the Holocene Epoch of the Quaternary Period.
@@ -297,7 +297,7 @@ Later, **radiometric dating** added numbers to these boundaries. Today the Inter
 
 - **Hadean**: Earth forms, the Moon forms, oceans first condense.
 - **Archean**: the first life appears; stromatolites made by microbial mats; early continents.
-- **Proterozoic**: the Great Oxidation Event (about 2.4 billion years ago) fills the air with oxygen; complex eukaryotic cells evolve; Snowball Earth glaciations; the first multicellular animals of the Ediacaran Period.
+- **Proterozoic**: the Great Oxidation Event (about 2.4 billion years ago) first builds up oxygen in the air, though at levels far below today's; complex eukaryotic cells evolve; Snowball Earth glaciations; the first large, complex multicellular organisms of the Ediacaran Period.
 
 ## Living in deep time
 
@@ -322,7 +322,7 @@ The time scale helps us grasp scale. Animals have existed for only about the las
 
 ## When did life begin?
 
-The earliest widely accepted fossils are **stromatolites**, layered mounds built by microbial communities, about 3.5 billion years old (with possible examples up to 3.7 billion). Chemical traces in older rocks may push life back even further, toward 4 billion years ago. Because the young Earth was heavily bombarded until roughly 3.9 billion years ago, life seems to have appeared remarkably soon after conditions allowed it. That speed makes some scientists optimistic that life may arise readily elsewhere.
+The earliest widely accepted fossils are **stromatolites**, layered mounds built by microbial communities, about 3.5 billion years old (with possible examples up to 3.7 billion). Chemical traces in older rocks may push life back even further, toward 4 billion years ago. Because the young Earth was heavily bombarded by asteroids early on (how intense this was around 3.9 billion years ago, the so-called Late Heavy Bombardment, is now debated), life seems to have appeared remarkably soon after conditions allowed it. That speed makes some scientists optimistic that life may arise readily elsewhere.
 
 ## What counts as alive?
 
@@ -352,7 +352,7 @@ A leading idea is that early life used **RNA** both to store information and to 
 
 ## The first cells
 
-Fatty molecules called lipids naturally form tiny bubbles in water, creating compartments. If self-copying molecules got trapped inside, the "protocells" that copied themselves best would become more common: natural selection could begin. All life today, from bacteria to humans, shares the same genetic code and core chemistry, pointing to a single common ancestor scientists call **LUCA**, the Last Universal Common Ancestor, which probably lived over 3.5 billion years ago.
+Fatty molecules called lipids naturally form tiny bubbles in water, creating compartments. If self-copying molecules got trapped inside, the "protocells" that copied themselves best would become more common: natural selection could begin. All life today, from bacteria to humans, shares the same genetic code and core chemistry, pointing to a single common ancestor scientists call **LUCA**, the Last Universal Common Ancestor, which probably lived around 4 billion years ago or even earlier (a 2024 study estimated about 4.2 billion years, though molecular-clock dates are uncertain).
 
 ## Why it matters beyond Earth
 
@@ -782,7 +782,7 @@ The organisms of this period, often called the **Ediacaran biota**, were soft-bo
 Some famous examples:
 
 - **Dickinsonia**: flat, oval and ribbed, up to over a meter long. In 2018, scientists found traces of cholesterol-like molecules in Dickinsonia fossils, strong evidence that it was an animal.
-- **Charnia**: a frond-like organism anchored to the sea floor. A Charnia fossil was found in England in 1957 by a schoolgirl, Tina Negus, and soon after by schoolboy Roger Mason; it helped prove complex life existed before the Cambrian.
+- **Charnia**: a frond-like organism anchored to the sea floor. A Charnia fossil was spotted in England's Charnwood Forest by a schoolgirl, Tina Negus, around 1956 (her teacher dismissed it), and in 1957 by schoolboy Roger Mason and friends, whose find was published; it helped prove complex life existed before the Cambrian.
 - **Kimberella**: a slug-like creature that seems to have scraped food from microbial mats, leaving scratch marks, possibly an early relative of mollusks.
 - **Spriggina**: a segmented, possibly head-bearing creature named after Sprigg.
 - **Tribrachidium**: a disk with three-fold symmetry, unlike almost any animal alive today.

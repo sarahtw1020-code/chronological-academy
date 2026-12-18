@@ -9,7 +9,7 @@ addReadings("ancient", {
 
 ## Cities from mud
 
-Southern Mesopotamia is hot and dry, with little stone or timber, but its rivers deposited rich silt. Farmers dug irrigation canals to bring water to fields of barley, wheat and dates, and the resulting surplus supported large populations. By around 3500 BC, the city of **Uruk** had perhaps 40,000 people or more, making it arguably the world's first true city. Its walls, according to later legend, were built by King Gilgamesh. Other major Sumerian city-states included Ur, Lagash, Eridu, Nippur, Kish and Umma.
+Southern Mesopotamia is hot and dry, with little stone or timber, but its rivers deposited rich silt. Farmers dug irrigation canals to bring water to fields of barley, wheat and dates, and the resulting surplus supported large populations. By around 3100 BC, the city of **Uruk** had perhaps 40,000 people or more (estimates vary widely), making it arguably the world's first true city. Its walls, according to later legend, were built by King Gilgamesh. Other major Sumerian city-states included Ur, Lagash, Eridu, Nippur, Kish and Umma.
 
 Everything was built of mud brick. At the heart of each city stood a temple to its patron god, later raised on a stepped platform called a **ziggurat**. The Ziggurat of Ur, built around 2100 BC for the moon god Nanna, is still partly standing.
 
@@ -28,7 +28,7 @@ Sumerians believed humans were created to serve the gods by feeding, housing and
 
 ## Wars and empires
 
-The Sumerian city-states often fought over water and land. Around 2334 BC, **Sargon of Akkad**, a Semitic-speaking ruler from the north, conquered them and created what many historians call the first empire. His daughter **Enheduanna**, high priestess of Nanna at Ur, wrote hymns to Inanna and is the first author in history known by name. After the Akkadian Empire fell, the Third Dynasty of Ur (about 2112–2004 BC) brought a Sumerian revival, before Elamite invaders sacked Ur. After that, Sumerian ceased to be a spoken language, though it survived as a classical and religious language for nearly 2,000 years, much as Latin did in Europe.
+The Sumerian city-states often fought over water and land. Around 2334 BC, **Sargon of Akkad**, a Semitic-speaking ruler from the north, conquered them and created what many historians call the first empire. His daughter **Enheduanna**, high priestess of Nanna at Ur, wrote hymns to Inanna and is often called the first author in history known by name (some scholars question how much she personally composed). After the Akkadian Empire fell, the Third Dynasty of Ur (about 2112–2004 BC) brought a Sumerian revival, before Elamite invaders sacked Ur. After that, Sumerian ceased to be a spoken language, though it survived as a classical and religious language for nearly 2,000 years, much as Latin did in Europe.
 
 ## Why it matters
 
@@ -37,7 +37,7 @@ Many of the problems of civilization appear first in Sumer: managing water, feed
     "Sumer, in southern Mesopotamia, created the first cities around 3500 BC, including Uruk.",
     "Irrigation agriculture supported large populations and temple-centered economies.",
     "Sumerians invented cuneiform, used the wheel, and developed base-60 math.",
-    "Sargon of Akkad conquered Sumer around 2334 BC; his daughter Enheduanna is history's first named author.",
+    "Sargon of Akkad conquered Sumer around 2334 BC; his daughter Enheduanna is often called history's first named author.",
     "Sumerian survived as a classical language long after it stopped being spoken."
   ],
   questions: [
@@ -49,7 +49,7 @@ Many of the problems of civilization appear first in Sumer: managing water, feed
 
 "Cuneiform": {
   minutes: 5,
-  body: `Cuneiform is the earliest known writing system, invented in Sumer around 3300–3200 BC. Its name comes from the Latin cuneus, meaning "wedge," because scribes pressed a reed stylus into wet clay to make wedge-shaped marks. For over 3,000 years it was used to write more than a dozen languages across the Near East, and hundreds of thousands of clay tablets survive.
+  body: `Cuneiform is one of the two earliest known writing systems (alongside Egyptian hieroglyphs, which appear at about the same time), invented in Sumer around 3300–3200 BC. Its name comes from the Latin cuneus, meaning "wedge," because scribes pressed a reed stylus into wet clay to make wedge-shaped marks. For over 3,000 years it was used to write more than a dozen languages across the Near East, and hundreds of thousands of clay tablets survive.
 
 ## From tokens to writing
 
@@ -78,9 +78,9 @@ Cuneiform fell out of use by the first century AD, and the knowledge was lost. I
 
 ## Why it matters
 
-Writing changed how humans remember, govern and think. It allowed records to outlive individuals, laws to be made public, and stories to be fixed and passed down. Every alphabet and writing system since stands on the shoulders of these wedge-shaped marks.`,
+Writing changed how humans remember, govern and think. It allowed records to outlive individuals, laws to be made public, and stories to be fixed and passed down. Later writing systems, whether borrowed or invented independently as in China and Mesoamerica, share in the breakthrough these wedge-shaped marks represent.`,
   keyPoints: [
-    "Cuneiform, invented in Sumer around 3200 BC, is the earliest known writing system.",
+    "Cuneiform, invented in Sumer around 3200 BC, is one of the two earliest known writing systems, with Egyptian hieroglyphs.",
     "It developed from clay accounting tokens into a mixed system of word signs and syllables.",
     "It was used for over a dozen languages for more than 3,000 years.",
     "It preserves economic records, literature, laws, math and astronomy.",
@@ -124,7 +124,7 @@ Mesopotamians worshiped hundreds of gods associated with natural forces and citi
 
 ## Achievements
 
-Mesopotamia gave the world the first cities, writing, the wheel, the plow, sailboats, irrigation engineering, astronomy, a base-60 number system, the 7-day week (linked to seven visible celestial bodies), law codes and epic literature.
+Mesopotamia gave the world some of the first cities, one of the first writing systems, early wheels and plows, sailboats, irrigation engineering, astronomy, a base-60 number system, law codes and epic literature. (It is often credited with the 7-day week, but the planetary week is more likely a later Hellenistic or Roman development.)
 
 ## Why it matters
 
@@ -145,7 +145,7 @@ Mesopotamia is where humans first faced the challenges of urban life on a large 
 
 "The Epic of Gilgamesh": {
   minutes: 6,
-  body: `The Epic of Gilgamesh is the oldest great work of literature we have. Its hero is based on a real king of Uruk who probably ruled around 2700 BC. Sumerian poems about him were written down around 2100 BC, a unified Old Babylonian version was composed by about 1800 BC, and the most complete "Standard Version," in twelve tablets, is credited to a scribe named Sîn-lēqi-unninni around 1200 BC. Copies were found in the library of the Assyrian king Ashurbanipal at Nineveh, rediscovered in the 1850s.
+  body: `The Epic of Gilgamesh is one of the oldest great works of literature we have. Its hero is based on a real king of Uruk who probably ruled around 2700 BC. Sumerian poems about him were written down around 2100 BC, a unified Old Babylonian version was composed by about 1800 BC, and the most complete "Standard Version," in twelve tablets, is credited to a scribe named Sîn-lēqi-unninni around 1200 BC. Copies were found in the library of the Assyrian king Ashurbanipal at Nineveh, rediscovered in the 1850s.
 
 ## The story
 
@@ -157,7 +157,7 @@ Mesopotamia is where humans first faced the challenges of urban life on a large 
 
 **Death of Enkidu.** The gods decide that one of the friends must die for these offenses, and Enkidu falls sick. Before dying he curses and then blesses Shamhat, and he dreams of the underworld as a house of dust. Gilgamesh mourns him for seven days and nights, refusing to bury him until a worm falls from his nose.
 
-**The quest for immortality.** Terrified of his own death, Gilgamesh wanders the wilderness, seeking Utnapishtim, the one man granted eternal life. On the way, the tavern keeper Siduri gives him advice (in the Old Babylonian version): "When the gods created mankind, they allotted death to mankind... Fill your belly, make merry day and night... Gaze on the child that holds your hand, let your wife enjoy your embrace. This is the lot of mankind."
+**The quest for immortality.** Terrified of his own death, Gilgamesh wanders the wilderness, seeking Utnapishtim, the one man granted eternal life. On the way, the tavern keeper Siduri gives him advice (in the Old Babylonian version; paraphrased from standard translations): "When the gods created mankind, they allotted death to mankind... Fill your belly, make merry day and night... Gaze on the child that holds your hand, let your wife enjoy your embrace. This is the lot of mankind."
 
 **The flood.** Utnapishtim tells how the gods sent a great flood to destroy humanity, but the god Ea warned him to build a boat and save his family and animals. After the flood, he released a dove, a swallow and a raven to find land. This story closely parallels Noah's flood in Genesis, and both probably share an older Mesopotamian source.
 
@@ -174,7 +174,7 @@ Mesopotamia is where humans first faced the challenges of urban life on a large 
 
 Gilgamesh asks the questions every later tradition asks: What is a good life when death is certain? What do we owe our friends and our people? It is the first entry in Meaning & Mortality, and it still speaks directly to readers 4,000 years later.`,
   keyPoints: [
-    "Gilgamesh is the oldest great literary work, with versions from about 2100 to 1200 BC.",
+    "Gilgamesh is one of the oldest great literary works, with versions from about 2100 to 1200 BC.",
     "The story moves from tyranny to friendship, loss, a failed quest for immortality and acceptance.",
     "Its flood story closely parallels Noah's flood in Genesis.",
     "Major themes: friendship, mortality, civilization vs nature, kingship.",
@@ -315,7 +315,7 @@ Hammurabi's code raises questions at the heart of the Power & Justice and Good v
 
 **On injury (by social class):**
 - Law 196: "If a man put out the eye of another man, his eye shall be put out."
-- Law 198: "If he put out the eye of a freed man, or break the bone of a freed man, he shall pay one gold mina."
+- Law 198: "If he put out the eye of a freed man [a mushkenum, or commoner], or break the bone of a freed man, he shall pay one mina [of silver]."
 - Law 199: "If he put out the eye of a man's slave, or break the bone of a man's slave, he shall pay one-half of its value."
 
 **On professions:**
@@ -325,7 +325,7 @@ Hammurabi's code raises questions at the heart of the Power & Justice and Good v
 
 ## From the epilogue
 
-"Let any oppressed man who has a cause come into the presence of my statue as king of righteousness, and let him read the inscription, and understand my precious words: the inscription will explain his case to him; he will find out what is just, and his heart will be glad."
+"Let any oppressed man who has a cause come into the presence of my image as king of righteousness; let him read the inscription, and understand my precious words: the inscription will explain his case to him; he will find out what is just, and his heart will be glad."
 
 ## Reading questions to keep in mind
 
@@ -410,7 +410,7 @@ The opposite of ma'at was **isfet**: chaos, injustice, violence and falsehood. T
 
 ## Ma'at and kingship
 
-The pharaoh's central duty was to maintain ma'at. He did this by performing rituals and offerings to the gods, building temples, defending Egypt against foreign enemies (seen as agents of chaos), and ruling justly. Many royal inscriptions say the king "put ma'at in place of isfet." Temple carvings often show the king offering a small figure of Ma'at to the gods, symbolizing that he returned order to them. Officials and judges were called "priests of Ma'at."
+The pharaoh's central duty was to maintain ma'at. He did this by performing rituals and offerings to the gods, building temples, defending Egypt against foreign enemies (seen as agents of chaos), and ruling justly. Many royal inscriptions say the king "put ma'at in place of isfet." Temple carvings often show the king offering a small figure of Ma'at to the gods, symbolizing that he returned order to them. High officials who served as judges, such as the vizier, could bear the title "priest of Ma'at."
 
 ## Ma'at in daily life
 
@@ -418,7 +418,7 @@ For ordinary Egyptians, living according to ma'at meant honesty, fairness, gener
 
 ## The weighing of the heart
 
-The most famous expression of ma'at is the judgment of the dead, described in the Book of the Dead (Spell 125). The deceased's heart, considered the seat of thought and memory, was placed on a scale opposite the feather of Ma'at. Anubis supervised the weighing, and Thoth recorded the result. The dead person recited a "Negative Confession," denying 42 sins before 42 divine judges, including:
+The most famous expression of ma'at is the judgment of the dead, described in the Book of the Dead (Spell 125). The deceased's heart, considered the seat of thought and memory, was placed on a scale opposite the feather of Ma'at. Anubis supervised the weighing, and Thoth recorded the result. The dead person recited a "Negative Confession," denying 42 sins before 42 divine judges, including (wording varies by translation):
 
 - "I have not done wrong."
 - "I have not robbed."
@@ -471,7 +471,7 @@ This "composite view" was not a failure to see; it was a deliberate choice to sh
 
 ## Materials and color
 
-Sculptors carved hard stones like granite and diorite, softer limestone, and wood. Painters used mineral pigments: black from carbon, white from gypsum, red and yellow from ochre, and Egyptian blue, the first synthetic pigment, made by heating sand, copper and natron. Colors had meaning: green symbolized new life, black the fertile soil and rebirth, red energy or danger. Men were usually painted with reddish-brown skin and women with lighter, yellowish skin, reflecting an ideal of men working outdoors.
+Sculptors carved hard stones like granite and diorite, softer limestone, and wood. Painters used mineral pigments: black from carbon, white from gypsum, red and yellow from ochre, and Egyptian blue, the first synthetic pigment, made by heating sand, a copper compound, lime and natron. Colors had meaning: green symbolized new life, black the fertile soil and rebirth, red energy or danger. Men were usually painted with reddish-brown skin and women with lighter, yellowish skin, reflecting an ideal of men working outdoors.
 
 ## Famous works
 
@@ -479,7 +479,7 @@ Sculptors carved hard stones like granite and diorite, softer limestone, and woo
 - **Great Sphinx of Giza** (about 2500 BC): a lion's body with a king's head.
 - **Seated Scribe** (Old Kingdom, now in the Louvre): a lifelike scribe with inlaid eyes.
 - **Bust of Nefertiti** (about 1345 BC): from the Amarna period, now in Berlin.
-- **Tutankhamun's gold mask** (about 1323 BC): discovered by Howard Carter in 1922.
+- **Tutankhamun's gold mask** (about 1323 BC): found by Howard Carter's team in 1925, three years after they discovered the tomb in 1922.
 
 ## Amarna: the exception
 
@@ -508,7 +508,7 @@ Egyptian art reminds us that "realistic" is not the only goal of art. It shows h
 
 ## Rediscovery
 
-The civilization was largely forgotten until the 1920s, when archaeologists, including Rakhal Das Banerji and John Marshall, excavated the great cities of **Harappa** and **Mohenjo-daro**. Since then, over a thousand sites have been found, including Dholavira, Lothal (with what may be a dockyard), Rakhigarhi and Ganweriwala.
+The civilization was largely forgotten until the 1920s, when archaeologists, including Daya Ram Sahni, Rakhal Das Banerji and John Marshall, excavated the great cities of **Harappa** and **Mohenjo-daro**. Since then, over a thousand sites have been found, including Dholavira, Lothal (with what may be a dockyard), Rakhigarhi and Ganweriwala.
 
 ## Planned cities
 
@@ -559,7 +559,7 @@ The Indus Valley Civilization shows that complex urban society could take differ
 
 ## Legend and evidence
 
-Traditional Chinese histories, such as those of Sima Qian (about 100 BC), describe the Shang as the second dynasty, after the semi-legendary Xia. For a long time, Western scholars doubted the Shang existed. That changed in the early 1900s, when scholars recognized that "dragon bones" sold in Chinese medicine shops were actually inscribed oracle bones. Excavations beginning in 1928 at **Anyang** (the Shang capital Yin, in Henan province) uncovered royal tombs, palaces, workshops and tens of thousands of oracle bones, confirming the tradition.
+Traditional Chinese histories, such as those of Sima Qian (about 100 BC), describe the Shang as the second dynasty, after the semi-legendary Xia. For a long time, many scholars (including skeptical Chinese historians) doubted the Shang existed. That changed from 1899 on, when scholars recognized that "dragon bones" sold in Chinese medicine shops were actually inscribed oracle bones. Excavations beginning in 1928 at **Anyang** (the Shang capital Yin, in Henan province) uncovered royal tombs, palaces, workshops and tens of thousands of oracle bones, confirming the tradition.
 
 ## Oracle bones and writing
 
@@ -573,7 +573,7 @@ The Shang were masters of bronze casting. Using a sophisticated piece-mold techn
 
 ## Ancestor worship and sacrifice
 
-Shang religion centered on royal ancestors, who were believed to intercede with Di. Offerings included food, wine and animals, and also human sacrifices, sometimes in large numbers. Royal tombs contain sacrificed servants, guards and war captives. The tomb of **Fu Hao**, a consort of King Wu Ding and a military commander who led armies, was found intact in 1976 with over 1,600 objects, including bronzes, jades and weapons.
+Shang religion centered on royal ancestors, who were believed to intercede with Di. Offerings included food, wine and animals, and also human sacrifices, sometimes in large numbers. Royal tombs contain sacrificed servants, guards and war captives. The tomb of **Fu Hao**, a consort of King Wu Ding and a military commander who led armies, was found intact in 1976 with nearly 2,000 objects, including 468 bronzes and 755 jades, among them many weapons.
 
 ## Society and the state
 
@@ -628,7 +628,7 @@ Chinese historians later used the Mandate of Heaven to explain the rise and fall
 
 ## Rebellion and its justification
 
-One striking feature of the Mandate is that it offered a justification for rebellion. If a revolt succeeded, that success was itself proof that Heaven had transferred the mandate. The philosopher **Mencius** (fourth century BC) went further: he argued that killing a tyrant was not regicide, because a ruler who has lost virtue is "a mere fellow," not a true king. He also stressed that "Heaven sees as the people see; Heaven hears as the people hear."
+One striking feature of the Mandate is that it offered a justification for rebellion. If a revolt succeeded, that success was itself proof that Heaven had transferred the mandate. The philosopher **Mencius** (fourth century BC) went further: he argued that killing a tyrant was not regicide, because a ruler who has lost virtue is "a mere fellow," not a true king. He also quoted an older text, the "Great Declaration" in the Book of Documents: "Heaven sees as my people see; Heaven hears as my people hear."
 
 ## Contrast with other ideas
 
@@ -653,7 +653,7 @@ The Mandate of Heaven shaped Chinese politics from the Zhou to the fall of the Q
 
 "Zoroastrianism": {
   minutes: 5,
-  body: `Zoroastrianism is one of the world's oldest surviving religions, founded in ancient Iran by the prophet **Zarathustra** (known in Greek as Zoroaster). It became the official religion of three great Persian empires, and its ideas about good and evil, heaven and hell, and a final judgment may have deeply influenced Judaism, Christianity and Islam. A small community of followers, including the Parsis of India, practices it today.
+  body: `Zoroastrianism is one of the world's oldest surviving religions, founded in ancient Iran by the prophet **Zarathustra** (known in Greek as Zoroaster). It became the dominant or official religion of three great Persian empires (though how fully the early Achaemenid kings were Zoroastrian is debated), and its ideas about good and evil, heaven and hell, and a final judgment may have deeply influenced Judaism, Christianity and Islam. A small community of followers, including the Parsis of India, practices it today.
 
 ## The prophet
 
@@ -720,7 +720,7 @@ The Vedas were transmitted orally for many centuries with extraordinary precisio
 
 The early Vedic people were mostly pastoral herders who valued cattle as wealth. Their gods were connected to natural forces: **Indra** (warrior god of storms, who kills the serpent Vritra to release the waters), **Agni** (fire, the messenger who carries sacrifices to the gods), **Soma** (a sacred ritual drink and its god), **Varuna** (guardian of cosmic order, rta), and **Surya** (the sun). Religion centered on fire sacrifices (yajna) performed by priests to sustain cosmic order and win the gods' favor.
 
-The Rig Veda also contains profound speculation. The Nasadiya Sukta, the "Hymn of Creation" (10.129), asks: "Who really knows? Who will here proclaim it? Whence was it produced? Whence is this creation?... He who surveys it in the highest heaven, he surely knows, or maybe he does not know."
+The Rig Veda also contains profound speculation. The Nasadiya Sukta, the "Hymn of Creation" (10.129), asks (translations vary; this follows a common rendering): "Who really knows? Who will here proclaim it? Whence was it produced? Whence is this creation?... He who surveys it in the highest heaven, he surely knows, or maybe he does not know."
 
 ## Later Vedic period
 
@@ -732,7 +732,7 @@ A hymn in the Rig Veda (the Purusha Sukta, 10.90) describes society as emerging 
 
 ## Why it matters
 
-The Vedic Period gave India Sanskrit, the Vedas, the Upanishads, ideas of dharma (duty and cosmic order), karma and rebirth, and the varna system. It set the stage for the religious ferment of the sixth century BC, when the Buddha and Mahavira challenged Vedic ritual and social hierarchy.`,
+The Vedic Period gave India Sanskrit, the Vedas, the Upanishads, ideas of dharma (duty and cosmic order), karma and rebirth, and the varna system. It set the stage for the religious ferment of the sixth and fifth centuries BC, when the Buddha and Mahavira challenged Vedic ritual and social hierarchy.`,
   keyPoints: [
     "The Vedic Period (about 1500–500 BC) saw the composition of the Vedas in Sanskrit.",
     "Indo-Aryan speakers likely migrated gradually into India and mixed with local people.",
@@ -804,14 +804,14 @@ In the Late Bronze Age (about 1550–1200 BC), several powerful kingdoms dominat
 - **Assyria** and **Kassite Babylonia** in Mesopotamia.
 - Wealthy trading cities like **Ugarit** on the Syrian coast, and the island of **Cyprus**, a major copper source.
 
-These states were linked by diplomacy, royal marriages, gift exchange and trade. The Amarna letters show kings addressing one another as "brother." Bronze, essential for weapons and tools, required copper (largely from Cyprus) and tin (from as far away as Afghanistan), so international trade was vital. The Uluburun shipwreck off Turkey (about 1300 BC) carried copper, tin, glass, ivory, ebony and goods from at least seven cultures.
+These states were linked by diplomacy, royal marriages, gift exchange and trade. The Amarna letters show kings addressing one another as "brother." Bronze, essential for weapons and tools, required copper (largely from Cyprus) and tin (from as far away as Central Asia), so international trade was vital. The Uluburun shipwreck off Turkey (about 1300 BC) carried copper, tin, glass, ivory, ebony and goods from at least seven cultures.
 
 ## The collapse
 
 Between about 1200 and 1150 BC:
 
 - The Hittite capital, Hattusa, was abandoned and burned, and the Hittite Empire disappeared.
-- Ugarit was destroyed. Clay tablets found in a kiln include a letter, apparently never sent, describing enemy ships attacking.
+- Ugarit was destroyed. Clay tablets from the ruins include a letter describing enemy ships attacking; it was long said to have been found unsent in a kiln, but re-examination suggests the tablets were in a basket that fell from an upper floor.
 - Mycenaean palaces in Greece were destroyed, and Linear B writing disappeared. Greece entered a "Dark Age" of about four centuries without writing.
 - Many cities in the Levant and Cyprus were destroyed.
 - Egypt survived but was weakened, fighting off invaders and losing its empire.
@@ -851,7 +851,7 @@ The Bronze Age Collapse is a case study in the fragility of complex, globalized 
 
 "Sea Peoples": {
   minutes: 4,
-  body: `The "Sea Peoples" were a confederation of seafaring groups who attacked Egypt and other parts of the eastern Mediterranean during the late thirteenth and early twelfth centuries BC, the time of the Bronze Age Collapse. Their identity and origins remain one of the great mysteries of ancient history. The term "Sea Peoples" is modern, coined by the French Egyptologist Gaston Maspero in the nineteenth century from Egyptian descriptions of foreigners "from the sea" or "of the islands."
+  body: `The "Sea Peoples" were a confederation of seafaring groups who attacked Egypt and other parts of the eastern Mediterranean during the late thirteenth and early twelfth centuries BC, the time of the Bronze Age Collapse. Their identity and origins remain one of the great mysteries of ancient history. The term "Sea Peoples" is modern, introduced by the French Egyptologist Emmanuel de Rougé in 1855 and popularized by Gaston Maspero later in the nineteenth century from Egyptian descriptions of foreigners "from the sea" or "of the islands."
 
 ## Egyptian sources
 

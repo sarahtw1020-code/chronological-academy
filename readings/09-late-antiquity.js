@@ -63,7 +63,7 @@ Latin gave birth to the Romance languages; Roman law, architecture, roads, calen
 
 ## From Octavius to Octavian
 
-He was born **Gaius Octavius**, the son of a wealthy family from a small town. His great-uncle was **Julius Caesar**. When Caesar was assassinated in 44 BCE, his will revealed that he had adopted the 18-year-old Octavius as his son and heir. The young man took the name Gaius Julius Caesar (historians call him **Octavian**) and, against all expectations, outmaneuvered seasoned politicians.
+He was born **Gaius Octavius** in Rome, the son of a wealthy equestrian family from the small town of Velitrae. His great-uncle was **Julius Caesar**. When Caesar was assassinated in 44 BCE, his will revealed that he had adopted the 18-year-old Octavius as his son and heir. The young man took the name Gaius Julius Caesar (historians call him **Octavian**) and, against all expectations, outmaneuvered seasoned politicians.
 
 He formed the **Second Triumvirate** with Mark Antony and Lepidus in 43 BCE. They purged their enemies through proscriptions; among the victims was the great orator **Cicero**, whose head and hands were displayed in the Forum. In 42 BCE they defeated Caesar's assassins Brutus and Cassius at Philippi. Octavian then had the Senate declare Caesar a god, making himself "son of a god."
 
@@ -140,7 +140,7 @@ Pompeii offers an unmatched view of ordinary Roman life:
 
 - **Homes**: houses like the House of the Faun and the House of the Vettii reveal how wealthy families displayed status with atriums, gardens and frescoes.
 - **Art**: the **Villa of the Mysteries** contains a vivid fresco cycle, probably of rites connected with Dionysus. Pompeian painting styles are a major source for Roman art history.
-- **Graffiti**: thousands of scratched messages survive: election slogans, love notes, insults, advertisements for gladiator games, and jokes. They show that literacy was widespread among ordinary people.
+- **Graffiti**: thousands of scratched messages survive: election slogans, love notes, insults, advertisements for gladiator games, and jokes. They suggest that many ordinary people could read and write at least a little, though how widespread literacy really was is debated.
 - **Food and commerce**: bakeries with carbonized loaves, street food counters (*thermopolia*), and fast-food stalls with painted menus.
 - **Society**: the town included freed slaves who became wealthy, enslaved workers, women running businesses, and evidence of daily religion in household shrines.
 
@@ -236,7 +236,7 @@ Born into a wealthy family of Spanish origin, Marcus caught the attention of the
 
 ## A troubled reign
 
-Marcus became emperor in 161 and insisted on sharing power with his adoptive brother **Lucius Verus**, the first time Rome had two co-emperors. His reign was anything but peaceful:
+Marcus became emperor in 161 and insisted on sharing power with his adoptive brother **Lucius Verus**, the first time Rome had two equal emperors (Augusti). His reign was anything but peaceful:
 
 - War with **Parthia** in the East (161–166).
 - The **Antonine Plague**, probably smallpox, brought back by soldiers from the East, killed millions across the empire over many years.
@@ -289,7 +289,7 @@ The *Meditations* has been read by figures from Frederick the Great to Nelson Ma
 
 Epictetus was born in Hierapolis in Phrygia (in modern Turkey). His name simply means "acquired." He was owned by **Epaphroditus**, a wealthy freedman who served as secretary to the emperor Nero. He was lame; one later story claims his master twisted his leg until it broke, while Epictetus calmly observed that it would break, and then that it had broken, though this may be legend. With his master's permission he studied with the Stoic teacher **Musonius Rufus**, and he was eventually freed.
 
-He taught philosophy in Rome until about 93 CE, when the emperor **Domitian** banished philosophers from the city. Epictetus moved to **Nicopolis** in western Greece and opened a school that attracted students from across the empire. He lived simply, never married until late in life (when he took in a child who would otherwise have been abandoned), and wrote nothing himself.
+He taught philosophy in Rome until about 93 CE, when the emperor **Domitian** banished philosophers from the city. Epictetus moved to **Nicopolis** in western Greece and opened a school that attracted students from across the empire. He lived simply and alone for most of his life (late in life he took in a child who would otherwise have been abandoned, raising it with a woman's help), and wrote nothing himself.
 
 ## The texts
 
@@ -340,7 +340,7 @@ For the Freedom vs Fate seminar, Epictetus offers a bold answer: we cannot contr
 
 ## Sources
 
-Our main sources are the four **Gospels** of the New Testament (Mark, Matthew, Luke and John), written roughly 40 to 70 years after his death, and the letters of **Paul**, written in the 50s CE, the earliest Christian documents. A few non-Christian writers also mention him: the Jewish historian **Josephus** (in the 90s CE, in passages later edited by Christians), and the Roman historian **Tacitus**, who around 116 CE recorded that "Christus" was executed by the governor Pontius Pilate under Tiberius. Most historians, religious or not, agree that Jesus existed, was baptized by John the Baptist, preached in Galilee, gathered disciples, and was crucified in Jerusalem under Pilate.
+Our main sources are the four **Gospels** of the New Testament (Mark, Matthew, Luke and John), written roughly 40 to 70 years after his death, and the letters of **Paul**, written in the 50s CE, the earliest Christian documents. A few non-Christian writers also mention him: the Jewish historian **Josephus** (in the 90s CE, in a passage most scholars think was later expanded by Christian copyists, plus a brief mention of "James, the brother of Jesus"), and the Roman historian **Tacitus**, who around 116 CE recorded that "Christus" was executed by the governor Pontius Pilate under Tiberius. Most historians, religious or not, agree that Jesus existed, was baptized by John the Baptist, preached in Galilee, gathered disciples, and was crucified in Jerusalem under Pilate.
 
 ## His world
 
@@ -422,7 +422,7 @@ Romans generally tolerated religions, but Christians refused to sacrifice to the
 - Around 112, the governor **Pliny the Younger** asked the emperor Trajan how to handle Christians; Trajan replied not to hunt them out, but to punish those who were accused and refused to recant.
 - Empire-wide persecutions came under **Decius** (250), **Valerian** (257–258) and the **Great Persecution** of **Diocletian** (303–311).
 
-**Martyrs** like Polycarp of Smyrna and the young mother **Perpetua** (whose prison diary survives) became heroes. The writer Tertullian claimed that "the blood of the martyrs is the seed of the Church."
+**Martyrs** like Polycarp of Smyrna and the young mother **Perpetua** (whose prison diary survives) became heroes. The writer Tertullian declared that "the blood of Christians is seed" (usually quoted as "the blood of the martyrs is the seed of the Church").
 
 ## Organization and ideas
 
@@ -430,7 +430,7 @@ Communities developed leadership: **bishops**, **presbyters** (priests) and **de
 
 ## Triumph
 
-In 312 the emperor **Constantine** converted, and in 313 the **Edict of Milan** granted toleration. In 380 the emperor **Theodosius I** made Nicene Christianity the empire's official religion. The persecuted had become the established, and soon some Christians persecuted pagans, Jews and dissenting Christians in turn, an irony this course's Power & Justice seminar should not miss.`,
+In 312 the emperor **Constantine** credited the Christian God with his victory at the Milvian Bridge and began to favor the church, and in 313 the **Edict of Milan** granted toleration. In 380 the emperor **Theodosius I** made Nicene Christianity the empire's official religion. The persecuted had become the established, and soon some Christians persecuted pagans, Jews and dissenting Christians in turn, an irony this course's Power & Justice seminar should not miss.`,
   keyPoints: [
     "Christianity began as a Jewish movement in Jerusalem after Jesus's death.",
     "Paul's mission opened the faith to Gentiles, teaching salvation through faith.",
@@ -483,7 +483,7 @@ The most common theory links the scrolls to the **Essenes**, a Jewish sect descr
 
 For decades, a small team of scholars controlled access to unpublished fragments, publishing slowly. In 1991, after public pressure and unauthorized publications, access was opened to all. The digital library continues that spirit of openness. Beware of forgeries, too: in 2018, fragments owned by the Museum of the Bible in Washington were found to be modern fakes.
 
-For the Good vs Evil seminar, notice the War Scroll's vision of a cosmic battle between light and darkness, an idea with roots in Persian dualism that flows into Jewish and Christian ideas about the end of the world.`,
+For the Good vs Evil seminar, notice the War Scroll's vision of a cosmic battle between light and darkness, an idea many scholars trace partly to Persian dualism, which flows into Jewish and Christian ideas about the end of the world.`,
   keyPoints: [
     "The Israel Antiquities Authority's digital library offers free high-resolution scroll images.",
     "The scrolls were found from 1946/47 in caves near Qumran by the Dead Sea.",
@@ -508,7 +508,7 @@ Constantine was born in Naissus (modern Niš, Serbia), son of **Constantius Chlo
 
 ## The Milvian Bridge
 
-In 312 Constantine marched on Rome against his rival **Maxentius**. According to the Christian writer **Lactantius**, Constantine was told in a dream to mark his soldiers' shields with a Christian symbol (the Chi-Rho, the first two Greek letters of "Christ"). The later account of **Eusebius**, who said he heard it from Constantine himself, describes a vision of a cross of light in the sky with the words "In this sign, conquer" (*In hoc signo vinces*). Constantine won the **Battle of the Milvian Bridge** outside Rome, and Maxentius drowned in the Tiber. Constantine credited the Christian God with his victory.
+In 312 Constantine marched on Rome against his rival **Maxentius**. According to the Christian writer **Lactantius**, Constantine was told in a dream to mark his soldiers' shields with a Christian symbol (the Chi-Rho, the first two Greek letters of "Christ"). The later account of **Eusebius**, who said he heard it from Constantine himself, describes a vision of a cross of light in the sky with the words "By this, conquer" (Greek *en toutoi nika*, later rendered in Latin as *In hoc signo vinces*, "In this sign you will conquer"). Constantine won the **Battle of the Milvian Bridge** outside Rome, and Maxentius drowned in the Tiber. Constantine credited the Christian God with his victory.
 
 ## Toleration
 
@@ -521,7 +521,7 @@ Constantine poured resources into Christianity:
 - He built great churches, including the original **St. Peter's Basilica** in Rome and the **Church of the Holy Sepulchre** in Jerusalem, where his mother Helena was said to have found the True Cross.
 - He gave bishops legal powers and exempted clergy from certain taxes.
 - He made **Sunday** a day of rest in 321 (as "the venerable day of the sun").
-- He abolished crucifixion as a punishment.
+- He is reported (by later historians) to have abolished crucifixion as a punishment.
 
 ## The Council of Nicaea
 
@@ -554,7 +554,7 @@ Constantine's choice bound Christianity and state power together, beginning **Ch
 
 "Edict of Milan": {
   minutes: 4,
-  body: `In **February 313 CE**, two Roman emperors, **Constantine** (ruling the West) and **Licinius** (ruling the East), met in Milan and agreed on a new religious policy for the empire. The resulting decree, known as the **Edict of Milan**, granted freedom of worship to Christians and to all others. It ended the Great Persecution and marked a turning point in the history of religion.
+  body: `In **February 313 CE**, two Roman emperors, **Constantine** (ruling the West) and **Licinius** (ruling the Balkans, and soon the whole East), met in Milan and agreed on a new religious policy for the empire. The resulting decree, known as the **Edict of Milan**, granted freedom of worship to Christians and to all others. It ended the Great Persecution and marked a turning point in the history of religion.
 
 ## Background: the Great Persecution
 
@@ -611,7 +611,7 @@ Hypatia was the daughter of **Theon**, a well-known mathematician and the last r
 
 None of Hypatia's writings survive with certainty, but ancient sources say she:
 
-- worked with her father on an edition of Euclid's *Elements* and of Ptolemy's astronomical work, the *Almagest*
+- worked with her father on Ptolemy's astronomical work, the *Almagest* (Theon credits her with revising the text of Book 3), and possibly on his edition of Euclid's *Elements*
 - wrote commentaries on **Diophantus's** *Arithmetica* (an early work of algebra) and on **Apollonius's** *Conics* (on the geometry of ellipses, parabolas and hyperbolas)
 - may have worked on an astronomical table
 - taught students how to construct an **astrolabe** (an instrument for measuring the positions of stars) and a hydrometer (for measuring liquid density), according to letters by her student **Synesius**
@@ -620,7 +620,7 @@ None of Hypatia's writings survive with certainty, but ancient sources say she:
 
 Hypatia headed a school of **Neoplatonism**, a philosophy derived from Plato (developed especially by **Plotinus** in the 3rd century), which taught that all reality emanates from a single transcendent source, the One, and that the soul can rise toward it through philosophy and contemplation. She lectured publicly in the city and privately to students, both pagan and Christian. One of her most devoted pupils, Synesius of Cyrene, became a Christian bishop and wrote her affectionate letters calling her "mother, sister, teacher, benefactress."
 
-The church historian **Socrates Scholasticus**, writing soon after her death, described her as surpassing all the philosophers of her time, admired for her learning, modesty and self-control, and comfortable in the company of powerful men. She advised city leaders, including the Roman prefect of Egypt, **Orestes**.
+The church historian **Socrates Scholasticus**, writing about a generation after her death, described her as surpassing all the philosophers of her time, admired for her learning, modesty and self-control, and comfortable in the company of powerful men. She advised city leaders, including the Roman prefect of Egypt, **Orestes**.
 
 ## Alexandria in turmoil
 
@@ -805,7 +805,7 @@ Manichaeans produced beautiful illuminated books, hymns and art. Manuscripts in 
 
 ## Spread and persecution
 
-Manichaeism spread rapidly west into the Roman Empire and east along the Silk Road. Both empires persecuted it: the Roman emperor **Diocletian** decreed against it in about 302, and Christian emperors later banned it. Yet it survived for centuries. In 762 the **Uyghur** khagan in Central Asia made it the state religion of his empire. In China, it persisted in the south until at least the 16th or 17th century, sometimes blending with Buddhism and Daoism. A Manichaean shrine at Cao'an in Fujian survives as a Buddhist temple.
+Manichaeism spread rapidly west into the Roman Empire and east along the Silk Road. Both empires persecuted it: the Roman emperor **Diocletian** decreed against it in 302 (or possibly 297), and Christian emperors later banned it. Yet it survived for centuries. In 762 the **Uyghur** khagan in Central Asia made it the state religion of his empire. In China, it persisted in the south until at least the 16th or 17th century, sometimes blending with Buddhism and Daoism. A Manichaean shrine at Cao'an in Fujian survives as a Buddhist temple.
 
 ## Augustine and the West
 
@@ -1009,7 +1009,7 @@ The West's troubles stretched over centuries:
 In the late 4th century, the **Huns**, nomadic horsemen from the steppe, pushed west, driving Germanic peoples toward Roman territory.
 
 - In 376 Rome allowed the **Goths** to cross the Danube as refugees. Mistreated by corrupt Roman officials, they revolted and, in **378**, at the Battle of **Adrianople**, destroyed a Roman army and killed the eastern emperor **Valens**.
-- In 406 Vandals, Alans and Suebi crossed the frozen Rhine into Gaul.
+- At the end of 406 (traditional date) Vandals, Alans and Suebi crossed the Rhine into Gaul; the familiar detail that the river was frozen is a later guess by Gibbon, not an ancient report.
 - In **410** the Visigoths under **Alaric** sacked **Rome** itself, the first time in 800 years an enemy had taken the city. The shock prompted Augustine to write *The City of God*.
 - The **Vandals** conquered North Africa in 429–439, seizing Carthage and the West's richest grain and tax provinces, a devastating blow.
 - **Attila** the Hun invaded Gaul and Italy in 451–452 before dying in 453.
@@ -1069,14 +1069,14 @@ The most famous Byzantine emperor, **Justinian I** (reigned 527–565), tried to
 
 His wife, **Theodora**, a former actress of humble birth, was one of the most powerful women in history. During the **Nika riots** of 532, when rioters burned much of the city and Justinian prepared to flee, she reportedly told him that "royalty is a good burial shroud," persuading him to stay. The riots were crushed, at the cost of some 30,000 lives.
 
-Justinian's reign also saw the **Plague of Justinian** (from 541), the first recorded outbreak of bubonic plague, which killed huge numbers and weakened the empire.
+Justinian's reign also saw the **Plague of Justinian** (from 541), the first well-documented pandemic of bubonic plague (ancient DNA shows the disease itself is far older), which killed huge numbers and weakened the empire.
 
 ## Survival against the odds
 
 After Justinian, the empire faced relentless threats:
 
 - war with **Sasanian Persia**, ending in exhaustion for both sides in 628
-- the rapid **Arab Muslim conquests** in the 630s–640s, which took Syria, Palestine and Egypt; Constantinople survived Arab sieges in 674–678 and 717–718, helped by **"Greek fire,"** a secret incendiary weapon that burned even on water
+- the rapid **Arab Muslim conquests** in the 630s–640s, which took Syria, Palestine and Egypt; Constantinople survived Arab sieges (traditionally dated 674–678, though some historians redate or doubt this first siege) and 717–718, helped by **"Greek fire,"** a secret incendiary weapon that burned even on water
 - Bulgars, Slavs, Avars, Rus' and later Seljuk Turks
 
 The empire reorganized into military provinces (*themes*) and became more Greek-speaking and Christian in character. It enjoyed a revival under the **Macedonian dynasty** (867–1056), when emperors like **Basil II** ("the Bulgar-Slayer") expanded its power.

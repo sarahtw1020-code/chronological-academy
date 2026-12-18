@@ -18,7 +18,7 @@ Renaissance art aimed at a new realism and harmony.
 
 - **Linear perspective:** around 1415 the architect Filippo Brunelleschi demonstrated a mathematical system for creating the illusion of depth, and Masaccio used it in his fresco of the Trinity (c. 1427).
 - **Anatomy and the body:** artists studied the human body closely; Leonardo da Vinci dissected corpses to understand muscles and bones.
-- **Classical forms:** Donatello's bronze *David* (c. 1440) was the first freestanding nude sculpture since antiquity.
+- **Classical forms:** Donatello's bronze *David* (c. 1440) was the first freestanding male nude sculpture since antiquity.
 
 The High Renaissance, around 1490–1527, produced Leonardo's *Last Supper* and *Mona Lisa*, Michelangelo's *David* and the Sistine Chapel ceiling, and Raphael's *School of Athens*, which shows Plato and Aristotle among ancient philosophers in a grand classical hall. Brunelleschi's dome for Florence Cathedral, completed in 1436, was an engineering triumph.
 
@@ -49,7 +49,7 @@ Historians debate how sharp a break the Renaissance really was, pointing out tha
 
   "Pico della Mirandola, Oration on the Dignity of Man (excerpt)": {
     minutes: 4,
-    body: `In 1486 the young Count Giovanni Pico della Mirandola (1463–1494), only 23 years old, announced that he would defend 900 theses, drawn from Greek, Latin, Arabic, Hebrew and Christian sources, in a public debate in Rome, open to scholars from anywhere, with Pico offering to pay their travel costs. He wrote a speech to open the event. The debate never happened: Pope Innocent VIII condemned some of the theses as heretical, and Pico briefly fled to France and was arrested. But his speech, later titled the *Oration on the Dignity of Man*, became one of the most famous statements of Renaissance humanism. It is in the public domain; the passages here are our own paraphrases of the Latin.
+    body: `In 1486 the young Count Giovanni Pico della Mirandola (1463–1494), only 23 years old, announced that he would defend 900 theses, drawn from Greek, Latin, Arabic, Hebrew and Christian sources, in a public debate in Rome, open to scholars from anywhere, with Pico offering to pay their travel costs. He wrote a speech to open the event. The debate never happened: Pope Innocent VIII had thirteen of the theses examined, a papal commission condemned some of them, and in 1487 the pope condemned the whole collection; Pico briefly fled to France and was arrested. But his speech, later titled the *Oration on the Dignity of Man*, became one of the most famous statements of Renaissance humanism. It is in the public domain; the passages here are our own paraphrases of the Latin.
 
 ## The great question
 
@@ -345,7 +345,7 @@ The Baroque was closely linked to the Catholic response to the Protestant Reform
 
 ## The Dutch Golden Age
 
-In the Protestant, merchant Dutch Republic, art took a different path. With no church commissions for altarpieces, artists painted for middle-class homes: portraits, landscapes, still lifes and scenes of everyday life. **Rembrandt** (1606–1669) used dramatic light for psychological depth in portraits and his famous *Night Watch* (1642). **Johannes Vermeer** (1632–1675) painted quiet interiors bathed in soft light, like *Girl with a Pearl Earring*.
+In the Protestant, merchant Dutch Republic, art took a different path. With no church commissions for altarpieces, artists painted for middle-class homes: portraits, landscapes, still lifes and scenes of everyday life. **Rembrandt** (1606–1669) used dramatic light for psychological depth in portraits and his famous *Night Watch* (1642). **Johannes Vermeer** (1632–1675) painted quiet interiors bathed in soft light, like *The Milkmaid*, as well as the haunting *Girl with a Pearl Earring*.
 
 ## Music and beyond
 
@@ -386,7 +386,7 @@ The so-called triangular trade linked three regions. European ships carried manu
 
 ## The Middle Passage
 
-Captives were packed below deck, chained in spaces sometimes less than a meter high, for voyages lasting weeks to months. Olaudah Equiano, who described his own capture and crossing, wrote of the stench, the shrieks and the despair that led some to try to jump overboard. Revolts occurred on perhaps one in ten voyages.
+Captives were packed below deck, chained in spaces sometimes less than a meter high, for voyages lasting weeks to months. Olaudah Equiano, who described his own capture and crossing (though some scholars question whether he was born in Africa), wrote of the stench, the shrieks and the despair that led some to try to jump overboard. Revolts occurred on perhaps one in ten voyages.
 
 ## Abolition
 
@@ -460,7 +460,7 @@ The Columbian Exchange is one of the most important events in the history of lif
 
 ## From colonist to critic
 
-Las Casas came to the Caribbean island of Hispaniola in 1502 and became a landholder holding an encomienda, a grant that gave Spanish settlers the labor of Indigenous people in return for supposedly protecting and Christianizing them. In practice the system was brutal forced labor. He was ordained a priest around 1510 and took part in the conquest of Cuba, where he witnessed massacres.
+Las Casas came to the Caribbean island of Hispaniola in 1502 and became a landholder holding an encomienda, a grant that gave Spanish settlers the labor of Indigenous people in return for supposedly protecting and Christianizing them. In practice the system was brutal forced labor. He was ordained a priest (sources give dates from 1507 to about 1513) and took part in the conquest of Cuba, where he witnessed massacres.
 
 In 1511, Dominican friar Antonio de Montesinos had preached a fiery sermon to the colonists of Hispaniola, asking by what right they held the native peoples in such cruel servitude, and whether they were not human beings with rational souls. In 1514, while preparing a sermon, Las Casas read a passage in the book of Sirach about offerings from ill-gotten goods, and experienced a conversion. He gave up his encomienda and devoted the rest of his life to the cause.
 
@@ -519,7 +519,7 @@ William Shakespeare (1564–1616) was born in Stratford-upon-Avon, the son of a 
 
 ## Reading the language
 
-Most of the plays are written in blank verse: unrhymed lines of iambic pentameter, ten syllables with the stress on every second one (da-DUM da-DUM da-DUM da-DUM da-DUM), close to the natural rhythm of English speech. Noble characters usually speak in verse and lower-class or comic characters in prose; when a character switches, ask why. Soliloquies, speeches characters give alone on stage, let us hear their thoughts, as in Hamlet's To be, or not to be, that is the question. Shakespeare added many words and phrases to English, or recorded their first uses, from eyeball and swagger to break the ice and wild-goose chase.
+Most of the plays are written in blank verse: unrhymed lines of iambic pentameter, ten syllables with the stress on every second one (da-DUM da-DUM da-DUM da-DUM da-DUM), close to the natural rhythm of English speech. Noble characters usually speak in verse and lower-class or comic characters in prose; when a character switches, ask why. Soliloquies, speeches characters give alone on stage, let us hear their thoughts, as in Hamlet's To be, or not to be, that is the question. Shakespeare popularized many words and phrases, such as swagger and wild-goose chase, though dictionary research has found earlier examples of many once credited to him, like eyeball and break the ice.
 
 ## For the seminar classes
 
@@ -831,7 +831,7 @@ Locke's ideas of natural rights, consent, limited government and toleration beca
 
   "Enlightenment": {
     minutes: 5,
-    body: `The Enlightenment was an intellectual and cultural movement of the late 1600s and 1700s, centered in Europe and its colonies, that championed reason, science, liberty, toleration and progress. Its thinkers questioned traditional authority in religion and politics and believed humanity could improve itself through knowledge. The period is often dated from the scientific breakthroughs of Newton and Locke in the 1680s to the French Revolution of 1789.
+    body: `The Enlightenment was an intellectual and cultural movement of the late 1600s and 1700s, centered in Europe and its colonies, that championed reason, science, liberty, toleration and progress. Its thinkers questioned traditional authority in religion and politics and believed humanity could improve itself through knowledge. The period is often dated from the major works of Newton and Locke in the late 1680s to the French Revolution of 1789.
 
 ## Core ideas
 
@@ -992,7 +992,7 @@ The Declaration remains part of France's constitution today. Its principles infl
 
 ## The problem: faction
 
-Madison wrote Federalist No. 10 (November 1787) about what he saw as the greatest danger to popular government: faction. He defined a faction as a number of citizens, whether a majority or minority, united by some common passion or interest adverse to the rights of other citizens or to the interests of the community.
+Madison wrote Federalist No. 10 (November 1787) about what he saw as the greatest danger to popular government: faction. He defined a faction as a number of citizens, whether amounting to a majority or a minority of the whole, who are united and actuated by some common impulse of passion, or of interest, adverse to the rights of other citizens, or to the permanent and aggregate interests of the community.
 
 How can faction be controlled? Madison considered removing its causes, by destroying liberty or by giving everyone the same opinions. The first cure is worse than the disease; liberty is to faction what air is to fire. The second is impossible, because the latent causes of faction are sown in the nature of man. People will always disagree, especially because of the most common and durable source of factions, the various and unequal distribution of property. Rich and poor, creditors and debtors, landowners and merchants will always have different interests.
 

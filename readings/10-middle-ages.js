@@ -10,13 +10,13 @@ Constantinople sat on the strait linking the Black Sea to the Mediterranean, whe
 
 ## Justinian and Theodora
 
-The empire's most ambitious ruler was Justinian I (ruled 527–565). He set out to win back the lost western provinces, and his general Belisarius retook North Africa, Italy and part of Spain, though the wars drained the treasury. Justinian's lasting achievement was legal: his scholars gathered centuries of Roman law into the *Corpus Juris Civilis*, which later became the foundation of law in much of continental Europe. He also built the Hagia Sophia (537), a church whose vast dome seemed to float on a ring of light. His wife Theodora, a former actress, was a powerful partner. During the Nika riots of 532, when Justinian considered fleeing, she reportedly told him that royalty makes a fine burial shroud, and he stayed and crushed the revolt.
+The empire's most ambitious ruler was Justinian I (ruled 527–565). He set out to win back the lost western provinces, and his generals, above all Belisarius, retook North Africa and Italy, and a later expedition seized part of southern Spain, though the wars drained the treasury. Justinian's lasting achievement was legal: his scholars gathered centuries of Roman law into the *Corpus Juris Civilis*, which later became the foundation of law in much of continental Europe. He also built the Hagia Sophia (537), a church whose vast dome seemed to float on a ring of light. His wife Theodora, a former actress, was a powerful partner. During the Nika riots of 532, when Justinian considered fleeing, she reportedly told him that royalty makes a fine burial shroud, and he stayed and crushed the revolt.
 
 ## Icons, schism and survival
 
 Byzantine religious life produced fierce debates. During the Iconoclast controversy (roughly 726–843), emperors ordered religious images destroyed as idolatry, until icons were restored in a victory still celebrated in Orthodox churches. Tension with the Latin church in Rome over authority, language and theology grew until the Great Schism of 1054 split Christianity into Roman Catholic and Eastern Orthodox branches.
 
-Meanwhile the empire shrank and recovered in cycles. Arab armies took Egypt and Syria in the 600s. Greek fire, a liquid weapon that burned on water, helped save the capital from sieges. Under the Macedonian dynasty (867–1056) Byzantium revived, and missionaries Cyril and Methodius carried Christianity and an alphabet to the Slavs, which is why Russian, Ukrainian, Serbian and Bulgarian are written in Cyrillic today.
+Meanwhile the empire shrank and recovered in cycles. Arab armies took Egypt and Syria in the 600s. Greek fire, a liquid weapon that burned on water, helped save the capital from sieges. From the 860s the missionaries Cyril and Methodius carried Christianity and a new alphabet (Glagolitic) to the Slavs; their disciples in Bulgaria then developed the Cyrillic script, named in Cyril's honor, which is why Russian, Ukrainian, Serbian and Bulgarian are written in Cyrillic today. Under the Macedonian dynasty (867–1056) Byzantium revived.
 
 ## The long decline
 
@@ -80,7 +80,7 @@ The coronation also raised a question that would trouble Europe for centuries. D
 
 ## How it was made
 
-The book is written on vellum, prepared calfskin, and 340 leaves survive. Making it meant raising and slaughtering a large herd of calves, curing the skins and scraping them smooth, then ruling lines and writing every letter by hand with quill pens. Scholars think at least three scribes and several artists worked on it. The colors came from a remarkable range of materials. Some, like the brilliant yellow orpiment and the blue long believed to be lapis lazuli from Afghanistan, may have traveled long distances, while others came from local plants and minerals. Even so, the book was never finished: some decorations are left as outlines.
+The book is written on vellum, prepared calfskin, and 340 leaves survive. Making it meant raising and slaughtering a large herd of calves, curing the skins and scraping them smooth, then ruling lines and writing every letter by hand with quill pens. Scholars think at least three scribes and several artists worked on it. The colors came from a remarkable range of materials. Some, like the brilliant yellow orpiment, may have traveled long distances, while others came from local plants and minerals. The blue was long believed to be lapis lazuli from Afghanistan, but scientific analysis has shown it is mostly indigo or woad. Even so, the book was never finished: some decorations are left as outlines.
 
 ## What makes it extraordinary
 
@@ -90,7 +90,7 @@ Other famous pages include full-page portraits of the evangelists, a Virgin and 
 
 ## A book for display and devotion
 
-The text itself has errors, and the decoration sometimes overwhelms readability, which suggests the book was not mainly for everyday reading. It was probably placed on the altar for special occasions, a sacred object whose beauty honored the words it contained. In 1007 the annals record that the great Gospel book of Columba was stolen from the church at Kells, apparently for its jeweled cover; the book was found weeks later under a sod of earth, but the cover was never recovered.
+The text itself has errors, and the decoration sometimes overwhelms readability, which suggests the book was not mainly for everyday reading. It was probably placed on the altar for special occasions, a sacred object whose beauty honored the words it contained. In 1007 the annals record that the great Gospel book of Columba was stolen from the church at Kells, apparently for its jeweled cover; the book was found about two and a half months later under a sod of earth, but the cover was never recovered.
 
 ## Why it matters
 
@@ -121,7 +121,7 @@ Religion also encouraged inquiry. The Quran repeatedly urges people to reflect o
 
 ## The translation movement
 
-Abbasid caliphs, especially al-Ma'mun (ruled 813–833), sponsored a huge effort to translate Greek, Persian and Indian works into Arabic. Scholars such as Hunayn ibn Ishaq, a Christian physician, translated Galen, Aristotle, Euclid and Ptolemy. This activity is associated with the House of Wisdom (Bayt al-Hikma) in Baghdad, though historians debate how formal an institution it was. The translators did not just preserve old texts; they corrected, criticized and extended them.
+Abbasid caliphs, especially al-Ma'mun (ruled 813–833), sponsored a huge effort to translate Greek, Persian and Indian works into Arabic. Scholars such as Hunayn ibn Ishaq, a Christian physician, his son Ishaq and their circle translated Galen, Aristotle, Euclid and Ptolemy. This activity is associated with the House of Wisdom (Bayt al-Hikma) in Baghdad, though historians debate how formal an institution it was. The translators did not just preserve old texts; they corrected, criticized and extended them.
 
 ## Major achievements
 
@@ -234,7 +234,7 @@ Mali grew in the 1200s along the upper Niger River, in the region once dominated
 
 ## Wealth from gold and salt
 
-Mali's power rested on trade. Gold was mined in the forest regions to the south, at places such as Bambuk and Bure, while salt, essential in a hot climate, came from desert mines like Taghaza in the north. Mali sat between them and taxed the exchange, as well as trade in copper, cloth and enslaved people across the Sahara. Camel caravans linked Mali to North Africa and the Mediterranean world.
+Mali's power rested on trade. Gold was mined in goldfields to the south and west, at places such as Bambuk and Bure, while salt, essential in a hot climate, came from desert mines like Taghaza in the north. Mali sat between them and taxed the exchange, as well as trade in copper, cloth and enslaved people across the Sahara. Camel caravans linked Mali to North Africa and the Mediterranean world.
 
 ## Islam and learning
 
@@ -271,7 +271,7 @@ Mali challenges the old myth that Africa had no history before Europeans arrived
 
 ## The site
 
-Great Zimbabwe has three main areas. The **Hill Complex**, on a rocky hill, is the oldest part and was probably a royal and religious center, with walls built around giant natural boulders. The **Great Enclosure** in the valley is the most famous structure: an oval outer wall about 250 meters around, up to 11 meters high and up to 5 meters thick, made of hundreds of thousands of carefully shaped granite blocks laid in neat courses. Inside stands a solid conical tower about 10 meters tall, whose purpose is still debated; it may have symbolized a grain store, representing the ruler's generosity. Between and around these lie the **Valley Ruins**, where many ordinary people lived in daga (mud) houses.
+Great Zimbabwe has three main areas. The **Hill Complex**, on a rocky hill, is the oldest part and was probably a royal and religious center, with walls built around giant natural boulders. The **Great Enclosure** in the valley is the most famous structure: an oval outer wall about 250 meters around, up to 11 meters high and 5 to 6 meters thick at the base, made of hundreds of thousands of carefully shaped granite blocks laid in neat courses. Inside stands a solid conical tower about 9 to 10 meters tall, whose purpose is still debated; it may have symbolized a grain store, representing the ruler's generosity. Between and around these lie the **Valley Ruins**, where many ordinary people lived in daga (mud) houses.
 
 ## Wealth and trade
 
@@ -279,7 +279,7 @@ The city's rulers controlled cattle, which were a key form of wealth, and trade 
 
 ## The soapstone birds
 
-Among the most famous finds are eight carved soapstone birds on tall columns, probably representing eagles or symbolic ancestor-birds connected with royal authority. One appears on Zimbabwe's flag and coat of arms. Several were taken to South Africa and elsewhere during the colonial era; most have since been returned.
+Among the most famous finds are eight carved soapstone birds on tall columns, probably representing eagles or symbolic ancestor-birds connected with royal authority. One appears on Zimbabwe's flag and coat of arms. Several were taken to South Africa and elsewhere during the colonial era; all have since been returned, the last from Cape Town in 2026.
 
 ## A history denied
 
@@ -353,7 +353,7 @@ In 1978 electrical workers digging in central Mexico City uncovered a huge carve
 
 The Chinese term for landscape painting is shanshui, literally mountains and water. These paintings were not views of particular places so much as visions of the natural order, shaped by Daoist and Neo-Confucian ideas about humanity's small place within a vast, living cosmos. Tiny figures of travelers, scholars or fishermen appear dwarfed by towering peaks and drifting mist.
 
-The great Northern Song masterpiece is Fan Kuan's *Travelers among Mountains and Streams* (around 1000), a hanging scroll nearly two meters tall in which a massive mountain fills most of the picture, a thin waterfall falls down its side, and a mule train crawls along the bottom. The painter Guo Xi, active in the late 1000s, wrote an essay on landscape that described how a good painting should let the viewer wander through it in the imagination. His *Early Spring* (1072) uses swirling, shifting forms and mist to suggest the season awakening.
+The great Northern Song masterpiece is Fan Kuan's *Travelers among Mountains and Streams* (around 1000), a hanging scroll just over two meters tall in which a massive mountain fills most of the picture, a thin waterfall falls down its side, and a mule train crawls along the bottom. The painter Guo Xi, active in the late 1000s, wrote an essay on landscape that described how a good painting should let the viewer wander through it in the imagination. His *Early Spring* (1072) uses swirling, shifting forms and mist to suggest the season awakening.
 
 ## Ways of seeing
 
@@ -454,7 +454,7 @@ Four original copies of the 1215 charter survive: two at the British Library, on
 
 ## The myth and the meaning
 
-The barons were not democrats; they were protecting their own privileges, and most people in England were unfree serfs to whom free man did not apply. Magna Carta's power grew later as people reinterpreted it. In the 1600s the lawyer Edward Coke used it against the Stuart kings to argue that the king is under the law. American colonists cited it against Parliament, and its ideas flowed into the Fifth Amendment's guarantee of due process and the right to trial by jury. Eleanor Roosevelt described the 1948 Universal Declaration of Human Rights as a Magna Carta for all humanity.
+The barons were not democrats; they were protecting their own privileges, and perhaps half or more of the people of England were unfree villeins to whom free man did not apply. Magna Carta's power grew later as people reinterpreted it. In the 1600s the lawyer Edward Coke used it against the Stuart kings to argue that the king is under the law. American colonists cited it against Parliament, and its ideas flowed into the Fifth Amendment's guarantee of due process and the right to trial by jury. Eleanor Roosevelt described the 1948 Universal Declaration of Human Rights as a Magna Carta for all humanity.
 
 ## Why it matters
 
@@ -479,7 +479,7 @@ Magna Carta's lasting idea is simple and radical: even the ruler is bound by law
 
 ## Early life and visions
 
-Hildegard was born into a noble family in the Rhineland, the tenth child of her parents, who promised her to the church. Around the age of eight she was placed with Jutta, an anchoress (a holy woman living in an enclosed cell) attached to the monastery of Disibodenberg. Other girls joined them, and a small community of nuns formed. When Jutta died in 1136, the nuns elected Hildegard their leader.
+Hildegard was born into a noble family in the Rhineland, the tenth child of her parents, who promised her to the church. Around the age of eight she was placed with Jutta, and in 1112, at about fourteen, she was enclosed with her as an anchoress (a holy woman living in an enclosed cell) attached to the monastery of Disibodenberg. Other girls joined them, and a small community of nuns formed. When Jutta died in 1136, the nuns elected Hildegard their leader.
 
 From childhood Hildegard experienced visions, which she described as a living light she saw while fully awake, not in dreams or trances. Some modern writers, including the neurologist Oliver Sacks, have suggested her descriptions resemble migraine auras. Hildegard herself kept the visions mostly secret until 1141, when she said a divine voice commanded her to write down what she saw.
 
@@ -704,7 +704,7 @@ Aquinas argued that truth cannot contradict truth. Some things, like God's exist
 
 ## The Summa Theologiae
 
-His masterpiece, the *Summa Theologiae*, left unfinished, is a huge work organized as thousands of questions. Each article follows the method of scholasticism: state a question, list objections to his own view, cite an authority on the other side, give his answer, then reply to each objection. It models fair argument: he states opposing views at their strongest before responding.
+His masterpiece, the *Summa Theologiae*, left unfinished, is a huge work organized as hundreds of questions divided into thousands of articles. Each article follows the method of scholasticism: state a question, list objections to his own view, cite an authority on the other side, give his answer, then reply to each objection. It models fair argument: he states opposing views at their strongest before responding.
 
 ## Famous ideas
 
@@ -714,7 +714,7 @@ His masterpiece, the *Summa Theologiae*, left unfinished, is a huge work organiz
 
 ## The end
 
-In December 1273, after an experience during Mass, Aquinas stopped writing. He reportedly told his secretary that everything he had written seemed like straw compared to what he had seen. He died a few months later, in March 1274. Some of his ideas were briefly condemned in Paris in 1277, but he was canonized in 1323, and in 1879 Pope Leo XIII made his philosophy the foundation of Catholic education.`,
+In December 1273, after an experience during Mass, Aquinas stopped writing. He reportedly told his secretary that everything he had written seemed like straw compared to what he had seen. He died a few months later, in March 1274. Some of his ideas were caught up in the Paris condemnation of 1277 (revoked in 1325 insofar as it touched him), but he was canonized in 1323, and in 1879 Pope Leo XIII made his philosophy the foundation of Catholic education.`,
     keyPoints: [
       "Aquinas (c. 1225–1274), a Dominican friar, taught at the University of Paris.",
       "He integrated Aristotle's philosophy with Christian theology: truth cannot contradict truth.",
@@ -745,7 +745,7 @@ Browse by period. The medieval section is organized roughly chronologically: Ear
 
 **3. Early Medieval (c. 600–1000).** Insular manuscripts such as the Lindisfarne Gospels and the Book of Kells fill pages with interlace and spirals. The Sutton Hoo ship burial in England (early 600s) produced gold and garnet treasures. The Carolingian court revived classical forms.
 
-**4. Romanesque (c. 1000–1150).** As pilgrimage routes grew, such as the road to Santiago de Compostela, churches with round arches, thick walls and barrel vaults rose across Europe. Carved portals presented the Last Judgment to arriving pilgrims, like the famous tympanum at Autun signed by the sculptor Gislebertus. The Bayeux Tapestry, actually embroidery about 70 meters long, tells the story of the Norman Conquest of 1066.
+**4. Romanesque (c. 1000–1150).** As pilgrimage routes grew, such as the road to Santiago de Compostela, churches with round arches, thick walls and barrel vaults rose across Europe. Carved portals presented the Last Judgment to arriving pilgrims, like the famous tympanum at Autun inscribed Gislebertus hoc fecit, long read as the sculptor's signature, though some scholars think it names a patron. The Bayeux Tapestry, actually embroidery about 70 meters long, tells the story of the Norman Conquest of 1066.
 
 **5. Gothic (c. 1140–1500).** Pointed arches, ribbed vaults and flying buttresses allow soaring cathedrals filled with stained glass, such as Chartres and the Sainte-Chapelle in Paris. Sculpture becomes more natural and human. In Italy, Giotto's frescoes in the Arena (Scrovegni) Chapel in Padua (c. 1305) give figures weight and emotion, pointing toward the Renaissance.
 
@@ -821,7 +821,7 @@ The Black Death shows how disease can reshape economies, beliefs and power, and 
 
   "Boccaccio's description of the plague in Florence (Decameron, introduction)": {
     minutes: 4,
-    body: `Giovanni Boccaccio (1313–1375) lived through the plague in Florence in 1348, which may have killed half or more of the city's people, including, many scholars believe, his own father. A few years later he began the *Decameron*, a collection of 100 stories told by ten young people who flee the plague-stricken city to a country villa and pass two weeks telling tales. Before the stories begin, Boccaccio gives one of the most vivid eyewitness accounts of the Black Death ever written. The *Decameron* is long out of copyright; the passages below are our own close paraphrases of his Italian.
+    body: `Giovanni Boccaccio (1313–1375) lived through the Black Death, which struck Florence in 1348 and may have killed half or more of the city's people; his father died in 1349, probably of plague. (Scholars debate whether Boccaccio was in Florence at the worst of the 1348 outbreak.) A few years later he began the *Decameron*, a collection of 100 stories told by ten young people who flee the plague-stricken city to a country villa and pass two weeks telling tales. Before the stories begin, Boccaccio gives one of the most vivid accounts of the Black Death ever written, presented as an eyewitness's. The *Decameron* is long out of copyright; the passages below are our own close paraphrases of his Italian.
 
 ## A warning to the reader
 
@@ -849,7 +849,7 @@ Funerals lost their customs. Instead of processions with mourners and candles, b
 
 Boccaccio's description matters as history, giving us precise symptoms and social behavior. It also matters as literature: the frame story suggests that storytelling, beauty, wit and community are ways of preserving humanity in a time of collapse. His young storytellers keep order, take turns leading and choose themes, building a small civilization while the city falls apart.`,
     keyPoints: [
-      "Boccaccio witnessed the 1348 plague in Florence and described it in the Decameron's introduction.",
+      "Boccaccio described the 1348 plague in Florence in the Decameron's introduction.",
       "He records symptoms such as swellings called gavoccioli and death within about three days.",
       "People responded with isolation, reckless pleasure, herbs and flight.",
       "Family and social bonds broke down, and mass graves replaced funerals.",
@@ -955,7 +955,7 @@ Geoffrey Chaucer (c. 1343–1400) was not a professional poet. He was the son of
 
 ## The frame
 
-Chaucer began the *Canterbury Tales* around 1387 and never finished it. The General Prologue opens in April, when the spring rains have pierced the drought of March to the root and people long to go on pilgrimage. Twenty-nine pilgrims gather at the Tabard Inn in Southwark, south of London, to travel to the shrine of St Thomas Becket at Canterbury. The innkeeper, Harry Bailly, proposes a contest: each pilgrim will tell stories on the way, and the best teller wins a free supper. Chaucer planned about 120 tales but completed only 24.
+Chaucer began the *Canterbury Tales* around 1387 and never finished it. The General Prologue opens in April, when the spring rains have pierced the drought of March to the root and people long to go on pilgrimage. Twenty-nine pilgrims gather at the Tabard Inn in Southwark, south of London, to travel to the shrine of St Thomas Becket at Canterbury. The innkeeper, Harry Bailly, proposes a contest: each pilgrim will tell stories on the way, and the best teller wins a free supper. Chaucer planned about 120 tales but wrote only 24, a few of them unfinished.
 
 ## A portrait of a society
 
@@ -981,7 +981,7 @@ Chaucer gives voices to people of different classes and genders, lets them argue
     keyPoints: [
       "Harvard's Chaucer website offers free Middle English texts with translations and guides.",
       "Chaucer (c. 1343–1400) helped establish English as a language of literature.",
-      "Pilgrims traveling to Canterbury tell tales in a storytelling contest; Chaucer finished 24.",
+      "Pilgrims traveling to Canterbury tell tales in a storytelling contest; Chaucer wrote 24.",
       "The General Prologue satirizes a cross-section of medieval society.",
       "Highlights include the Wife of Bath, the Pardoner's Tale and the Miller's Tale."
     ],

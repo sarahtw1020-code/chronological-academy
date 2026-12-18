@@ -59,7 +59,7 @@ Confusingly, birds evolved from the "lizard-hipped" theropods, not the "bird-hip
 
 ## Birds are dinosaurs
 
-The most surprising part of the modern definition is that **birds are living dinosaurs**. They descend from small feathered theropods, so by the ancestry-based definition, a pigeon is as much a dinosaur as *T. rex*. Scientists therefore often say "non-avian dinosaurs" when they mean the ones that went extinct 66 million years ago. With roughly 10,000 species of birds alive today, dinosaurs are still among the most successful land vertebrates on Earth.`,
+The most surprising part of the modern definition is that **birds are living dinosaurs**. They descend from small feathered theropods, so by the ancestry-based definition, a pigeon is as much a dinosaur as *T. rex*. Scientists therefore often say "non-avian dinosaurs" when they mean the ones that went extinct 66 million years ago. With roughly 11,000 species of birds alive today, dinosaurs are still among the most successful land vertebrates on Earth.`,
   keyPoints: [
     "Richard Owen named Dinosauria ('terrible lizards') in 1842, but dinosaurs are not lizards.",
     "Dinosaurs are defined by ancestry and recognized by an upright, pillar-like leg posture and an open hip socket.",
@@ -146,7 +146,7 @@ Mayor's work challenges the assumption that pre-scientific people ignored fossil
 
 ## From friends to enemies
 
-Cope and Marsh met in Berlin in 1864 and were initially cordial, even naming species after each other. The friendship soured over a series of insults. In one famous episode, Cope reconstructed the marine reptile *Elasmosaurus* with its head on the end of its tail. Marsh (by his own later account) pointed out the error, and Cope tried to buy up every copy of the journal containing his mistake. Marsh also reportedly bribed quarry workers to send fossils to him instead of Cope. By the 1870s the two were bitter enemies.
+Cope and Marsh met in Berlin in the winter of 1863–64 and were initially cordial, even naming species after each other. The friendship soured over a series of insults. In one famous episode, Cope reconstructed the marine reptile *Elasmosaurus* with its head on the end of its tail. Marsh (by his own later account) pointed out the error, and Cope tried to buy up every copy of the journal containing his mistake. Marsh also reportedly bribed quarry workers to send fossils to him instead of Cope. By the 1870s the two were bitter enemies.
 
 ## A race across the West
 
@@ -230,7 +230,7 @@ The Jurassic is the age of the **sauropods**: long-necked, long-tailed plant-eat
 
 ## Life in the seas and skies
 
-In the oceans, ichthyosaurs and long-necked plesiosaurs hunted fish and squid-like belemnites, while ammonites, coiled shelled relatives of squid, were abundant. Their rapid evolution makes them excellent index fossils for dating rocks. In the air, pterosaurs were diverse, and around 150 million years ago the first known bird-like dinosaur, *Archaeopteryx*, appeared in what is now Germany.
+In the oceans, ichthyosaurs and long-necked plesiosaurs hunted fish and squid-like belemnites, while ammonites, coiled shelled relatives of squid, were abundant. Their rapid evolution makes them excellent index fossils for dating rocks. In the air, pterosaurs were diverse, and around 150 million years ago *Archaeopteryx*, long celebrated as the earliest known bird, appeared in what is now Germany. (Feathered, bird-like dinosaurs such as *Anchiornis* lived in China roughly 10 million years earlier.)
 
 ## Small but important
 
@@ -355,13 +355,13 @@ One surprising lesson is that many features we think of as "birdlike" evolved lo
 
 ## Survivors of the asteroid
 
-When an asteroid struck 66 million years ago, all non-avian dinosaurs died. Some birds survived, probably small, ground-dwelling, seed-eating species. From them, roughly 10,000 living bird species evolved, from hummingbirds to ostriches. The next time you see a crow or a chicken, you are looking at the dinosaurs' living legacy.`,
+When an asteroid struck 66 million years ago, all non-avian dinosaurs died. Some birds survived, probably small, ground-dwelling, seed-eating species. From them, roughly 11,000 living bird species evolved, from hummingbirds to ostriches. The next time you see a crow or a chicken, you are looking at the dinosaurs' living legacy.`,
   keyPoints: [
     "Birds evolved from small, feathered theropod dinosaurs.",
     "Huxley first proposed the link in the 1860s; John Ostrom revived it in the 1960s–70s.",
     "Evidence includes shared skeletal features, feathered dinosaur fossils, brooding and sleeping postures, and air sacs.",
     "Feathers and other bird features evolved before flight (exaptation).",
-    "Some birds survived the end-Cretaceous extinction and gave rise to ~10,000 living species."
+    "Some birds survived the end-Cretaceous extinction and gave rise to ~11,000 living species."
   ],
   questions: [
     "Which single piece of evidence do you find most convincing, and why?",
@@ -376,7 +376,7 @@ When an asteroid struck 66 million years ago, all non-avian dinosaurs died. Some
 
 ## Perfect timing
 
-In 1859 Charles Darwin published *On the Origin of Species*, arguing that species change over time through natural selection. Critics asked: where are the transitional forms? Then, in 1861, quarry workers near Solnhofen in Bavaria found a fossil feather and, soon after, a nearly complete skeleton with feathered wings. The skeleton was bought by the Natural History Museum in London, where Richard Owen described it. Today it is known as the London specimen. Around a dozen skeletons have since been found, including the beautiful Berlin specimen discovered in the 1870s.
+In 1859 Charles Darwin published *On the Origin of Species*, arguing that species change over time through natural selection. Critics asked: where are the transitional forms? Then, in 1861, quarry workers near Solnhofen in Bavaria found a fossil feather and, soon after, a nearly complete skeleton with feathered wings. The skeleton was bought by the Natural History Museum in London, where Richard Owen described it. Today it is known as the London specimen. About 14 skeletons have since been found, including the beautiful Berlin specimen discovered in the 1870s and the pigeon-sized "Chicago Archaeopteryx," described in 2025.
 
 ## A mosaic animal
 
@@ -508,7 +508,7 @@ The excavation soon became a court case. The FBI seized the fossil in 1992, and 
 
 ## What Sue tells us
 
-Sue is about 12.3 meters long and stood about 4 meters at the hip. Studies of her bone growth rings show she was about 28 or 29 years old at death and grew rapidly as a teenager, gaining perhaps 2 kilograms per day during her growth spurt. Her skeleton shows many injuries and illnesses: healed broken ribs, a damaged shoulder, arthritis, and holes in her lower jaw. Those holes were once thought to be bite marks, but scientists now think they were caused by a parasitic infection similar to one found in modern birds.
+Sue is about 12.3 meters long and stood about 4 meters at the hip. Studies of her bone growth rings show she was about 28 years old at death (some later estimates suggest up to about 33) and grew rapidly as a teenager, gaining perhaps 2 kilograms per day during her growth spurt. Her skeleton shows many injuries and illnesses: healed broken ribs, a damaged shoulder, arthritis, and holes in her lower jaw. Those holes were once thought to be bite marks, but scientists now think they were caused by a parasitic infection similar to one found in modern birds.
 
 Despite the name, nobody knows whether Sue was female; there is no reliable way to tell the sex from her skeleton.
 
@@ -629,11 +629,11 @@ In a scientific paper published in 2019 (in the *Proceedings of the National Aca
 - The surge buried fish, many with spherules lodged in their gills, suggesting they were alive and breathing as the debris fell.
 - The site captured a snapshot of the impact's immediate effects.
 
-Later studies of the fish fossils suggested the impact occurred in the Northern Hemisphere spring.
+Later studies of the fish fossils, including an independent 2022 study led by Melanie During, suggested the impact occurred in the Northern Hemisphere spring.
 
 ## Excitement and controversy
 
-The article described remarkable finds, including a possible dinosaur leg with skin and a turtle impaled by a stick, some of which had not yet been described in peer-reviewed literature. Several paleontologists criticized the publicity for getting ahead of the scientific evidence and raised questions about some of DePalma's research practices. A 2022 BBC documentary, *Dinosaurs: The Final Day*, narrated by David Attenborough, showed more fossils from Tanis.
+The article described remarkable finds, including a possible dinosaur leg with skin and a turtle impaled by a stick, some of which had not yet been described in peer-reviewed literature. Several paleontologists criticized the publicity for getting ahead of the scientific evidence and raised questions about some of DePalma's research practices. In 2022 During and a colleague accused DePalma of fabricating data in his own 2021 paper on the impact season; a University of Manchester inquiry found no fabrication but judged his handling of the data to be research misconduct, and the journal flagged the paper's reliability as in question. A 2022 BBC documentary, *Dinosaurs: The Final Day*, presented by David Attenborough, showed more fossils from Tanis.
 
 ## Why it matters
 
@@ -662,7 +662,7 @@ The article reminds us that the extinction was not abstract. It happened to real
 
 ## The target
 
-DART targeted a pair of asteroids. The larger one, **Didymos**, is about 780 meters across. Orbiting it is a smaller moonlet, **Dimorphos**, about 160 meters wide, which circled Didymos about once every 11 hours and 55 minutes. Neither posed any threat to Earth. Choosing a binary system was clever: rather than trying to measure a change in an asteroid's orbit around the Sun, which would be tiny and hard to detect, scientists could measure a change in Dimorphos's orbit around Didymos, which telescopes on Earth could observe.
+DART targeted a pair of asteroids. The larger one, **Didymos**, is roughly 750 meters across (estimates range from about 730 to 800 meters). Orbiting it is a smaller moonlet, **Dimorphos**, about 150 meters wide, which circled Didymos about once every 11 hours and 55 minutes. Neither posed any threat to Earth. Choosing a binary system was clever: rather than trying to measure a change in an asteroid's orbit around the Sun, which would be tiny and hard to detect, scientists could measure a change in Dimorphos's orbit around Didymos, which telescopes on Earth could observe.
 
 ## The impact
 
@@ -670,11 +670,11 @@ DART launched in November 2021 on a SpaceX Falcon 9 rocket. On September 26, 202
 
 ## The result
 
-NASA had hoped to shorten Dimorphos's orbit by at least 73 seconds. Observations showed it shortened by about **32 minutes**, far more than expected. Much of the extra push came from the large amount of rock blasted off the surface, which acted like a rocket thrust. Scientists call this extra boost the momentum enhancement factor.
+NASA had hoped to shorten Dimorphos's orbit by at least 73 seconds. Observations showed it shortened by about **33 minutes**, far more than expected. Much of the extra push came from the large amount of rock blasted off the surface, which acted like a rocket thrust. Scientists call this extra boost the momentum enhancement factor.
 
 ## Why it matters
 
-The test showed that a "kinetic impactor," simply hitting an asteroid with a spacecraft, can change its path, given enough warning. For a dangerous asteroid, a small nudge years or decades in advance could mean the difference between a hit and a miss. The European Space Agency's **Hera** mission, launched in 2024, will arrive at the asteroids around 2026 to study the crater and measure Dimorphos's mass.
+The test showed that a "kinetic impactor," simply hitting an asteroid with a spacecraft, can change its path, given enough warning. For a dangerous asteroid, a small nudge years or decades in advance could mean the difference between a hit and a miss. The European Space Agency's **Hera** mission, launched in 2024, reached the asteroids in November 2026; its first images revealed a stadium-sized crater, and it is now studying the system in detail and measuring Dimorphos's mass.
 
 ## Watching the skies
 
@@ -684,7 +684,7 @@ The asteroid that ended the Cretaceous was a catastrophe no one could prevent. D
   keyPoints: [
     "DART was NASA's first test of deflecting an asteroid by deliberately crashing into it.",
     "It hit Dimorphos, a moonlet of Didymos, on September 26, 2022.",
-    "The orbit of Dimorphos shortened by about 32 minutes, far more than the 73-second goal.",
+    "The orbit of Dimorphos shortened by about 33 minutes, far more than the 73-second goal.",
     "Ejected debris amplified the push, increasing the effect.",
     "Early detection of near-Earth objects is essential for planetary defense."
   ],

@@ -73,7 +73,7 @@ Between roughly one second and a few minutes after the Big Bang, the universe wa
 
 ## Recombination and the first light
 
-For the next 380,000 years the universe was a glowing, opaque fog of charged particles. Light couldn't travel far before bouncing off a free electron. When the temperature dropped to about 3,000 degrees, electrons combined with nuclei to form neutral atoms, an event called **recombination**. Suddenly light could stream freely. That light, stretched by expansion into microwaves, is the **cosmic microwave background** we detect today.
+For the next 380,000 years the universe was a glowing, opaque fog of charged particles. Light couldn't travel far before bouncing off a free electron. When the temperature dropped to about 3,000 kelvin, electrons combined with nuclei to form neutral atoms, an event called **recombination**. Suddenly light could stream freely. That light, stretched by expansion into microwaves, is the **cosmic microwave background** we detect today.
 
 ## The dark ages and cosmic dawn
 
@@ -160,7 +160,7 @@ For hundreds of thousands of years the universe is a hot plasma of nuclei, elect
 
 ## 3. First light (380,000 years)
 
-When the universe cools to about 3,000 °C, electrons join nuclei to form neutral atoms. Light is released and travels freely for the first time. That light is still arriving, stretched into microwaves: the **cosmic microwave background**, a baby picture of the universe.
+When the universe cools to about 3,000 K (roughly 2,700 °C), electrons join nuclei to form neutral atoms. Light is released and travels freely for the first time. That light is still arriving, stretched into microwaves: the **cosmic microwave background**, a baby picture of the universe.
 
 ## 4. The dark ages (380,000 to ~100 million years)
 
@@ -323,7 +323,7 @@ Physicists have long suspected that the forces are different faces of one underl
 
 ## What it is
 
-The **cosmic microwave background (CMB)** is radiation left over from about 380,000 years after the Big Bang. Before that, the universe was filled with a hot plasma in which light constantly scattered off free electrons, like headlights in fog. When the universe cooled to around 3,000 °C, electrons bound to nuclei to form neutral atoms, and light was free to travel. That moment is called **recombination**, and the light released then has been travelling ever since.
+The **cosmic microwave background (CMB)** is radiation left over from about 380,000 years after the Big Bang. Before that, the universe was filled with a hot plasma in which light constantly scattered off free electrons, like headlights in fog. When the universe cooled to around 3,000 K (roughly 2,700 °C), electrons bound to nuclei to form neutral atoms, and light was free to travel. That moment is called **recombination**, and the light released then has been travelling ever since.
 
 As the universe expanded, that light's wavelength stretched by a factor of about 1,100, shifting it from visible and infrared light into microwaves. Today the CMB has a temperature of just **2.725 kelvin**, under three degrees above absolute zero. A small part of the "snow" on old analog TVs was this ancient light.
 
@@ -373,7 +373,7 @@ The story begins with the tiny density ripples left by inflation, visible in the
 
 ## Bottom-up growth
 
-Galaxies grew **hierarchically**: small ones formed first and merged to build larger ones. The earliest galaxies were small, irregular and furiously forming stars. The James Webb Space Telescope has found surprisingly bright, mature-looking galaxies only 300 to 400 million years after the Big Bang, which is forcing astronomers to rethink how fast the first galaxies could grow.
+Galaxies grew **hierarchically**: small ones formed first and merged to build larger ones. The earliest galaxies were small, irregular and furiously forming stars. The James Webb Space Telescope has found surprisingly bright, mature-looking galaxies within roughly 300 million years of the Big Bang (the record holder, MoM-z14, is seen about 280 million years after it), which is forcing astronomers to rethink how fast the first galaxies could grow.
 
 ## Cosmic noon
 
@@ -426,7 +426,7 @@ Individual stars almost always slip past one another unharmed. But the **gas clo
 
 ## Milkomeda
 
-The Andromeda Galaxy, 2.5 million light-years away, is approaching the Milky Way at about 110 kilometers per second. For decades astronomers expected a head-on merger in about 4 to 5 billion years. Recent studies using Hubble and Gaia data suggest the odds of a merger within the next 10 billion years are closer to a coin flip. If it happens, the two spirals will likely become one large elliptical galaxy, sometimes nicknamed "Milkomeda." The Sun and Earth would almost certainly survive, simply moved to a new orbit, and the night sky would be spectacular.
+The Andromeda Galaxy, 2.5 million light-years away, is approaching the Milky Way at about 110 kilometers per second. For decades astronomers expected a head-on merger in about 4 to 5 billion years. A 2025 study using Hubble and Gaia data put the odds of a merger within the next 10 billion years closer to a coin flip, though follow-up studies disagree on the exact figure. If it happens, the two spirals will likely become one large elliptical galaxy, sometimes nicknamed "Milkomeda." The Sun and Earth would almost certainly survive, simply moved to a new orbit, and the night sky would be spectacular.
 
 ## Why mergers matter
 
@@ -435,7 +435,7 @@ Mergers are a main engine of galaxy evolution. They build big galaxies from smal
       "Galaxies collide often, but stars inside them almost never hit each other.",
       "Collisions create tidal tails, compress gas into starbursts, and can feed central black holes.",
       "Minor mergers add small galaxies to big ones; major mergers usually produce ellipticals.",
-      "Andromeda and the Milky Way may merge in several billion years; recent estimates put the chance near 50%."
+      "Andromeda and the Milky Way may merge in several billion years; a 2025 estimate put the chance near 50%, though the figure is still debated."
     ],
     questions: [
       "Why do galaxy collisions trigger star formation even though stars rarely collide?",
@@ -645,15 +645,15 @@ Scientists also hunt indirectly, looking for gamma rays from dark matter particl
 - **Quintessence.** A dynamic energy field that changes over time.
 - **Modified gravity.** Perhaps Einstein's theory needs adjusting on the largest scales.
 
-Intriguingly, recent results from the Dark Energy Spectroscopic Instrument (DESI), which has mapped tens of millions of galaxies, hint that dark energy may be weakening over time. If confirmed, that would rule out a simple cosmological constant and change predictions for the universe's fate.
+Intriguingly, recent results from the Dark Energy Spectroscopic Instrument (DESI), which completed its planned five-year map of more than 47 million galaxies and quasars in 2026, hint that dark energy may be weakening over time. The hint (around 3 sigma) is still short of a discovery, and some 2026 analyses fit a constant dark energy well. If confirmed, that would rule out a simple cosmological constant and change predictions for the universe's fate.
 
 ## The missions
 
 A new generation of surveys is designed to answer these questions by mapping how matter is distributed and how expansion has changed over cosmic history:
 
 - ESA's **Euclid** space telescope (launched 2023) is mapping billions of galaxies.
-- The **Vera C. Rubin Observatory** in Chile, named for the dark matter pioneer, is beginning a ten-year survey of the whole southern sky.
-- NASA's **Nancy Grace Roman Space Telescope** will survey huge areas in infrared.
+- The **Vera C. Rubin Observatory** in Chile, named for the dark matter pioneer, began its ten-year survey of the whole southern sky in June 2026.
+- NASA's **Nancy Grace Roman Space Telescope**, launched in August 2026, will survey huge areas in infrared.
 
 They measure two things: the expansion history, using supernovae and galaxy clustering, and the growth of structure, using weak gravitational lensing. Dark energy and modified gravity predict different combinations of the two.
 
@@ -736,7 +736,7 @@ Most stars, about 90%, are on the main sequence, steadily fusing hydrogen into h
 
 ## Red dwarfs
 
-Small M-type stars, from about 8% to half the Sun's mass, make up roughly three-quarters of all stars in the Milky Way, yet not one is visible to the naked eye. They burn so slowly they may live for trillions of years. Our nearest stellar neighbor, **Proxima Centauri**, 4.24 light-years away, is a red dwarf with at least one Earth-sized planet. Red dwarfs are often prone to violent flares, a challenge for any life on their planets.
+Small M-type stars, from about 8% to half the Sun's mass, make up roughly three-quarters of all stars in the Milky Way, yet not one is visible to the naked eye. They burn so slowly they may live for trillions of years. Our nearest stellar neighbor, **Proxima Centauri**, 4.24 light-years away, is a red dwarf with at least one roughly Earth-mass planet. Red dwarfs are often prone to violent flares, a challenge for any life on their planets.
 
 ## Giants and supergiants
 
@@ -767,7 +767,7 @@ When stars exhaust core hydrogen, they swell. **Red giants** are former Sun-like
 
   "Multiple Star Systems": {
     minutes: 4,
-    body: `Our Sun is a loner, but that makes it unusual. Roughly half of Sun-like stars have at least one stellar companion, and among the most massive stars, most do. A night sky with two or more suns is the norm across much of the galaxy.
+    body: `Our Sun is a loner, but many stars are not. Roughly half of Sun-like stars have at least one stellar companion, and among the most massive stars, most do. A night sky with two or more suns is the norm across much of the galaxy.
 
 ## Binary stars
 
@@ -793,7 +793,7 @@ Pairs of neutron stars or black holes can spiral together and merge, shaking spa
 
 Planets can exist in binary systems, either orbiting one star or circling both. In 2011 NASA's Kepler mission found **Kepler-16b**, a Saturn-sized planet orbiting two stars, a real-life version of Luke Skywalker's home Tatooine. Dozens of such "circumbinary" planets are now known.`,
     keyPoints: [
-      "About half of Sun-like stars have companions; the Sun is unusual in being single.",
+      "About half of Sun-like stars have companions; the single Sun is common but far from universal.",
       "Binaries are detected visually, spectroscopically, or by eclipses (e.g. Algol).",
       "Binary orbits let astronomers measure stellar masses.",
       "Mass transfer can cause novae and Type Ia supernovae; merging neutron stars make gravitational waves and heavy elements.",
@@ -933,7 +933,7 @@ By plotting a cluster's stars on a Hertzsprung–Russell diagram, astronomers ca
 
   "Star Formation": {
     minutes: 4,
-    body: `Stars are still being born today: the Milky Way makes, on average, a few new Suns' worth of stars each year. Thanks to infrared and radio telescopes, which can peer inside dusty clouds, astronomers can now watch the process at every stage.
+    body: `Stars are still being born today: the Milky Way makes, on average, one to two Suns' worth of new stars each year. Thanks to infrared and radio telescopes, which can peer inside dusty clouds, astronomers can now watch the process at every stage.
 
 ## The nurseries
 
@@ -984,7 +984,7 @@ Many feeding black holes shoot narrow jets of particles from their poles at near
 
 ## The accretion disk
 
-Gas and dust spiraling toward the black hole form a flat, rotating **accretion disk**. Friction and compression heat it to millions of degrees, making it glow, mostly in X-rays near the center. The disk is what we actually see; the bright ring in the Event Horizon Telescope images is light from this hot material, bent by gravity.
+Gas and dust spiraling toward the black hole form a flat, rotating **accretion disk**. Friction and compression heat it to millions of degrees, making it glow, in ultraviolet and X-rays near the center. The disk is what we actually see; the bright ring in the Event Horizon Telescope images is light from this hot material, bent by gravity.
 
 ## The innermost stable orbit
 
@@ -996,7 +996,7 @@ At about 1.5 times the event horizon radius (for a non-spinning hole), gravity i
 
 ## The event horizon
 
-The **event horizon** is the point of no return. Inside it, escaping would require going faster than light. It is not a physical surface; someone falling through a large black hole's horizon would notice nothing special at that moment. Its radius, the **Schwarzschild radius**, is about 3 kilometers for each solar mass. Squeeze Earth into a black hole and it would be under 1 centimeter across.
+The **event horizon** is the point of no return. Inside it, escaping would require going faster than light. It is not a physical surface; someone falling through a large black hole's horizon would notice nothing special at that moment. Its radius, the **Schwarzschild radius**, is about 3 kilometers for each solar mass. Squeeze Earth into a black hole and its horizon would be under 2 centimeters across (a radius of about 9 millimeters).
 
 Strange things happen near the horizon. To a distant observer, a clock falling toward it seems to slow down and its light grows redder, appearing to freeze at the edge. This is **time dilation**, predicted by general relativity.
 
@@ -1048,7 +1048,7 @@ A common mnemonic: "My Very Educated Mother Just Served Us Nachos" for **Mercury
 
 ## Scale
 
-Distances in the solar system are enormous. Astronomers use the **astronomical unit (AU)**, the average Earth–Sun distance of about 150 million kilometers. Jupiter is about 5 AU from the Sun, Neptune about 30 AU. Light from the Sun takes 8 minutes to reach Earth and over 4 hours to reach Neptune. If the Sun were a front door, Earth would be a peppercorn about 26 meters away, and Neptune a peanut more than three-quarters of a kilometer away. Building a scale model quickly shows how empty space really is.
+Distances in the solar system are enormous. Astronomers use the **astronomical unit (AU)**, the average Earth–Sun distance of about 150 million kilometers. Jupiter is about 5 AU from the Sun, Neptune about 30 AU. Light from the Sun takes 8 minutes to reach Earth and over 4 hours to reach Neptune. If the Sun were a ball about 20 centimeters wide, Earth would be a peppercorn about 22 meters away, and Neptune a peanut about 700 meters away. Building a scale model quickly shows how empty space really is.
 
 ## Planet or not?
 
@@ -1077,7 +1077,7 @@ Every planet has been visited by spacecraft: Mariner and MESSENGER to Mercury; V
 
   "Exoplanets: Overview, Facts, Types, Stars": {
     minutes: 9,
-    body: `An **exoplanet** is any planet beyond our solar system. Most orbit other stars, but some, called rogue planets, drift through the galaxy with no star at all. As of 2025 NASA's count of confirmed exoplanets passed **6,000**, with thousands more candidates awaiting confirmation. Statistically, there are likely more planets in the Milky Way than stars.
+    body: `An **exoplanet** is any planet beyond our solar system. Most orbit other stars, but some, called rogue planets, drift through the galaxy with no star at all. In 2025 NASA's count of confirmed exoplanets passed **6,000** (it stood near 6,500 by late 2026), with thousands more candidates awaiting confirmation. Statistically, there are likely more planets in the Milky Way than stars.
 
 ## Overview: how we find them
 
@@ -1157,7 +1157,7 @@ The Sun's magnetic field drives an **11-year cycle** of activity, with dark **su
 
 The smallest planet and closest to the Sun. Mercury whips around the Sun in just **88 days** but rotates slowly, so one solar day (sunrise to sunrise) lasts 176 Earth days. With almost no atmosphere to trap heat, its surface swings from about 430 °C in daytime to −180 °C at night. Despite the heat, permanently shadowed craters near its poles appear to hold water ice.
 
-Mercury is unusually dense, with an iron core making up most of its interior, perhaps because a giant impact stripped away much of its rocky mantle. NASA's MESSENGER orbited it from 2011 to 2015, and the European–Japanese **BepiColombo** mission is due to enter orbit in late 2026.
+Mercury is unusually dense, with an iron core making up most of its interior, perhaps because a giant impact stripped away much of its rocky mantle. NASA's MESSENGER orbited it from 2011 to 2015, and the European–Japanese **BepiColombo** mission entered orbit in November 2026, with full science operations due to begin in 2027.
 
 ## Venus
 
@@ -1177,13 +1177,13 @@ Earth's Moon most likely formed about 4.5 billion years ago when a Mars-sized bo
 
 The dark patches we see, the **maria** (Latin for "seas"), are ancient lava plains; the bright highlands are older, heavily cratered crust. The Moon's crust is thicker on the far side than the near side, one of several puzzles about its formation. Its gravity raises Earth's tides and helps stabilize Earth's tilt, keeping our climate relatively steady.
 
-Twelve astronauts walked on the Moon during the Apollo program (1969–1972), bringing back 382 kilograms of samples. NASA's **Artemis** program aims to return humans, including the first woman and first person of color, to the lunar surface, targeting the south pole, where shadowed craters hold water ice.
+Twelve astronauts walked on the Moon during the Apollo program (1969–1972), bringing back 382 kilograms of samples. NASA's **Artemis** program aims to return humans to the lunar surface, targeting the south pole, where shadowed craters hold water ice. Artemis II flew four astronauts around the Moon in April 2026, and the first landing is currently planned for Artemis IV in 2028.
 
 ## Mars
 
 The red planet gets its color from iron oxide (rust) in its dust. Mars is about half Earth's width, with a thin carbon dioxide atmosphere and an average temperature around −60 °C. It has two small, potato-shaped moons, **Phobos** and **Deimos**, possibly captured asteroids.
 
-Mars has spectacular geology: **Olympus Mons**, the largest volcano in the solar system, nearly three times as tall as Mount Everest, and **Valles Marineris**, a canyon system as long as the United States is wide.
+Mars has spectacular geology: **Olympus Mons**, the largest volcano in the solar system, about two and a half times as tall as Mount Everest, and **Valles Marineris**, a canyon system as long as the United States is wide.
 
 Most excitingly, ancient Mars was wetter. Orbiters and rovers have found dried riverbeds, lake deposits, and minerals that form only in water. Today water exists mostly as ice at the poles and underground. NASA's **Perseverance** rover, exploring Jezero Crater (an ancient lake) since 2021, is collecting rock samples that may hold signs of past microbial life. Scientists don't expect anything to be thriving on the surface now, but the search for ancient life, and plans for eventual human visits, make Mars the most explored planet beyond Earth.`,
     keyPoints: [
@@ -1212,19 +1212,19 @@ Jupiter is the largest planet, more than twice as massive as all the other plane
 
 Jupiter spins faster than any other planet, a day lasting under 10 hours, which stretches its clouds into colorful bands. The **Great Red Spot** is a storm wider than Earth that has raged for at least 190 years, though it has been shrinking.
 
-Jupiter has around 95 known moons. The four large **Galilean moons**, discovered by Galileo in 1610, are worlds in their own right:
+Jupiter has more than 100 known moons, a count that keeps rising. The four large **Galilean moons**, discovered by Galileo in 1610, are worlds in their own right:
 - **Io**, the most volcanically active body in the solar system, heated by Jupiter's tides.
 - **Europa**, with an ice shell over a global saltwater ocean, one of the best places to look for life. NASA's **Europa Clipper**, launched in 2024, arrives in 2030.
 - **Ganymede**, the largest moon in the solar system, bigger than Mercury, with its own magnetic field.
 - **Callisto**, ancient and heavily cratered.
 
-NASA's Juno spacecraft has orbited Jupiter since 2016.
+NASA's Juno spacecraft has been studying Jupiter from orbit since 2016, far outlasting its original plan.
 
 ## Saturn
 
 Saturn is famous for its rings, made of countless pieces of water ice and rock ranging from dust to house-sized chunks. Though about 280,000 kilometers across, the main rings are typically only about 10 meters thick. Saturn is the least dense planet; it would float in a large enough bathtub.
 
-Saturn has the most known moons of any planet, more than 270 after a batch of discoveries announced in 2025. Two stand out:
+Saturn has the most known moons of any planet, more than 290 after batches of discoveries announced in 2025 and 2026. Two stand out:
 - **Titan**, larger than Mercury, has a thick nitrogen atmosphere and lakes and seas of liquid methane and ethane, the only other world with stable surface liquids. NASA's **Dragonfly** rotorcraft is scheduled to launch in 2028 to explore it.
 - **Enceladus**, a small icy moon that sprays geysers of water from a hidden ocean out of cracks near its south pole.
 
@@ -1255,7 +1255,7 @@ The other recognized dwarf planets:
 Many more objects in the outer solar system, such as Gonggong, Quaoar and Sedna, may also qualify. Some astronomers have proposed that an undiscovered "Planet Nine" may lurk far beyond Neptune, based on the clustered orbits of distant objects. It remains unconfirmed.`,
     keyPoints: [
       "Jupiter: largest planet, Great Red Spot, Galilean moons including ocean world Europa.",
-      "Saturn: icy rings only ~10 m thick, lowest density, 270+ moons; Titan has methane seas and Enceladus has geysers.",
+      "Saturn: icy rings only ~10 m thick, lowest density, 290+ moons; Titan has methane seas and Enceladus has geysers.",
       "Uranus: ice giant tilted ~98°, discovered 1781; visited only by Voyager 2.",
       "Neptune: found by mathematics in 1846, fastest winds; Triton orbits backward.",
       "Pluto (New Horizons, 2015), Ceres, Eris, Haumea and Makemake are the recognized dwarf planets."
@@ -1276,7 +1276,7 @@ Many more objects in the outer solar system, such as Gonggong, Quaoar and Sedna,
 
 Asteroids are rocky or metallic bodies orbiting the Sun, ranging from pebbles to Ceres, which is about 940 kilometers across. Most orbit in the **main asteroid belt** between Mars and Jupiter. Despite movie depictions, the belt is mostly empty space; spacecraft fly through it easily. All its asteroids combined have less mass than our Moon, and Ceres alone holds about a quarter to a third of it.
 
-Jupiter's powerful gravity likely kept these fragments from ever forming a planet. Jupiter also shares its orbit with thousands of **Trojan asteroids**, gathered in two swarms ahead of and behind the planet. NASA's **Lucy** mission is on its way to visit them.
+Jupiter's powerful gravity likely kept these fragments from ever forming a planet. Jupiter also shares its orbit with thousands of **Trojan asteroids**, gathered in two swarms ahead of and behind the planet. NASA's **Lucy** mission reached the Trojan region in 2026 and makes its first Trojan flyby in 2027.
 
 Some asteroids, **near-Earth objects**, have orbits that bring them close to our planet. NASA and other agencies track them carefully. In 2022 the **DART** mission deliberately crashed a spacecraft into the small asteroid Dimorphos and successfully changed its orbit, the first test of planetary defense. Sample-return missions have brought asteroid material to Earth: Japan's Hayabusa2 from Ryugu, and NASA's OSIRIS-REx from Bennu in 2023, whose samples contain water-bearing minerals and organic molecules, including amino acids.
 

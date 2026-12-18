@@ -4,7 +4,7 @@
 COURSES.push({
   id: "paleozoic", n: 3,
   title: "Paleozoic", subtitle: "Early Life",
-  span: "541 – 252 million years ago",
+  span: "539 – 252 million years ago",
   disciplines: "Paleontology • Evolutionary Biology • Ecology • Geology",
   question: "Why did complex bodies, eyes and brains appear, and how did life conquer the land?",
   overview: "In the Cambrian Explosion most animal body plans appear within about 20 million years: eyes, shells, legs and predators. Fish evolve, then jaws. Plants, then insects, then four-limbed vertebrates move onto land. Vast Carboniferous forests make the coal that later powers the Industrial Revolution, and giant insects fill the oxygen-rich air. The era ends with the Permian–Triassic extinction, the worst in Earth's history.",
@@ -55,7 +55,7 @@ COURSES.push({
     },
     {
       n: "2", title: "The Cambrian Explosion",
-      focus: "Cambrian Period (541–485 million years ago): the sudden rise of animal body plans",
+      focus: "Cambrian Period (539–487 million years ago): the sudden rise of animal body plans",
       lessons: [
         L("The Cambrian Explosion", "Paleontology", ["nb","kn"], "Most animal phyla appear in about 20 million years. Possible triggers: rising oxygen, predation, genetic toolkits (Hox genes)."),
         L("The Burgess Shale", "Paleontology", ["kn","ab"], "Charles Walcott's 1909 discovery in British Columbia, and its bizarre creatures: Anomalocaris, Opabinia, Hallucigenia, Pikaia."),
@@ -86,7 +86,7 @@ COURSES.push({
     },
     {
       n: "3", title: "Oceans of Fish & the First Land Plants",
-      focus: "Ordovician (485–444 mya) and Silurian (444–419 mya): first fish, reefs, and plants on land",
+      focus: "Ordovician (487–443 mya) and Silurian (443–420 mya): first fish, reefs, and plants on land",
       lessons: [
         L("The first fish & the invention of jaws", "Biology", ["nb"], "Jawless fish of the Ordovician, armored placoderms, and jaws evolving from gill arches."),
         L("The Ordovician radiation & extinction", "Earth Science", ["nb","mm"], "A burst of marine diversity, then the first of the 'Big Five' mass extinctions (~445 mya), linked to glaciation."),
@@ -116,7 +116,7 @@ COURSES.push({
     },
     {
       n: "4", title: "From Water to Land",
-      focus: "Devonian Period (419–359 mya): the 'Age of Fish' and the first amphibians",
+      focus: "Devonian Period (420–359 mya): the 'Age of Fish' and the first amphibians",
       lessons: [
         L("The Age of Fish", "Paleontology", ["nb"], "Dunkleosteus, the first sharks, and lobe-finned fish."),
         L("Tiktaalik & the first tetrapods", "Evolutionary Biology", ["kn","nb"], "Neil Shubin's prediction-driven 2004 discovery in Arctic Canada (~375 mya): a fish with a neck and wrists."),
@@ -241,7 +241,7 @@ COURSES.push({
     concepts: [
       C("Natural Selection", "Individuals with traits better suited to their environment survive and reproduce more, so those traits spread."),
       C("Common Descent", "All living things share ancestors; the tree of life."),
-      C("Cambrian Explosion", "Rapid diversification of animal life beginning ~541 million years ago."),
+      C("Cambrian Explosion", "Rapid diversification of animal life beginning ~539 million years ago."),
       C("Fossilization", "Rare process preserving remains or traces, usually in sedimentary rock."),
       C("Law of Superposition", "In undisturbed rock, lower layers are older."),
       C("Transitional Fossil", "A fossil showing traits of both an ancestral and descendant group (e.g. Tiktaalik)."),
@@ -254,14 +254,14 @@ COURSES.push({
       C("Permian–Triassic Extinction", "~252 mya; the largest extinction in Earth's history, linked to Siberian Traps volcanism.")
     ],
     timeline: [
-      T("541–252 million years ago", "Paleozoic Era: life rapidly diversifies"),
-      T("541–485 million years ago", "Cambrian Period"),
-      T("541 million years ago", "Cambrian Explosion: rapid diversification of animal life"),
+      T("539–252 million years ago", "Paleozoic Era: life rapidly diversifies"),
+      T("539–487 million years ago", "Cambrian Period"),
+      T("539 million years ago", "Cambrian Explosion: rapid diversification of animal life"),
       T("~508 million years ago", "Burgess Shale animals preserved"),
-      T("485–444 million years ago", "Ordovician Period: first fish"),
+      T("487–443 million years ago", "Ordovician Period: first fish"),
       T("~445 million years ago", "Ordovician–Silurian extinction"),
-      T("444–419 million years ago", "Silurian Period: first plants on land; jawed fish"),
-      T("419–359 million years ago", "Devonian Period: 'Age of Fish'; first amphibians; first forests"),
+      T("443–420 million years ago", "Silurian Period: first plants on land; jawed fish"),
+      T("420–359 million years ago", "Devonian Period: 'Age of Fish'; first amphibians; first forests"),
       T("~375 million years ago", "Tiktaalik"),
       T("~372 million years ago", "Late Devonian extinction"),
       T("359–299 million years ago", "Carboniferous Period: vast forests; giant insects; first reptiles and the amniotic egg"),
@@ -279,12 +279,12 @@ COURSES.push({
       P("Jenny Clack", "Leading researcher on the earliest tetrapods (Acanthostega).")
     ],
     vocab: [
-      C("Paleozoic", "'Ancient life' era, 541–252 million years ago."),
+      C("Paleozoic", "'Ancient life' era, 539–252 million years ago."),
       C("Period", "Subdivision of a geologic era."),
-      C("Cambrian", "First Paleozoic period, 541–485 mya."),
-      C("Ordovician", "485–444 mya; first fish and a marine radiation."),
-      C("Silurian", "444–419 mya; plants on land, jawed fish."),
-      C("Devonian", "419–359 mya; the Age of Fish."),
+      C("Cambrian", "First Paleozoic period, 539–487 mya."),
+      C("Ordovician", "487–443 mya; first fish and a marine radiation."),
+      C("Silurian", "443–420 mya; plants on land, jawed fish."),
+      C("Devonian", "420–359 mya; the Age of Fish."),
       C("Carboniferous", "359–299 mya; coal forests."),
       C("Permian", "299–252 mya; Pangaea and the Great Dying."),
       C("Evolution", "Change in inherited traits of populations over generations."),

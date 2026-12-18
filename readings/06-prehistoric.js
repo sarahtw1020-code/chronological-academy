@@ -11,7 +11,7 @@ addReadings("prehistoric", {
 
 Archaeologists usually split the Paleolithic into three parts, each defined mainly by changes in stone toolmaking.
 
-- **Lower Paleolithic (about 3.3 million – 300,000 years ago).** Simple flaked cobbles (the Oldowan industry) and later the teardrop-shaped Acheulean hand axe, made by Homo erectus and its relatives. Homo erectus was the first hominin to leave Africa, reaching Georgia, China and Java. Controlled use of fire probably begins somewhere in this span.
+- **Lower Paleolithic (about 3.3 million – 300,000 years ago).** Simple flaked cobbles (the Oldowan industry) and later the teardrop-shaped Acheulean hand axe, made by Homo erectus and its relatives. Homo erectus (or a close relative) is generally thought to be the first hominin to leave Africa, reaching Georgia, China and Java; stone tools at Shangchen, China, suggest hominins were in Asia by about 2.1 million years ago. Controlled use of fire probably begins somewhere in this span.
 - **Middle Paleolithic (about 300,000 – 50,000 years ago).** The prepared-core "Levallois" technique lets toolmakers shape a stone before striking off a flake of planned size. This is the world of the Neanderthals in Europe and western Asia and of early Homo sapiens in Africa.
 - **Upper Paleolithic (about 50,000 – 12,000 years ago).** Long thin stone blades, bone and antler tools, needles with eyes, spear-throwers, beads, carved figurines, musical flutes and the great painted caves. In Africa many of these behaviors appear earlier and more gradually, which is why some scholars prefer the term Middle Stone Age and Later Stone Age there.
 
@@ -50,7 +50,7 @@ The Paleolithic built the human body and mind: our appetite for sugar and fat, o
 
 ## The oldest tools
 
-For decades the oldest known tools were the Oldowan artifacts from Olduvai Gorge in Tanzania, dated to about 2.6 million years ago. In 2015 researchers announced even older tools from Lomekwi in Kenya, about 3.3 million years old, which predate the earliest known members of our genus Homo. That suggests toolmaking may have started with australopiths or other early hominins, not only with Homo.
+For decades the oldest known tools were Oldowan artifacts (named after Olduvai Gorge in Tanzania), with the earliest securely dated examples from Gona, Ethiopia, about 2.6 million years ago; in 2023 Oldowan tools from Nyayanga, Kenya, were dated to roughly 2.6 to 3 million years ago. In 2015 researchers announced even older tools from Lomekwi in Kenya, about 3.3 million years old, which predate the earliest known members of our genus Homo. That suggests toolmaking may have started with australopiths or other early hominins, not only with Homo.
 
 ## Oldowan: the basic toolkit
 
@@ -128,7 +128,7 @@ Archaeologists still debate what the patterns meant, whether they were decoratio
 Researchers usually look for several kinds of traces:
 
 - **Pigments.** Red and yellow ochre appear at African sites by about 300,000 years ago and become common later. Ochre can have practical uses (sunscreen, hide tanning, glue ingredient), but heavy selection of the reddest pieces, and wear patterns from making powder or crayons, suggest color itself mattered.
-- **Personal ornaments.** Pierced shells from Morocco, Algeria, Israel and South Africa date between roughly 70,000 and 120,000 years ago. Ornaments communicate identity and social ties to people beyond your immediate family.
+- **Personal ornaments.** Pierced shells from Morocco, Algeria, Israel and South Africa date between roughly 70,000 and 120,000 years ago, and beads from Bizmoune Cave in Morocco may be about 142,000 years old or more (a date some researchers want confirmed). Ornaments communicate identity and social ties to people beyond your immediate family.
 - **Engravings and abstract marks.** Crosshatched ochre from Blombos Cave; engraved ostrich eggshell water containers from Diepkloof, South Africa (about 60,000 years ago), with repeated motifs that may have marked ownership or group membership.
 - **Burials.** Intentional burials appear around 100,000 years ago at sites like Qafzeh and Skhul in Israel, some with grave goods such as ochre or deer antlers. Treating the dead with care implies ideas about death, memory, and perhaps an afterlife.
 - **Figurative art and music.** Animal paintings in Indonesia over 45,000 years old, carved ivory figurines and bone flutes in Germany around 40,000 years old.
@@ -160,7 +160,7 @@ Symbols let information live outside a single brain. They allow people to coordi
 
 "Lascaux Cave": {
   minutes: 4,
-  body: `In September 1940, four teenagers in the Dordogne region of southwest France followed their dog into a hole left by a fallen tree and found themselves in a chamber covered with painted animals. They had discovered Lascaux, one of the most famous works of art ever made, created about 17,000 to 19,000 years ago during the last Ice Age.
+  body: `In September 1940, four teenagers in the Dordogne region of southwest France explored a hole left by a fallen tree (in the popular version of the story, first found by 18-year-old Marcel Ravidat's dog, Robot) and found themselves in a chamber covered with painted animals. They had discovered Lascaux, one of the most famous works of art ever made, created about 17,000 to 19,000 years ago during the last Ice Age.
 
 ## What is on the walls
 
@@ -241,7 +241,7 @@ Learning from Lascaux, French authorities sealed Chauvet immediately and allow o
 
 ## Parietal art: the painted caves
 
-The most famous examples are in France and Spain, the so-called Franco-Cantabrian region: Chauvet (about 36,000 years old), Lascaux (about 17,000–19,000), Altamira in Spain (with its famous ceiling of bison, roughly 36,000–15,000 years ago across different phases), and Niaux. But cave art is not only European. Paintings on the Indonesian island of Sulawesi include a pig dated to at least 45,500 years ago and a hunting scene that may be over 50,000 years old. Hand stencils, made by blowing pigment around a hand pressed against the wall, appear on several continents.
+The most famous examples are in France and Spain, the so-called Franco-Cantabrian region: Chauvet (about 36,000 years old), Lascaux (about 17,000–19,000), Altamira in Spain (with its famous ceiling of bison, roughly 36,000–15,000 years ago across different phases), and Niaux. But cave art is not only European. Paintings on the Indonesian island of Sulawesi include a pig dated to at least 45,500 years ago and a scene of humans and a pig at least 51,200 years old, and a hand stencil on nearby Muna Island, reported in 2026, is at least 67,800 years old: the oldest dated rock art known. Hand stencils, made by blowing pigment around a hand pressed against the wall, appear on several continents.
 
 Common subjects are large animals: horses, bison, aurochs, deer, mammoths, ibex. Humans are rare and usually schematic. Abstract signs (dots, lines, grids, rectangles) are surprisingly frequent and may be the key to meaning, though no one has decoded them.
 
@@ -258,7 +258,7 @@ Small sculptures and engraved objects show the same skill:
 
 When looking at Paleolithic art, keep in mind:
 
-- **Context.** Images deep in caves were seen by flickering lamplight, in silence or with song. Acoustic studies suggest images cluster where echoes are strongest.
+- **Context.** Images deep in caves were seen by flickering lamplight, in silence or with song. Some acoustic studies suggest images cluster where echoes are strongest, though this is debated.
 - **Use of the rock.** Artists turned natural bumps and cracks into animals' backs, bellies and eyes.
 - **Skill.** These artists observed animals closely: postures, seasonal coats, behavior. They were not "primitive" artists; they were masters working in a different tradition.
 
@@ -267,7 +267,7 @@ When looking at Paleolithic art, keep in mind:
 Theories include hunting magic, shamanism, initiation rites, storytelling, group identity and pure aesthetic pleasure. Most likely, art served several of these purposes at once and changed meaning over tens of thousands of years. What is clear is that the impulse to make images is ancient and deeply human, and that the people who made this art had minds like ours.`,
   keyPoints: [
     "Paleolithic art includes parietal (wall) art and portable art (figurines, carvings, instruments).",
-    "Key sites include Chauvet, Lascaux and Altamira in Europe, and Sulawesi in Indonesia (45,000+ years old).",
+    "Key sites include Chauvet, Lascaux and Altamira in Europe, and Sulawesi in Indonesia (rock art 45,000 to over 67,000 years old).",
     "Famous portable works include the Lion Man, Venus figurines, and bone flutes.",
     "Artists used rock contours, lamplight and acoustics.",
     "The purpose of the art is debated; it likely served several functions."
@@ -301,7 +301,7 @@ Evidence of violence also appears: arrowheads embedded in bones and some mass gr
 
 - **Star Carr** (England): a lakeside site with wooden platforms and red deer antler headdresses.
 - **Lepenski Vir** (Serbia): a settlement on the Danube with trapezoid-shaped houses and remarkable sculptures of fish-human faces.
-- **Skara Brae** is Neolithic, not Mesolithic, but sits nearby in time in the same region and is often confused with it.
+- **Skara Brae** (Orkney, Scotland, about 3100 BC) is Neolithic, not Mesolithic, though it is often confused with it.
 
 ## The end of the Mesolithic
 
@@ -331,8 +331,8 @@ The site was first excavated by Grahame Clark between 1949 and 1951. His work be
 ## Key discoveries
 
 - **Antler headdresses.** Over thirty red deer skull caps with antlers attached, carefully trimmed and pierced with holes as if to tie them to the head. They may have been worn in rituals, dances or hunting disguises. No one knows their exact meaning, but they are among the most striking objects from Mesolithic Europe.
-- **The earliest known house in Britain.** Post holes show a roughly circular structure about 3.5 meters across, dated to around 9000 BC, possibly rebuilt several times. This suggests people returned to the site repeatedly or stayed for long periods.
-- **Wooden platforms.** Timbers laid along the lakeshore, some split and worked with tools, form the earliest known evidence of carpentry in Europe.
+- **The earliest known house in Britain.** Post holes show a roughly circular structure about 3.5 meters across, dated to around 9000 to 8500 BC, possibly rebuilt several times. This suggests people returned to the site repeatedly or stayed for long periods.
+- **Wooden platforms.** Timbers laid along the lakeshore, some split and worked with tools, have been described by the excavators as the earliest known evidence of carpentry in Europe.
 - **A decorated pendant.** A small shale pendant engraved with lines is the earliest known Mesolithic art in Britain.
 - **Barbed points.** Over 190 barbed antler points, many apparently deposited deliberately in the lake, perhaps as offerings.
 
@@ -562,7 +562,7 @@ The builders were farming communities. Ancient DNA shows that Neolithic Britons 
 
 ## Myths and misconceptions
 
-Stonehenge was not built by the Druids, who belong to the Iron Age about 2,000 years later. Medieval legend credited the wizard Merlin with flying the stones from Ireland. In reality, it was built by ordinary people using antler, wood, rope, and astonishing organization.
+Stonehenge was not built by the Druids, who belong to the Iron Age about 2,000 years later. Medieval legend (Geoffrey of Monmouth, 1130s) credited the wizard Merlin with magically moving the stones from Ireland. In reality, it was built by ordinary people using antler, wood, rope, and astonishing organization.
 
 ## Why it matters
 

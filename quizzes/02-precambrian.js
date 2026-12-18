@@ -1,7 +1,7 @@
 // Quiz bank — Era 2: Precambrian
 addQuestions("precambrian", [
   // Week 1 — Birth of the Sun, Earth & Moon
-  { week: "1", q: "About how old is the solar system?", a: "4.6 billion years", wrong: ["13.8 billion years", "2.5 billion years", "541 million years"], explain: "The oldest solid material in meteorites dates to about 4.57 billion years ago." },
+  { week: "1", q: "About how old is the solar system?", a: "4.6 billion years", wrong: ["13.8 billion years", "2.5 billion years", "539 million years"], explain: "The oldest solid material in meteorites dates to about 4.57 billion years ago." },
   { week: "1", q: "The idea that the Sun and planets formed from a collapsing, spinning cloud of gas and dust is called the…", a: "Nebular hypothesis", wrong: ["Steady State theory", "Giant-impact hypothesis", "Panspermia hypothesis"], explain: "Developed by Kant and Laplace in the 18th century, it remains the basis of the accepted model." },
   { week: "1", q: "According to the leading theory, the Moon formed when…", a: "A Mars-sized body collided with the young Earth", wrong: ["Earth captured a passing asteroid", "Earth spun so fast a piece broke off", "It formed separately and later drifted toward Earth"], explain: "Debris from the collision with a body nicknamed Theia coalesced into the Moon." },
   { week: "1", q: "The hypothetical Mars-sized body that struck the early Earth is often called…", a: "Theia", wrong: ["Gaia", "Selene", "Tiamat"], explain: "In Greek myth, Theia was the mother of Selene, goddess of the Moon." },
@@ -33,7 +33,7 @@ addQuestions("precambrian", [
   { week: "4", q: "DNA's four chemical bases are adenine, thymine, guanine and…", a: "Cytosine", wrong: ["Uracil", "Glucose", "Histidine"], explain: "Adenine pairs with thymine and guanine with cytosine; RNA uses uracil instead of thymine." },
   { week: "4", q: "The Drake equation is used to estimate the age of the Earth.", a: "False", wrong: ["True"], explain: "Frank Drake's 1961 equation estimates the number of communicating civilizations in our galaxy." },
   // Week 5 — The Oxygen Revolution
-  { week: "5", q: "The Great Oxidation Event happened about…", a: "2.4 billion years ago", wrong: ["541 million years ago", "4.4 billion years ago", "66 million years ago"], explain: "Oxygen from cyanobacteria began to build up in the atmosphere around this time." },
+  { week: "5", q: "The Great Oxidation Event happened about…", a: "2.4 billion years ago", wrong: ["539 million years ago", "4.4 billion years ago", "66 million years ago"], explain: "Oxygen from cyanobacteria began to build up in the atmosphere around this time." },
   { week: "5", q: "Which organisms first released large amounts of oxygen through photosynthesis?", a: "Cyanobacteria", wrong: ["Ferns", "Archaea", "Algae on land"], explain: "These 'blue-green' bacteria invented oxygen-producing photosynthesis." },
   { week: "5", q: "Banded iron formations formed when…", a: "Oxygen reacted with dissolved iron in the oceans", wrong: ["Volcanoes erupted molten iron", "Meteorites rained iron onto Earth", "Iron-eating bacteria died and settled in thick layers"], explain: "Oxygen 'rusted' the iron out of seawater, leaving striped layers that today supply most of our iron ore." },
   { week: "5", q: "For many early microbes, the rise of oxygen was…", a: "A deadly poison", wrong: ["A new food source", "Harmless and unnoticed", "Essential for reproduction"], explain: "Oxygen is highly reactive; organisms adapted to an oxygen-free world were devastated." },
